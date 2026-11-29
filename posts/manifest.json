@@ -1,6 +1,195 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=50688015",
+      "title": "Show HN: A free online PDF editor that runs in the browser",
+      "slug": "2026-11-29-show-hn-a-free-online-pdf-editor-that-runs-in-the-browser.html",
+      "path": "posts/2026-11-29-show-hn-a-free-online-pdf-editor-that-runs-in-the-browser.html",
+      "date_iso": "2026-11-29T14:06:26+00:00",
+      "source": "https://pdfbop.com/",
+      "summary": "Article URL: https://pdfbop.com/ Comments URL: https://news.ycombinator.com/item?id=50688015 Points: 17 # Comments: 10"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50687973",
+      "title": "Google account banned due to Gemini usage",
+      "slug": "2026-11-29-google-account-banned-due-to-gemini-usage.html",
+      "path": "posts/2026-11-29-google-account-banned-due-to-gemini-usage.html",
+      "date_iso": "2026-11-29T14:01:07+00:00",
+      "source": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 272 # Comments: 163"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50687817",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "slug": "2026-11-29-crowdsourcing-ai-agents-to-solve-p-equals-np.html",
+      "path": "posts/2026-11-29-crowdsourcing-ai-agents-to-solve-p-equals-np.html",
+      "date_iso": "2026-11-29T13:43:04+00:00",
+      "source": "https://pequalnp.com/pnp",
+      "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 66 # Comments: 61"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50687538",
+      "title": "Your family should have a shared two-factor authentication code",
+      "slug": "2026-11-29-your-family-should-have-a-shared-two-factor-authentication-code.html",
+      "path": "posts/2026-11-29-your-family-should-have-a-shared-two-factor-authentication-code.html",
+      "date_iso": "2026-11-29T13:02:00+00:00",
+      "source": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "summary": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 71 # Comments: 19"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50687448",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "slug": "2026-11-29-borland-s-dos-compilers-rebuilt-from-their-own-binaries.html",
+      "path": "posts/2026-11-29-borland-s-dos-compilers-rebuilt-from-their-own-binaries.html",
+      "date_iso": "2026-11-29T12:51:39+00:00",
+      "source": "https://github.com/abedegno/borland-reborn",
+      "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 85 # Comments: 22"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+      "title": "A.I. Is His Wingman",
+      "slug": "2026-11-29-a-i-is-his-wingman.html",
+      "path": "posts/2026-11-29-a-i-is-his-wingman.html",
+      "date_iso": "2026-11-29T12:16:33+00:00",
+      "source": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+      "summary": "To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50687017",
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "slug": "2026-11-29-so-you-want-to-build-a-mainstream-formally-verifiable-language.html",
+      "path": "posts/2026-11-29-so-you-want-to-build-a-mainstream-formally-verifiable-language.html",
+      "date_iso": "2026-11-29T11:37:24+00:00",
+      "source": "https://danilafe.com/blog/verifiable_language/",
+      "summary": "Article URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 36 # Comments: 14"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50686688",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "slug": "2026-11-29-google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token.html",
+      "path": "posts/2026-11-29-google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token.html",
+      "date_iso": "2026-11-29T10:46:31+00:00",
+      "source": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 350 # Comments: 170"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50686603",
+      "title": "Domes",
+      "slug": "2026-11-29-domes.html",
+      "path": "posts/2026-11-29-domes.html",
+      "date_iso": "2026-11-29T10:27:46+00:00",
+      "source": "https://www.shelterpub.com/domes",
+      "summary": "Article URL: https://www.shelterpub.com/domes Comments URL: https://news.ycombinator.com/item?id=50686603 Points: 26 # Comments: 9"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50686093",
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "slug": "2026-11-29-enormous-fear-scientist-shares-arrest-by-ice-despite-pristine-paper-trail.html",
+      "path": "posts/2026-11-29-enormous-fear-scientist-shares-arrest-by-ice-despite-pristine-paper-trail.html",
+      "date_iso": "2026-11-29T08:41:43+00:00",
+      "source": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "summary": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 357 # Comments: 299"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50686078",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "slug": "2026-11-29-get-a-cable-modem-go-to-jail-1999.html",
+      "path": "posts/2026-11-29-get-a-cable-modem-go-to-jail-1999.html",
+      "date_iso": "2026-11-29T08:37:49+00:00",
+      "source": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 114 # Comments: 63"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50685643",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "slug": "2026-11-29-fp64-is-all-you-want-int8-is-all-you-need-fp4-6-8-is-all-you-have.html",
+      "path": "posts/2026-11-29-fp64-is-all-you-want-int8-is-all-you-need-fp4-6-8-is-all-you-have.html",
+      "date_iso": "2026-11-29T06:58:25+00:00",
+      "source": "https://arxiv.org/abs/2609.37693",
+      "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 166 # Comments: 52"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50685334",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "slug": "2026-11-29-beating-floating-point-at-its-own-game-posit-arithmetic-pdf.html",
+      "path": "posts/2026-11-29-beating-floating-point-at-its-own-game-posit-arithmetic-pdf.html",
+      "date_iso": "2026-11-29T05:43:28+00:00",
+      "source": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "summary": "Article URL: http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf Comments URL: https://news.ycombinator.com/item?id=50685334 Points: 74 # Comments: 27"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50684792",
+      "title": "Hacker Laws",
+      "slug": "2026-11-29-hacker-laws.html",
+      "path": "posts/2026-11-29-hacker-laws.html",
+      "date_iso": "2026-11-29T03:42:13+00:00",
+      "source": "https://github.com/dwmkerr/hacker-laws",
+      "summary": "Article URL: https://github.com/dwmkerr/hacker-laws Comments URL: https://news.ycombinator.com/item?id=50684792 Points: 94 # Comments: 15"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50684400",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "slug": "2026-11-29-attention-kmart-shoppers-music-played-over-the-store-pa.html",
+      "path": "posts/2026-11-29-attention-kmart-shoppers-music-played-over-the-store-pa.html",
+      "date_iso": "2026-11-29T02:24:23+00:00",
+      "source": "https://www.attentionshoppers.net/",
+      "summary": "Article URL: https://www.attentionshoppers.net/ Comments URL: https://news.ycombinator.com/item?id=50684400 Points: 413 # Comments: 111"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50683972",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "slug": "2026-11-29-elephant-in-the-server-room-50-of-wordpress-sites-run-php-that-s-eol-by-jan.html",
+      "path": "posts/2026-11-29-elephant-in-the-server-room-50-of-wordpress-sites-run-php-that-s-eol-by-jan.html",
+      "date_iso": "2026-11-29T01:14:32+00:00",
+      "source": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "summary": "Article URL: https://adamgreenough.net/blog/wordpress-php-versions/ Comments URL: https://news.ycombinator.com/item?id=50683972 Points: 205 # Comments: 96"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50682659",
+      "title": "PocketBase has moved off GitHub",
+      "slug": "2026-11-28-pocketbase-has-moved-off-github.html",
+      "path": "posts/2026-11-28-pocketbase-has-moved-off-github.html",
+      "date_iso": "2026-11-28T22:12:15+00:00",
+      "source": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 371 # Comments: 190"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50681616",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "slug": "2026-11-28-show-hn-i-made-a-tiny-live-replica-of-sfo.html",
+      "path": "posts/2026-11-28-show-hn-i-made-a-tiny-live-replica-of-sfo.html",
+      "date_iso": "2026-11-28T20:19:37+00:00",
+      "source": "https://tinysfo.com/",
+      "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50681509",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "slug": "2026-11-28-gmail-send-as-ends-january-2027.html",
+      "path": "posts/2026-11-28-gmail-send-as-ends-january-2027.html",
+      "date_iso": "2026-11-28T20:07:37+00:00",
+      "source": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 519 # Comments: 280"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50679708",
+      "title": "Computer Disease (2020)",
+      "slug": "2026-11-28-computer-disease-2020.html",
+      "path": "posts/2026-11-28-computer-disease-2020.html",
+      "date_iso": "2026-11-28T17:12:25+00:00",
+      "source": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 255 # Comments: 105"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50678901",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "slug": "2026-11-28-silently-degrading-the-model-s-capabilities-is-sabotage.html",
+      "path": "posts/2026-11-28-silently-degrading-the-model-s-capabilities-is-sabotage.html",
+      "date_iso": "2026-11-28T15:55:54+00:00",
+      "source": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 951 # Comments: 370"
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=50678273",
       "title": "Physics Breakthrough Simulator",
       "slug": "2026-11-28-physics-breakthrough-simulator.html",
