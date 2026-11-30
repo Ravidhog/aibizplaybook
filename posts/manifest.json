@@ -1,6 +1,204 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=50704546",
+      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+      "slug": "2026-11-30-philip-emanuel-weidmann-developer-of-heretic-found-dead.html",
+      "path": "posts/2026-11-30-philip-emanuel-weidmann-developer-of-heretic-found-dead.html",
+      "date_iso": "2026-11-30T19:15:22+00:00",
+      "source": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+      "summary": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator.com/item?id=50704546 Points: 45 # Comments: 5"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50704184",
+      "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "slug": "2026-11-30-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet.html",
+      "path": "posts/2026-11-30-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet.html",
+      "date_iso": "2026-11-30T18:56:37+00:00",
+      "source": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+      "summary": "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https://news.ycombinator.com/item?id=50704184 Points: 16 # Comments: 5"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50704044",
+      "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
+      "slug": "2026-11-30-anthropic-to-announce-it-cracked-quantum-resistant-ml-kem-encryption.html",
+      "path": "posts/2026-11-30-anthropic-to-announce-it-cracked-quantum-resistant-ml-kem-encryption.html",
+      "date_iso": "2026-11-30T18:46:45+00:00",
+      "source": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers Comments URL: https://news.ycombinator.com/item?id=50704044 Points: 36 # Comments: 7"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50703799",
+      "title": "A 5090 has more transistors than existed on the planet in 1968",
+      "slug": "2026-11-30-a-5090-has-more-transistors-than-existed-on-the-planet-in-1968.html",
+      "path": "posts/2026-11-30-a-5090-has-more-transistors-than-existed-on-the-planet-in-1968.html",
+      "date_iso": "2026-11-30T18:28:15+00:00",
+      "source": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+      "summary": "Article URL: https://piyh.github.io/transistor-history-vs-flagship-devices/ Comments URL: https://news.ycombinator.com/item?id=50703799 Points: 142 # Comments: 47"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50703573",
+      "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+      "slug": "2026-11-30-no-wifi-on-british-airways-today-cause-their-ssl-certificate-expired-4-days-ago.html",
+      "path": "posts/2026-11-30-no-wifi-on-british-airways-today-cause-their-ssl-certificate-expired-4-days-ago.html",
+      "date_iso": "2026-11-30T18:13:02+00:00",
+      "source": "https://twitter.com/andrewjscott/status/2127358922671497266",
+      "summary": "Article URL: https://twitter.com/andrewjscott/status/2127358922671497266 Comments URL: https://news.ycombinator.com/item?id=50703573 Points: 87 # Comments: 34"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50703563",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "slug": "2026-11-30-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy.html",
+      "path": "posts/2026-11-30-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy.html",
+      "date_iso": "2026-11-30T18:11:45+00:00",
+      "source": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "summary": "Article URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/ Comments URL: https://news.ycombinator.com/item?id=50703563 Points: 55 # Comments: 12"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50703504",
+      "title": "FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI",
+      "slug": "2026-11-30-fujikit-open-source-fujifilm-x-series-protocol-spec-swift-sdk-and-cli.html",
+      "path": "posts/2026-11-30-fujikit-open-source-fujifilm-x-series-protocol-spec-swift-sdk-and-cli.html",
+      "date_iso": "2026-11-30T18:08:05+00:00",
+      "source": "https://github.com/maam00/fujikit",
+      "summary": "Article URL: https://github.com/maam00/fujikit Comments URL: https://news.ycombinator.com/item?id=50703504 Points: 4 # Comments: 0"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50703208",
+      "title": "Compare AI models side by side in a spreadsheet format",
+      "slug": "2026-11-30-compare-ai-models-side-by-side-in-a-spreadsheet-format.html",
+      "path": "posts/2026-11-30-compare-ai-models-side-by-side-in-a-spreadsheet-format.html",
+      "date_iso": "2026-11-30T17:47:14+00:00",
+      "source": "https://gentable.ai/",
+      "summary": "Article URL: https://gentable.ai/ Comments URL: https://news.ycombinator.com/item?id=50703208 Points: 21 # Comments: 7"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50702913",
+      "title": "How we got RCE in ARTEX",
+      "slug": "2026-11-30-how-we-got-rce-in-artex.html",
+      "path": "posts/2026-11-30-how-we-got-rce-in-artex.html",
+      "date_iso": "2026-11-30T17:30:06+00:00",
+      "source": "https://baldur.dk/blog/artex-go-hack-yourself/",
+      "summary": "Article URL: https://baldur.dk/blog/artex-go-hack-yourself/ Comments URL: https://news.ycombinator.com/item?id=50702913 Points: 43 # Comments: 9"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50702171",
+      "title": "A Visual Guide to Agent Harnesses",
+      "slug": "2026-11-30-a-visual-guide-to-agent-harnesses.html",
+      "path": "posts/2026-11-30-a-visual-guide-to-agent-harnesses.html",
+      "date_iso": "2026-11-30T16:45:17+00:00",
+      "source": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "summary": "Article URL: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses Comments URL: https://news.ycombinator.com/item?id=50702171 Points: 33 # Comments: 2"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
+      "title": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
+      "slug": "2026-11-30-nvidia-tightens-chip-controls-with-chief-compliance-officer-and-tracking-software.html",
+      "path": "posts/2026-11-30-nvidia-tightens-chip-controls-with-chief-compliance-officer-and-tracking-software.html",
+      "date_iso": "2026-11-30T16:08:48+00:00",
+      "source": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html",
+      "summary": "Racks of Nvidia chips at the company’s GTC conference in Washington last year."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50701582",
+      "title": "Show HN: Dictate, an iPhone dictation keyboard that cleans up text on-device",
+      "slug": "2026-11-30-show-hn-dictate-an-iphone-dictation-keyboard-that-cleans-up-text-on-device.html",
+      "path": "posts/2026-11-30-show-hn-dictate-an-iphone-dictation-keyboard-that-cleans-up-text-on-device.html",
+      "date_iso": "2026-11-30T16:04:30+00:00",
+      "source": "https://github.com/satviksinha/dictate",
+      "summary": "Article URL: https://github.com/satviksinha/dictate Comments URL: https://news.ycombinator.com/item?id=50701582 Points: 22 # Comments: 3"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50701430",
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "slug": "2026-11-30-us-public-sector-cyberdefenders-can-find-vulnerabilities-with-mythos-in-govcloud.html",
+      "path": "posts/2026-11-30-us-public-sector-cyberdefenders-can-find-vulnerabilities-with-mythos-in-govcloud.html",
+      "date_iso": "2026-11-30T15:52:05+00:00",
+      "source": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "summary": "Article URL: https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud Comments URL: https://news.ycombinator.com/item?id=50701430 Points: 95 # Comments: 39"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50701252",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "slug": "2026-11-30-cryptanalytic-result-from-anthropic-paper-title-leaked.html",
+      "path": "posts/2026-11-30-cryptanalytic-result-from-anthropic-paper-title-leaked.html",
+      "date_iso": "2026-11-30T15:41:36+00:00",
+      "source": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "summary": "See also https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50701252 Points: 151 # Comments: 242"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50701050",
+      "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+      "slug": "2026-11-30-georgia-waffle-house-cuts-cooling-energy-use-40-with-new-salt-based-a-c-system.html",
+      "path": "posts/2026-11-30-georgia-waffle-house-cuts-cooling-energy-use-40-with-new-salt-based-a-c-system.html",
+      "date_iso": "2026-11-30T15:30:16+00:00",
+      "source": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+      "summary": "Article URL: https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html Comments URL: https://news.ycombinator.com/item?id=50701050 Points: 175 # Comments: 104"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html",
+      "title": "Why A.I. Is Pitting Schools Against Google",
+      "slug": "2026-11-30-why-a-i-is-pitting-schools-against-google.html",
+      "path": "posts/2026-11-30-why-a-i-is-pitting-schools-against-google.html",
+      "date_iso": "2026-11-30T15:11:32+00:00",
+      "source": "https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html",
+      "summary": "A student working on a Chromebook laptop in a classroom this year."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50700773",
+      "title": "The TV Mahjong Game: Straight and to the Point",
+      "slug": "2026-11-30-the-tv-mahjong-game-straight-and-to-the-point.html",
+      "path": "posts/2026-11-30-the-tv-mahjong-game-straight-and-to-the-point.html",
+      "date_iso": "2026-11-30T15:06:39+00:00",
+      "source": "https://nicole.express/2026/girlfriend-mode-activated.html",
+      "summary": "Article URL: https://nicole.express/2026/girlfriend-mode-activated.html Comments URL: https://news.ycombinator.com/item?id=50700773 Points: 44 # Comments: 3"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50699609",
+      "title": "We Must Pace the Frontier, Part 2",
+      "slug": "2026-11-30-we-must-pace-the-frontier-part-2.html",
+      "path": "posts/2026-11-30-we-must-pace-the-frontier-part-2.html",
+      "date_iso": "2026-11-30T13:35:52+00:00",
+      "source": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "summary": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-model... Comments URL: https://news.ycombinator.com/item?id=50699609 Points: 146 # Comments: 245"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50699391",
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "slug": "2026-11-30-uncovering-hidden-tcp-throttling-in-the-linux-kernel.html",
+      "path": "posts/2026-11-30-uncovering-hidden-tcp-throttling-in-the-linux-kernel.html",
+      "date_iso": "2026-11-30T13:15:32+00:00",
+      "source": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "summary": "Article URL: https://www.cdn77.com/blog/debugging-nginx-linux-contribution Comments URL: https://news.ycombinator.com/item?id=50699391 Points: 227 # Comments: 26"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50699217",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "slug": "2026-11-30-i-built-an-llm-where-gemini-4-wrote-the-initial-weights-as-code.html",
+      "path": "posts/2026-11-30-i-built-an-llm-where-gemini-4-wrote-the-initial-weights-as-code.html",
+      "date_iso": "2026-11-30T13:00:19+00:00",
+      "source": "https://weights-as-code.pages.dev/",
+      "summary": "Article URL: https://weights-as-code.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50699217 Points: 408 # Comments: 139"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50699112",
+      "title": "Show HN: Web app to practice piano from a MIDI file",
+      "slug": "2026-11-30-show-hn-web-app-to-practice-piano-from-a-midi-file.html",
+      "path": "posts/2026-11-30-show-hn-web-app-to-practice-piano-from-a-midi-file.html",
+      "date_iso": "2026-11-30T12:49:23+00:00",
+      "source": "https://piano.alexitc.com",
+      "summary": "While learning to play piano, I have tried a few apps that allow connecting it to get live feedback. This is fun but most apps have subscriptions involved with a limited song list + inconsistent features. I wanted to build one of these for a long time but never had the time, I t…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50699057",
+      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+      "slug": "2026-11-30-alexnot-is-a-pure-symbolic-arc-agi-1-2-solver.html",
+      "path": "posts/2026-11-30-alexnot-is-a-pure-symbolic-arc-agi-1-2-solver.html",
+      "date_iso": "2026-11-30T12:41:57+00:00",
+      "source": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+      "summary": "Article URL: https://ncase.me/alexnot-paper/AlexNot2026.pdf Comments URL: https://news.ycombinator.com/item?id=50699057 Points: 162 # Comments: 24"
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=50688015",
       "title": "Show HN: A free online PDF editor that runs in the browser",
       "slug": "2026-11-29-show-hn-a-free-online-pdf-editor-that-runs-in-the-browser.html",
