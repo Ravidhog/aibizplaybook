@@ -1,6 +1,267 @@
 {
   "posts": [
     {
+      "id": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+      "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
+      "slug": "2026-12-02-nvidia-s-jensen-huang-tells-congress-he-doesn-t-think-he-revealed-secrets-during-affair.html",
+      "path": "posts/2026-12-02-nvidia-s-jensen-huang-tells-congress-he-doesn-t-think-he-revealed-secrets-during-affair.html",
+      "date_iso": "2026-12-02T03:52:12+00:00",
+      "source": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+      "summary": "Jensen Huang, the chief executive of Nvidia, arriving to testify before members of Congress behind closed doors on Tuesday."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+      "title": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+      "slug": "2026-12-02-nvidia-ignored-warning-signs-as-chinese-chip-smuggling-fears-rose.html",
+      "path": "posts/2026-12-02-nvidia-ignored-warning-signs-as-chinese-chip-smuggling-fears-rose.html",
+      "date_iso": "2026-12-02T03:01:51+00:00",
+      "source": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+      "summary": "Jensen Huang, Nvidia’s chief executive, at a company conference in Washington last year. “There’s no evidence of any A.I. chip diversion,” he has said."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50724381",
+      "title": "OpenMono: The open-source mono font",
+      "slug": "2026-12-02-openmono-the-open-source-mono-font.html",
+      "path": "posts/2026-12-02-openmono-the-open-source-mono-font.html",
+      "date_iso": "2026-12-02T02:50:06+00:00",
+      "source": "https://openmono.com/",
+      "summary": "Article URL: https://openmono.com/ Comments URL: https://news.ycombinator.com/item?id=50724381 Points: 7 # Comments: 0"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+      "title": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
+      "slug": "2026-12-02-who-used-a-i-agents-to-shop-over-black-friday-hardly-anyone.html",
+      "path": "posts/2026-12-02-who-used-a-i-agents-to-shop-over-black-friday-hardly-anyone.html",
+      "date_iso": "2026-12-02T02:45:54+00:00",
+      "source": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+      "summary": "Meta has spent millions on a marketing blitz for Muse, plastering its fuzzy avatar across billboards and social media feeds."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50724245",
+      "title": "Repository Is Maintained by the New Official Heretic Community",
+      "slug": "2026-12-02-repository-is-maintained-by-the-new-official-heretic-community.html",
+      "path": "posts/2026-12-02-repository-is-maintained-by-the-new-official-heretic-community.html",
+      "date_iso": "2026-12-02T02:30:49+00:00",
+      "source": "https://github.com/Vinay-Umrethe/heretic",
+      "summary": "Article URL: https://github.com/Vinay-Umrethe/heretic Comments URL: https://news.ycombinator.com/item?id=50724245 Points: 26 # Comments: 1"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50724017",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "slug": "2026-12-02-code-driven-ai-illustrations-are-more-useful-than-images-from-image-models.html",
+      "path": "posts/2026-12-02-code-driven-ai-illustrations-are-more-useful-than-images-from-image-models.html",
+      "date_iso": "2026-12-02T01:56:11+00:00",
+      "source": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 20 # Comments: 4"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+      "title": "OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion",
+      "slug": "2026-12-02-openai-s-nonprofit-becomes-largest-u-s-charity-with-167-billion.html",
+      "path": "posts/2026-12-02-openai-s-nonprofit-becomes-largest-u-s-charity-with-167-billion.html",
+      "date_iso": "2026-12-02T01:45:42+00:00",
+      "source": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+      "summary": "The San Francisco offices of OpenAI, which restructured itself into a for-profit entity and a nonprofit foundation a year ago."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50723511",
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "slug": "2026-12-02-can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please.html",
+      "path": "posts/2026-12-02-can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please.html",
+      "date_iso": "2026-12-02T00:52:21+00:00",
+      "source": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "summary": "Article URL: https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/ Comments URL: https://news.ycombinator.com/item?id=50723511 Points: 82 # Comments: 34"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+      "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
+      "slug": "2026-12-02-restricted-nvidia-chips-found-at-firms-in-china-linked-to-alice-huang.html",
+      "path": "posts/2026-12-02-restricted-nvidia-chips-found-at-firms-in-china-linked-to-alice-huang.html",
+      "date_iso": "2026-12-02T00:50:42+00:00",
+      "source": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+      "summary": "Jensen Huang, chief executive of Nvidia, with a replica of a Blackwell wafer at an event in Washington last year."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50723105",
+      "title": "Finding your ISP router's credentials",
+      "slug": "2026-12-02-finding-your-isp-router-s-credentials.html",
+      "path": "posts/2026-12-02-finding-your-isp-router-s-credentials.html",
+      "date_iso": "2026-12-02T00:08:29+00:00",
+      "source": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "summary": "Article URL: https://xetera.dev/article/finding-your-isp-routers-credentials Comments URL: https://news.ycombinator.com/item?id=50723105 Points: 21 # Comments: 9"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50722317",
+      "title": "Warren Buffett has died",
+      "slug": "2026-12-01-warren-buffett-has-died.html",
+      "path": "posts/2026-12-01-warren-buffett-has-died.html",
+      "date_iso": "2026-12-01T23:04:12+00:00",
+      "source": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "summary": "https://berkshirehathaway.com/dec0126.pdf https://www.nbcnews.com/business/business-news/warren-buffet... Comments URL: https://news.ycombinator.com/item?id=50722317 Points: 1281 # Comments: 502"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50721160",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "slug": "2026-12-01-caveling-2-mini-post-trained-fine-tuned-inkling-2-mini.html",
+      "path": "posts/2026-12-01-caveling-2-mini-post-trained-fine-tuned-inkling-2-mini.html",
+      "date_iso": "2026-12-01T21:20:01+00:00",
+      "source": "https://caveman.so/news/introducing-caveling-2-mini",
+      "summary": "Article URL: https://caveman.so/news/introducing-caveling-2-mini Comments URL: https://news.ycombinator.com/item?id=50721160 Points: 92 # Comments: 14"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50721097",
+      "title": "The cost of a story, and how it’s gone since we removed the paywall",
+      "slug": "2026-12-01-the-cost-of-a-story-and-how-it-s-gone-since-we-removed-the-paywall.html",
+      "path": "posts/2026-12-01-the-cost-of-a-story-and-how-it-s-gone-since-we-removed-the-paywall.html",
+      "date_iso": "2026-12-01T21:14:21+00:00",
+      "source": "https://www.sltrib.com/annual-report-2026/",
+      "summary": "Article URL: https://www.sltrib.com/annual-report-2026/ Comments URL: https://news.ycombinator.com/item?id=50721097 Points: 83 # Comments: 32"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50720975",
+      "title": "GTA 6 and the weaponization of copyright",
+      "slug": "2026-12-01-gta-6-and-the-weaponization-of-copyright.html",
+      "path": "posts/2026-12-01-gta-6-and-the-weaponization-of-copyright.html",
+      "date_iso": "2026-12-01T21:01:18+00:00",
+      "source": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+      "summary": "Article URL: https://blog.dera.page/posts/gta-6-weaponization-of-copyright/ Comments URL: https://news.ycombinator.com/item?id=50720975 Points: 244 # Comments: 188"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50720969",
+      "title": "Unnatural Maths",
+      "slug": "2026-12-01-unnatural-maths.html",
+      "path": "posts/2026-12-01-unnatural-maths.html",
+      "date_iso": "2026-12-01T21:00:51+00:00",
+      "source": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+      "summary": "Article URL: https://www.lrb.co.uk/blog/2026/december/unnatural-maths Comments URL: https://news.ycombinator.com/item?id=50720969 Points: 76 # Comments: 35"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50720734",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "slug": "2026-12-01-bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-gamers.html",
+      "path": "posts/2026-12-01-bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-gamers.html",
+      "date_iso": "2026-12-01T20:39:45+00:00",
+      "source": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "summary": "https://2k.com/games/borderlands/news/borderlands-science/ Comments URL: https://news.ycombinator.com/item?id=50720734 Points: 175 # Comments: 48"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50720630",
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "slug": "2026-12-01-z2ram-claims-sram-memory-speeds-at-much-greater-density.html",
+      "path": "posts/2026-12-01-z2ram-claims-sram-memory-speeds-at-much-greater-density.html",
+      "date_iso": "2026-12-01T20:30:45+00:00",
+      "source": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "summary": "Article URL: https://spectrum.ieee.org/sram-memory-z2ram Comments URL: https://news.ycombinator.com/item?id=50720630 Points: 91 # Comments: 25"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50719485",
+      "title": "ATProto's private data protocol is now in beta",
+      "slug": "2026-12-01-atproto-s-private-data-protocol-is-now-in-beta.html",
+      "path": "posts/2026-12-01-atproto-s-private-data-protocol-is-now-in-beta.html",
+      "date_iso": "2026-12-01T19:07:37+00:00",
+      "source": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "summary": "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live Comments URL: https://news.ycombinator.com/item?id=50719485 Points: 258 # Comments: 115"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50718594",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "slug": "2026-12-01-michael-levin-s-platonic-space-hypothesis-aims-to-explain-emergent-behavior.html",
+      "path": "posts/2026-12-01-michael-levin-s-platonic-space-hypothesis-aims-to-explain-emergent-behavior.html",
+      "date_iso": "2026-12-01T18:05:55+00:00",
+      "source": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "summary": "https://x.com/drmichaellevin/status/2097681695856058801 https://www.mdpi.com/2409-9287/11/5/161 Comments URL: https://news.ycombinator.com/item?id=50718594 Points: 119 # Comments: 62"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50718402",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "slug": "2026-12-01-amazon-ergo-a-fast-cost-effective-open-weights-model.html",
+      "path": "posts/2026-12-01-amazon-ergo-a-fast-cost-effective-open-weights-model.html",
+      "date_iso": "2026-12-01T17:52:30+00:00",
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "summary": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo , https://huggingface.co/collections/Amazon-FMR/amazon-ergo Comments URL: https://news.ycombinator.com/item?id=50718402 Points: 1116 # Comments: 461"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
+      "title": "Ford Plans to Stop Making Cars in Germany After Almost a Century",
+      "slug": "2026-12-01-ford-plans-to-stop-making-cars-in-germany-after-almost-a-century.html",
+      "path": "posts/2026-12-01-ford-plans-to-stop-making-cars-in-germany-after-almost-a-century.html",
+      "date_iso": "2026-12-01T17:41:01+00:00",
+      "source": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
+      "summary": "Ford Motor has made cars at its factory in Cologne for nearly 100 years."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50717648",
+      "title": "Michael Caine has died",
+      "slug": "2026-12-01-michael-caine-has-died.html",
+      "path": "posts/2026-12-01-michael-caine-has-died.html",
+      "date_iso": "2026-12-01T17:09:12+00:00",
+      "source": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+      "summary": "https://www.bbc.com/news/live/cq99erdvv2v4t https://www.theguardian.com/film/2026/dec/01/michael-caine-a... https://www.nytimes.com/2026/12/01/movies/michael-caine-dead... , https://archive.is/bTKjQ Comments URL: https://news.ycombinator.com/item?id=50717648 Points: 613 # Commen…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50717614",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "slug": "2026-12-01-cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research.html",
+      "path": "posts/2026-12-01-cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research.html",
+      "date_iso": "2026-12-01T17:06:27+00:00",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/ Comments URL: https://news.ycombinator.com/item?id=50717614 Points: 207 # Comments: 51"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50717444",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "slug": "2026-12-01-ty-1-0-fast-python-type-checker-and-language-server.html",
+      "path": "posts/2026-12-01-ty-1-0-fast-python-type-checker-and-language-server.html",
+      "date_iso": "2026-12-01T16:55:20+00:00",
+      "source": "https://astral.sh/blog/ty-1.0",
+      "summary": "Article URL: https://astral.sh/blog/ty-1.0 Comments URL: https://news.ycombinator.com/item?id=50717444 Points: 489 # Comments: 118"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
+      "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
+      "slug": "2026-12-01-a-i-hasn-t-cracked-encryption-yet-but-it-s-getting-closer.html",
+      "path": "posts/2026-12-01-a-i-hasn-t-cracked-encryption-yet-but-it-s-getting-closer.html",
+      "date_iso": "2026-12-01T16:47:02+00:00",
+      "source": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
+      "summary": "Anthropic advertisements appeared on digital billboards in Times Square on Nov. 19, the company’s first day of public trading."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50717029",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "slug": "2026-12-01-claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-the-cost-of-pauses.html",
+      "path": "posts/2026-12-01-claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-the-cost-of-pauses.html",
+      "date_iso": "2026-12-01T16:27:59+00:00",
+      "source": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "summary": "Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache Comments URL: https://news.ycombinator.com/item?id=50717029 Points: 350 # Comments: 155"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50716305",
+      "title": "Cryptopocalypse",
+      "slug": "2026-12-01-cryptopocalypse.html",
+      "path": "posts/2026-12-01-cryptopocalypse.html",
+      "date_iso": "2026-12-01T15:37:49+00:00",
+      "source": "https://www.argmin.net/p/cryptopocalypse",
+      "summary": "https://www.fastcompany.com/91650570/chaotic-rollout-anthrop... Comments URL: https://news.ycombinator.com/item?id=50716305 Points: 515 # Comments: 290"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
+      "title": "The Next Way to Talk to A.I. Might Be Not Talking at All",
+      "slug": "2026-12-01-the-next-way-to-talk-to-a-i-might-be-not-talking-at-all.html",
+      "path": "posts/2026-12-01-the-next-way-to-talk-to-a-i-might-be-not-talking-at-all.html",
+      "date_iso": "2026-12-01T10:03:57+00:00",
+      "source": "https://www.nytimes.com/2026/12/01/technology/tacit-ai-dictation.html",
+      "summary": "Tacit’s most current model of headphones that detect silent speech, nicknamed the “Gold Yolk” headphones."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+      "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+      "slug": "2026-11-30-college-board-says-hackers-used-a-i-tool-to-access-student-accounts.html",
+      "path": "posts/2026-11-30-college-board-says-hackers-used-a-i-tool-to-access-student-accounts.html",
+      "date_iso": "2026-11-30T22:12:39+00:00",
+      "source": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+      "summary": "The College Board, the organization that administers the SAT and A.P. exams, disclosed additional details of a recent cybersecurity breach."
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=50704546",
       "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
       "slug": "2026-11-30-philip-emanuel-weidmann-developer-of-heretic-found-dead.html",
