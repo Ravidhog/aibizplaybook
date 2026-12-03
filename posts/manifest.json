@@ -1,6 +1,240 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=50741799",
+      "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+      "slug": "2026-12-03-jiga-yc-w21-is-hiring-staff-product-manager-to-make-manufacturing-great-again.html",
+      "path": "posts/2026-12-03-jiga-yc-w21-is-hiring-staff-product-manager-to-make-manufacturing-great-again.html",
+      "date_iso": "2026-12-03T07:00:05+00:00",
+      "source": "https://jiga.io/about-us/",
+      "summary": "Article URL: https://jiga.io/about-us/ Comments URL: https://news.ycombinator.com/item?id=50741799 Points: 0 # Comments: 0"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50741302",
+      "title": "Only 22% of new sites run WordPress",
+      "slug": "2026-12-03-only-22-of-new-sites-run-wordpress.html",
+      "path": "posts/2026-12-03-only-22-of-new-sites-run-wordpress.html",
+      "date_iso": "2026-12-03T05:54:42+00:00",
+      "source": "https://joost.blog/share-of-new/",
+      "summary": "Article URL: https://joost.blog/share-of-new/ Comments URL: https://news.ycombinator.com/item?id=50741302 Points: 33 # Comments: 28"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50740889",
+      "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+      "slug": "2026-12-03-show-hn-self-hosted-docker-image-registry-one-container-two-simple-accounts.html",
+      "path": "posts/2026-12-03-show-hn-self-hosted-docker-image-registry-one-container-two-simple-accounts.html",
+      "date_iso": "2026-12-03T04:53:34+00:00",
+      "source": "https://github.com/dellarb/registreasy",
+      "summary": "I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the middle. Set two passwords in Docker Compose: one…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50740755",
+      "title": "Jeff Dean's startup raises $1.2B",
+      "slug": "2026-12-03-jeff-dean-s-startup-raises-1-2b.html",
+      "path": "posts/2026-12-03-jeff-dean-s-startup-raises-1-2b.html",
+      "date_iso": "2026-12-03T04:29:02+00:00",
+      "source": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "summary": "Article URL: https://www.discoveryloop.com/blog/our-seed-round/ Comments URL: https://news.ycombinator.com/item?id=50740755 Points: 77 # Comments: 41"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50740554",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "slug": "2026-12-03-joint-statement-on-transition-to-post-quantum-cryptography.html",
+      "path": "posts/2026-12-03-joint-statement-on-transition-to-post-quantum-cryptography.html",
+      "date_iso": "2026-12-03T03:58:00+00:00",
+      "source": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "summary": "Article URL: https://openai.com/index/joint-statement-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=50740554 Points: 285 # Comments: 207"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50740535",
+      "title": "Agent harnesses need their eBPF",
+      "slug": "2026-12-03-agent-harnesses-need-their-ebpf.html",
+      "path": "posts/2026-12-03-agent-harnesses-need-their-ebpf.html",
+      "date_iso": "2026-12-03T03:55:54+00:00",
+      "source": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "summary": "Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ Comments URL: https://news.ycombinator.com/item?id=50740535 Points: 122 # Comments: 28"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+      "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+      "slug": "2026-12-03-jensen-huang-and-nvidia-lawyer-tim-teter-gave-contradicting-information-lawmakers-say.html",
+      "path": "posts/2026-12-03-jensen-huang-and-nvidia-lawyer-tim-teter-gave-contradicting-information-lawmakers-say.html",
+      "date_iso": "2026-12-03T02:36:17+00:00",
+      "source": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+      "summary": "Tim Teter, Nvidia’s general counsel, arriving on Capitol Hill on Wednesday for an interview with two House committees."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50739205",
+      "title": "Why the NSA Wants You to Hurry",
+      "slug": "2026-12-03-why-the-nsa-wants-you-to-hurry.html",
+      "path": "posts/2026-12-03-why-the-nsa-wants-you-to-hurry.html",
+      "date_iso": "2026-12-03T01:07:42+00:00",
+      "source": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+      "summary": "Article URL: https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/ Comments URL: https://news.ycombinator.com/item?id=50739205 Points: 42 # Comments: 13"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50736864",
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "slug": "2026-12-02-after-a-year-of-tinkering-my-factory-is-finally-running-smoothly.html",
+      "path": "posts/2026-12-02-after-a-year-of-tinkering-my-factory-is-finally-running-smoothly.html",
+      "date_iso": "2026-12-02T21:52:43+00:00",
+      "source": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "summary": "Article URL: https://twitter.com/Steve_Yegge/status/2127977854944288923 Comments URL: https://news.ycombinator.com/item?id=50736864 Points: 190 # Comments: 262"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50736464",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "slug": "2026-12-02-post-quantum-wireguard-wireguard-v2-ongoing-ai-discoveries-and-so-forth.html",
+      "path": "posts/2026-12-02-post-quantum-wireguard-wireguard-v2-ongoing-ai-discoveries-and-so-forth.html",
+      "date_iso": "2026-12-02T21:26:00+00:00",
+      "source": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "summary": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 736 # Comments: 159"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50735795",
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "slug": "2026-12-02-show-hn-open-source-guitar-practice-studio-with-stem-extraction-and-nam-rigs.html",
+      "path": "posts/2026-12-02-show-hn-open-source-guitar-practice-studio-with-stem-extraction-and-nam-rigs.html",
+      "date_iso": "2026-12-02T20:40:38+00:00",
+      "source": "https://guitarist.tools",
+      "summary": "Article URL: https://guitarist.tools Comments URL: https://news.ycombinator.com/item?id=50735795 Points: 132 # Comments: 38"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50735572",
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "slug": "2026-12-02-anthropic-and-openai-should-release-their-secret-internal-models.html",
+      "path": "posts/2026-12-02-anthropic-and-openai-should-release-their-secret-internal-models.html",
+      "date_iso": "2026-12-02T20:28:54+00:00",
+      "source": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "summary": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap Comments URL: https://news.ycombinator.com/item?id=50735572 Points: 706 # Comments: 453"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50734452",
+      "title": "What to Make of the NSA Advisory",
+      "slug": "2026-12-02-what-to-make-of-the-nsa-advisory.html",
+      "path": "posts/2026-12-02-what-to-make-of-the-nsa-advisory.html",
+      "date_iso": "2026-12-02T19:24:41+00:00",
+      "source": "https://words.filippo.io/nsa-advisory/",
+      "summary": "Article URL: https://words.filippo.io/nsa-advisory/ Comments URL: https://news.ycombinator.com/item?id=50734452 Points: 842 # Comments: 234"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
+      "title": "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect",
+      "slug": "2026-12-02-ford-recalls-700-000-vehicles-over-carbon-monoxide-safety-defect.html",
+      "path": "posts/2026-12-02-ford-recalls-700-000-vehicles-over-carbon-monoxide-safety-defect.html",
+      "date_iso": "2026-12-02T19:14:52+00:00",
+      "source": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
+      "summary": "Ford Motor is recalling certain Bronco Sport vehicles in which exhaust fumes can make their way into the car."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
+      "title": "Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference",
+      "slug": "2026-12-02-jensen-huang-surprises-audience-with-appearance-at-nvidia-s-gtc-conference.html",
+      "path": "posts/2026-12-02-jensen-huang-surprises-audience-with-appearance-at-nvidia-s-gtc-conference.html",
+      "date_iso": "2026-12-02T18:55:01+00:00",
+      "source": "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
+      "summary": "Nvidia’s Jensen Huang walked onstage at the GTC conference to applause and roars from the audience of about 500 people Wednesday."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50733624",
+      "title": "Zig gets improved float parser/formatter",
+      "slug": "2026-12-02-zig-gets-improved-float-parser-formatter.html",
+      "path": "posts/2026-12-02-zig-gets-improved-float-parser-formatter.html",
+      "date_iso": "2026-12-02T18:42:21+00:00",
+      "source": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "summary": "Article URL: https://codeberg.org/ziglang/zig/pulls/37793 Comments URL: https://news.ycombinator.com/item?id=50733624 Points: 228 # Comments: 56"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50733552",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "slug": "2026-12-02-amber-eye-a-slay-the-spire-engine-approaching-top-level-play.html",
+      "path": "posts/2026-12-02-amber-eye-a-slay-the-spire-engine-approaching-top-level-play.html",
+      "date_iso": "2026-12-02T18:38:35+00:00",
+      "source": "https://8e9f.github.io/amber_eye/",
+      "summary": "Article URL: https://8e9f.github.io/amber_eye/ Comments URL: https://news.ycombinator.com/item?id=50733552 Points: 226 # Comments: 99"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50733215",
+      "title": "AI adoption is an org design problem",
+      "slug": "2026-12-02-ai-adoption-is-an-org-design-problem.html",
+      "path": "posts/2026-12-02-ai-adoption-is-an-org-design-problem.html",
+      "date_iso": "2026-12-02T18:22:32+00:00",
+      "source": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "summary": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 153 # Comments: 133"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
+      "title": "California Judge Likely to Rule Against Tesla in Racism Case",
+      "slug": "2026-12-02-california-judge-likely-to-rule-against-tesla-in-racism-case.html",
+      "path": "posts/2026-12-02-california-judge-likely-to-rule-against-tesla-in-racism-case.html",
+      "date_iso": "2026-12-02T18:17:49+00:00",
+      "source": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
+      "summary": "A Tesla factory in Fremont, Calif. In an initial ruling, a judge found that Tesla had tolerated a culture of pervasive racism at its factory and other sites in the state."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50733083",
+      "title": "Laravel Go",
+      "slug": "2026-12-02-laravel-go.html",
+      "path": "posts/2026-12-02-laravel-go.html",
+      "date_iso": "2026-12-02T18:16:11+00:00",
+      "source": "https://github.com/laravel/go",
+      "summary": "Article URL: https://github.com/laravel/go Comments URL: https://news.ycombinator.com/item?id=50733083 Points: 220 # Comments: 166"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50732953",
+      "title": "Meta Announces IRL App",
+      "slug": "2026-12-02-meta-announces-irl-app.html",
+      "path": "posts/2026-12-02-meta-announces-irl-app.html",
+      "date_iso": "2026-12-02T18:07:08+00:00",
+      "source": "https://irl.meta.com/",
+      "summary": "Article URL: https://irl.meta.com/ Comments URL: https://news.ycombinator.com/item?id=50732953 Points: 150 # Comments: 171"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50732864",
+      "title": "The end of freelance web development",
+      "slug": "2026-12-02-the-end-of-freelance-web-development.html",
+      "path": "posts/2026-12-02-the-end-of-freelance-web-development.html",
+      "date_iso": "2026-12-02T18:00:41+00:00",
+      "source": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "summary": "Article URL: https://marcarea.com/weblog/2026/11/04/ai-and-me Comments URL: https://news.ycombinator.com/item?id=50732864 Points: 479 # Comments: 411"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50731512",
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "slug": "2026-12-02-b-c-home-suspected-of-hosting-north-korean-laptop-farm-raided-by-rcmp.html",
+      "path": "posts/2026-12-02-b-c-home-suspected-of-hosting-north-korean-laptop-farm-raided-by-rcmp.html",
+      "date_iso": "2026-12-02T16:35:22+00:00",
+      "source": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "summary": "Article URL: https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396 Comments URL: https://news.ycombinator.com/item?id=50731512 Points: 192 # Comments: 187"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50730738",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "slug": "2026-12-02-nsa-advises-immediate-transition-to-post-quantum-cryptography.html",
+      "path": "posts/2026-12-02-nsa-advises-immediate-transition-to-post-quantum-cryptography.html",
+      "date_iso": "2026-12-02T15:52:27+00:00",
+      "source": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ Comments URL: https://news.ycombinator.com/item?id=50730738 Points: 2148 # Comments: 1060"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html",
+      "title": "Silicon Valley’s Spying Problem Goes Beyond Nvidia",
+      "slug": "2026-12-02-silicon-valley-s-spying-problem-goes-beyond-nvidia.html",
+      "path": "posts/2026-12-02-silicon-valley-s-spying-problem-goes-beyond-nvidia.html",
+      "date_iso": "2026-12-02T14:14:44+00:00",
+      "source": "https://www.nytimes.com/2026/12/02/business/silicon-valley-spying-ai-nvidia.html",
+      "summary": "Major American technology companies have long been targets for foreign powers seeking to unlock their secrets, but the A.I. boom has raised the ante in the past half-decade."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+      "title": "Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas",
+      "slug": "2026-12-02-uber-and-hyundai-begin-driverless-taxi-rides-in-las-vegas.html",
+      "path": "posts/2026-12-02-uber-and-hyundai-begin-driverless-taxi-rides-in-las-vegas.html",
+      "date_iso": "2026-12-02T13:00:06+00:00",
+      "source": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+      "summary": "Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services."
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
       "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
       "slug": "2026-12-02-nvidia-s-jensen-huang-tells-congress-he-doesn-t-think-he-revealed-secrets-during-affair.html",
