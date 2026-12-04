@@ -1,6 +1,348 @@
 {
   "posts": [
     {
+      "id": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+      "title": "The Public Interrogation of Jensen Huang",
+      "slug": "2026-12-04-the-public-interrogation-of-jensen-huang.html",
+      "path": "posts/2026-12-04-the-public-interrogation-of-jensen-huang.html",
+      "date_iso": "2026-12-04T15:08:50+00:00",
+      "source": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+      "summary": "Jensen Huang, the chief executive of Nvidia, testified in the Senate on Thursday. “You don’t have credibility here,” one Republican senator told him."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+      "title": "Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest",
+      "slug": "2026-12-04-taiwan-chip-giant-s-u-s-factory-in-spotlight-amid-global-a-i-contest.html",
+      "path": "posts/2026-12-04-taiwan-chip-giant-s-u-s-factory-in-spotlight-amid-global-a-i-contest.html",
+      "date_iso": "2026-12-04T15:08:25+00:00",
+      "source": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+      "summary": "Nvidia’s chief executive, Jensen Huang, signed autographs for TSMC workers after speaking at the company’s facility in Phoenix in 2025."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50761388",
+      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+      "slug": "2026-12-04-richest-0-01-of-americans-now-hold-their-largest-share-of-wealth-in-us-history.html",
+      "path": "posts/2026-12-04-richest-0-01-of-americans-now-hold-their-largest-share-of-wealth-in-us-history.html",
+      "date_iso": "2026-12-04T14:37:23+00:00",
+      "source": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+      "summary": "Article URL: https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j Comments URL: https://news.ycombinator.com/item?id=50761388 Points: 47 # Comments: 26"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50760716",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "slug": "2026-12-04-fears-over-openai-missing-revenue-targets-prompt-tech-sell-off.html",
+      "path": "posts/2026-12-04-fears-over-openai-missing-revenue-targets-prompt-tech-sell-off.html",
+      "date_iso": "2026-12-04T13:52:04+00:00",
+      "source": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off Comments URL: https://news.ycombinator.com/item?id=50760716 Points: 45 # Comments: 12"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50760520",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "slug": "2026-12-04-google-sent-me-to-collections-gcp-s-20-min-ai-alert-fired-10h-late-76k-bill.html",
+      "path": "posts/2026-12-04-google-sent-me-to-collections-gcp-s-20-min-ai-alert-fired-10h-late-76k-bill.html",
+      "date_iso": "2026-12-04T13:35:38+00:00",
+      "source": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "summary": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 193 # Comments: 86"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50760374",
+      "title": "Why Aren't We Working Less?",
+      "slug": "2026-12-04-why-aren-t-we-working-less.html",
+      "path": "posts/2026-12-04-why-aren-t-we-working-less.html",
+      "date_iso": "2026-12-04T13:21:58+00:00",
+      "source": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "summary": "Article URL: https://teodordermendzhiev.com/writing/why-arent-we-working-less/ Comments URL: https://news.ycombinator.com/item?id=50760374 Points: 184 # Comments: 270"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50759957",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "slug": "2026-12-04-us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-x.html",
+      "path": "posts/2026-12-04-us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-x.html",
+      "date_iso": "2026-12-04T12:37:52+00:00",
+      "source": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "summary": "Article URL: https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/ Comments URL: https://news.ycombinator.com/item?id=50759957 Points: 141 # Comments: 50"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+      "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+      "slug": "2026-12-04-scams-lawsuits-and-data-centers-the-man-married-to-alice-huang.html",
+      "path": "posts/2026-12-04-scams-lawsuits-and-data-centers-the-man-married-to-alice-huang.html",
+      "date_iso": "2026-12-04T12:12:41+00:00",
+      "source": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+      "summary": "Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50759568",
+      "title": "Got PQC?",
+      "slug": "2026-12-04-got-pqc.html",
+      "path": "posts/2026-12-04-got-pqc.html",
+      "date_iso": "2026-12-04T11:50:20+00:00",
+      "source": "https://www.gotpqc.com",
+      "summary": "Article URL: https://www.gotpqc.com Comments URL: https://news.ycombinator.com/item?id=50759568 Points: 99 # Comments: 51"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html",
+      "title": "Can A.I. Help You Get a Second Date?",
+      "slug": "2026-12-04-can-a-i-help-you-get-a-second-date.html",
+      "path": "posts/2026-12-04-can-a-i-help-you-get-a-second-date.html",
+      "date_iso": "2026-12-04T11:08:37+00:00",
+      "source": "https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html",
+      "summary": "“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+      "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+      "slug": "2026-12-04-nvidia-s-future-is-one-of-unrelenting-scrutiny.html",
+      "path": "posts/2026-12-04-nvidia-s-future-is-one-of-unrelenting-scrutiny.html",
+      "date_iso": "2026-12-04T10:04:12+00:00",
+      "source": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+      "summary": "Jensen Huang, Nvidia’s chief executive, at a Senate Banking Committee hearing on Thursday."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html",
+      "title": "Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term?",
+      "slug": "2026-12-04-who-is-using-super-intelligence-trump-s-preferred-a-i-term.html",
+      "path": "posts/2026-12-04-who-is-using-super-intelligence-trump-s-preferred-a-i-term.html",
+      "date_iso": "2026-12-04T10:02:41+00:00",
+      "source": "https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html",
+      "summary": "An analysis of corporate filings, transcripts and social media posts shows the term is not being widely used."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html",
+      "title": "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?",
+      "slug": "2026-12-04-apple-and-amazon-want-to-help-us-remember-everything-is-this-a-good-idea.html",
+      "path": "posts/2026-12-04-apple-and-amazon-want-to-help-us-remember-everything-is-this-a-good-idea.html",
+      "date_iso": "2026-12-04T10:02:01+00:00",
+      "source": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html",
+      "summary": "The latest Apple Watch and a new Amazon bracelet use A.I. software to overhear and recap everyday chitchat. In our tests, it unnerved people around us."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/04/arts/best-video-games-2026.html",
+      "title": "10 Best Video Games of 2026: G.T.A. 6 and More",
+      "slug": "2026-12-04-10-best-video-games-of-2026-g-t-a-6-and-more.html",
+      "path": "posts/2026-12-04-10-best-video-games-of-2026-g-t-a-6-and-more.html",
+      "date_iso": "2026-12-04T10:00:46+00:00",
+      "source": "https://www.nytimes.com/2026/12/04/arts/best-video-games-2026.html",
+      "summary": "Many of the year’s standout games, including G.T.A. VI and Big Walk, are deeply concerned with relationships and what it means to find connection."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50758542",
+      "title": "An OS with no threads: The Actor Model",
+      "slug": "2026-12-04-an-os-with-no-threads-the-actor-model.html",
+      "path": "posts/2026-12-04-an-os-with-no-threads-the-actor-model.html",
+      "date_iso": "2026-12-04T09:34:13+00:00",
+      "source": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "summary": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 184 # Comments: 81"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50758376",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "slug": "2026-12-04-how-i-almost-found-the-emudhra-d-4-private-key.html",
+      "path": "posts/2026-12-04-how-i-almost-found-the-emudhra-d-4-private-key.html",
+      "date_iso": "2026-12-04T09:15:31+00:00",
+      "source": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "summary": "Article URL: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html Comments URL: https://news.ycombinator.com/item?id=50758376 Points: 248 # Comments: 44"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50757548",
+      "title": "Avoiding embarrassment is getting expensive",
+      "slug": "2026-12-04-avoiding-embarrassment-is-getting-expensive.html",
+      "path": "posts/2026-12-04-avoiding-embarrassment-is-getting-expensive.html",
+      "date_iso": "2026-12-04T07:29:18+00:00",
+      "source": "https://tornikeo.com/avoiding-embarrassment/",
+      "summary": "Article URL: https://tornikeo.com/avoiding-embarrassment/ Comments URL: https://news.ycombinator.com/item?id=50757548 Points: 271 # Comments: 175"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50757517",
+      "title": "Intellectual Debt After Generative AI",
+      "slug": "2026-12-04-intellectual-debt-after-generative-ai.html",
+      "path": "posts/2026-12-04-intellectual-debt-after-generative-ai.html",
+      "date_iso": "2026-12-04T07:24:44+00:00",
+      "source": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 295 # Comments: 251"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50757204",
+      "title": "Future of Software Is Open Source",
+      "slug": "2026-12-04-future-of-software-is-open-source.html",
+      "path": "posts/2026-12-04-future-of-software-is-open-source.html",
+      "date_iso": "2026-12-04T06:34:56+00:00",
+      "source": "https://bexx.io/post/future-of-software-is-open-source/",
+      "summary": "Article URL: https://bexx.io/post/future-of-software-is-open-source/ Comments URL: https://news.ycombinator.com/item?id=50757204 Points: 175 # Comments: 129"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50756729",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "slug": "2026-12-04-keeping-https-connections-safe-in-chrome.html",
+      "path": "posts/2026-12-04-keeping-https-connections-safe-in-chrome.html",
+      "date_iso": "2026-12-04T05:16:56+00:00",
+      "source": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "summary": "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/ Comments URL: https://news.ycombinator.com/item?id=50756729 Points: 397 # Comments: 217"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50756452",
+      "title": "Plain Text Accounting",
+      "slug": "2026-12-04-plain-text-accounting.html",
+      "path": "posts/2026-12-04-plain-text-accounting.html",
+      "date_iso": "2026-12-04T04:29:23+00:00",
+      "source": "https://plaintextaccounting.org/",
+      "summary": "Article URL: https://plaintextaccounting.org/ Comments URL: https://news.ycombinator.com/item?id=50756452 Points: 103 # Comments: 42"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50756380",
+      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+      "slug": "2026-12-04-memtest86-v9-10-adds-numa-support-for-multi-socket-servers.html",
+      "path": "posts/2026-12-04-memtest86-v9-10-adds-numa-support-for-multi-socket-servers.html",
+      "date_iso": "2026-12-04T04:17:06+00:00",
+      "source": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "summary": "Article URL: https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10 Comments URL: https://news.ycombinator.com/item?id=50756380 Points: 128 # Comments: 5"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50755448",
+      "title": "Qwen4-35B-A3B",
+      "slug": "2026-12-04-qwen4-35b-a3b.html",
+      "path": "posts/2026-12-04-qwen4-35b-a3b.html",
+      "date_iso": "2026-12-04T02:12:12+00:00",
+      "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 851 # Comments: 209"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50755297",
+      "title": "Am I a developer or just a good Googler? (2013)",
+      "slug": "2026-12-04-am-i-a-developer-or-just-a-good-googler-2013.html",
+      "path": "posts/2026-12-04-am-i-a-developer-or-just-a-good-googler-2013.html",
+      "date_iso": "2026-12-04T01:49:01+00:00",
+      "source": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+      "summary": "Article URL: https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler Comments URL: https://news.ycombinator.com/item?id=50755297 Points: 137 # Comments: 69"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50754860",
+      "title": "I quit big tech to build with AI",
+      "slug": "2026-12-04-i-quit-big-tech-to-build-with-ai.html",
+      "path": "posts/2026-12-04-i-quit-big-tech-to-build-with-ai.html",
+      "date_iso": "2026-12-04T00:55:48+00:00",
+      "source": "https://drawsolve.com/blog/building-with-ai",
+      "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an…"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
+      "title": "Jensen Huang’s New Jackets",
+      "slug": "2026-12-04-jensen-huang-s-new-jackets.html",
+      "path": "posts/2026-12-04-jensen-huang-s-new-jackets.html",
+      "date_iso": "2026-12-04T00:26:24+00:00",
+      "source": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
+      "summary": "Jensen Huang arriving at Capitol Hill on Tuesday in one of his alternate jackets."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
+      "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
+      "slug": "2026-12-03-senators-rebuke-nvidia-ceo-jensen-huang-in-combative-3-hour-hearing.html",
+      "path": "posts/2026-12-03-senators-rebuke-nvidia-ceo-jensen-huang-in-combative-3-hour-hearing.html",
+      "date_iso": "2026-12-03T22:43:33+00:00",
+      "source": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
+      "summary": "Nvidia’s chief executive, Jensen Huang, being sworn in for his hearing before the Senate banking committee on Thursday."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+      "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
+      "slug": "2026-12-03-unusual-orders-help-used-booksellers-stay-afloat-raising-questions-about-a-i-model-training.html",
+      "path": "posts/2026-12-03-unusual-orders-help-used-booksellers-stay-afloat-raising-questions-about-a-i-model-training.html",
+      "date_iso": "2026-12-03T21:46:45+00:00",
+      "source": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
+      "summary": "The orders are a windfall for sellers, but some suspect their books are being used to train artificial intelligence models they see as a threat to their livelihoods."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50752625",
+      "title": "Honeypots that hack the hacking agent back",
+      "slug": "2026-12-03-honeypots-that-hack-the-hacking-agent-back.html",
+      "path": "posts/2026-12-03-honeypots-that-hack-the-hacking-agent-back.html",
+      "date_iso": "2026-12-03T21:20:34+00:00",
+      "source": "https://github.com/NebuSec/ArtexPot",
+      "summary": "Article URL: https://github.com/NebuSec/ArtexPot Comments URL: https://news.ycombinator.com/item?id=50752625 Points: 136 # Comments: 37"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
+      "title": "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
+      "slug": "2026-12-03-nvidia-s-jensen-huang-faces-public-scolding-at-senate-hearing.html",
+      "path": "posts/2026-12-03-nvidia-s-jensen-huang-faces-public-scolding-at-senate-hearing.html",
+      "date_iso": "2026-12-03T20:49:07+00:00",
+      "source": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
+      "summary": "Jensen Huang was surrounded by photographers as he prepared to testify at a Senate hearing on Thursday."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50751970",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "slug": "2026-12-03-unmodified-748b-deepseek-v4-1-flash-on-one-rtx-4090.html",
+      "path": "posts/2026-12-03-unmodified-748b-deepseek-v4-1-flash-on-one-rtx-4090.html",
+      "date_iso": "2026-12-03T20:30:54+00:00",
+      "source": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 371 # Comments: 90"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+      "slug": "2026-12-03-amazon-anthropic-google-and-others-urge-encryption-updates-over-ai-concerns.html",
+      "path": "posts/2026-12-03-amazon-anthropic-google-and-others-urge-encryption-updates-over-ai-concerns.html",
+      "date_iso": "2026-12-03T20:29:08+00:00",
+      "source": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+      "summary": "U.S. cybersecurity agencies and tech companies urged security updates in response to the accelerating capabilities of artificial intelligence."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50751763",
+      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "slug": "2026-12-03-how-to-hard-fork-to-save-most-funds-in-a-quantum-emergency-2024.html",
+      "path": "posts/2026-12-03-how-to-hard-fork-to-save-most-funds-in-a-quantum-emergency-2024.html",
+      "date_iso": "2026-12-03T20:15:19+00:00",
+      "source": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "summary": "Article URL: https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901 Comments URL: https://news.ycombinator.com/item?id=50751763 Points: 179 # Comments: 73"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
+      "title": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
+      "slug": "2026-12-03-how-jensen-huang-operates-as-silicon-valley-s-most-powerful-deal-maker.html",
+      "path": "posts/2026-12-03-how-jensen-huang-operates-as-silicon-valley-s-most-powerful-deal-maker.html",
+      "date_iso": "2026-12-03T19:40:56+00:00",
+      "source": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
+      "summary": "Jensen Huang was invited by President Trump to join him for his summit with Chinese leader Xi Jinping in May."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
+      "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
+      "slug": "2026-12-03-meta-ordered-to-protect-users-from-a-i-scams-on-instagram-and-facebook.html",
+      "path": "posts/2026-12-03-meta-ordered-to-protect-users-from-a-i-scams-on-instagram-and-facebook.html",
+      "date_iso": "2026-12-03T19:11:34+00:00",
+      "source": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
+      "summary": "The European Commission has previously pushed Meta to change “addictive” design features and improve safeguards for children on its social media platforms."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
+      "title": "The Woman at the Center of the Nvidia Spy Saga",
+      "slug": "2026-12-03-the-woman-at-the-center-of-the-nvidia-spy-saga.html",
+      "path": "posts/2026-12-03-the-woman-at-the-center-of-the-nvidia-spy-saga.html",
+      "date_iso": "2026-12-03T11:00:10+00:00",
+      "source": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
+      "summary": "Alice Huang, left, greeting Jensen Huang in Taiwan in 2024."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html",
+      "title": "School Phone Ban Benefits Extend Well Beyond Test Scores, New Data Shows",
+      "slug": "2026-12-03-school-phone-ban-benefits-extend-well-beyond-test-scores-new-data-shows.html",
+      "path": "posts/2026-12-03-school-phone-ban-benefits-extend-well-beyond-test-scores-new-data-shows.html",
+      "date_iso": "2026-12-03T10:04:38+00:00",
+      "source": "https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html",
+      "summary": "A phone-free school may simply be “a place where students feel better,” a researcher said."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html",
+      "title": "Jensen Huang Faces Senate Grilling in First Public Testimony",
+      "slug": "2026-12-03-jensen-huang-faces-senate-grilling-in-first-public-testimony.html",
+      "path": "posts/2026-12-03-jensen-huang-faces-senate-grilling-in-first-public-testimony.html",
+      "date_iso": "2026-12-03T10:04:25+00:00",
+      "source": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-testimony.html",
+      "summary": "Jensen Huang, the chief executive of Nvidia, in the U.S. Capitol on Tuesday. He is scheduled to return on Thursday to testify before a Senate committee."
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=50741799",
       "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
       "slug": "2026-12-03-jiga-yc-w21-is-hiring-staff-product-manager-to-make-manufacturing-great-again.html",
