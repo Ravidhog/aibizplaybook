@@ -1,6 +1,231 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=50799662",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "slug": "2026-12-07-cohere-transcribe-2-open-weight-speech-recognition.html",
+      "path": "posts/2026-12-07-cohere-transcribe-2-open-weight-speech-recognition.html",
+      "date_iso": "2026-12-07T19:49:54+00:00",
+      "source": "https://cohere.com/blog/transcribe-2",
+      "summary": "Article URL: https://cohere.com/blog/transcribe-2 Comments URL: https://news.ycombinator.com/item?id=50799662 Points: 31 # Comments: 4"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50799396",
+      "title": "Disruption with GitHub Actions",
+      "slug": "2026-12-07-disruption-with-github-actions.html",
+      "path": "posts/2026-12-07-disruption-with-github-actions.html",
+      "date_iso": "2026-12-07T19:30:37+00:00",
+      "source": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "summary": "Article URL: https://www.githubstatus.com/incidents/53t083fsgv4t Comments URL: https://news.ycombinator.com/item?id=50799396 Points: 29 # Comments: 10"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50798961",
+      "title": "Security Incident Follow-Up",
+      "slug": "2026-12-07-security-incident-follow-up.html",
+      "path": "posts/2026-12-07-security-incident-follow-up.html",
+      "date_iso": "2026-12-07T18:57:37+00:00",
+      "source": "https://hex.pm/blog/security-incident-follow-up",
+      "summary": "Article URL: https://hex.pm/blog/security-incident-follow-up Comments URL: https://news.ycombinator.com/item?id=50798961 Points: 13 # Comments: 4"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50798828",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "slug": "2026-12-07-thank-you-hn-six-years-of-mathematics.html",
+      "path": "posts/2026-12-07-thank-you-hn-six-years-of-mathematics.html",
+      "date_iso": "2026-12-07T18:46:09+00:00",
+      "source": "https://news.ycombinator.com/item?id=50798828",
+      "summary": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of m…"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+      "title": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
+      "slug": "2026-12-07-how-china-exploited-a-loophole-to-access-nvidia-chips-and-american-money.html",
+      "path": "posts/2026-12-07-how-china-exploited-a-loophole-to-access-nvidia-chips-and-american-money.html",
+      "date_iso": "2026-12-07T18:07:03+00:00",
+      "source": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+      "summary": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+      "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
+      "slug": "2026-12-07-tesla-and-spacex-end-merger-talks-as-companies-disgree-on-valuation.html",
+      "path": "posts/2026-12-07-tesla-and-spacex-end-merger-talks-as-companies-disgree-on-valuation.html",
+      "date_iso": "2026-12-07T18:01:29+00:00",
+      "source": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+      "summary": "The merger of SpaceX and Tesla was meant to create a colossus in artificial intelligence."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50797973",
+      "title": "Ask HN: Is Learning a Waste of Time?",
+      "slug": "2026-12-07-ask-hn-is-learning-a-waste-of-time.html",
+      "path": "posts/2026-12-07-ask-hn-is-learning-a-waste-of-time.html",
+      "date_iso": "2026-12-07T17:37:36+00:00",
+      "source": "https://news.ycombinator.com/item?id=50797973",
+      "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, so…"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html",
+      "title": "Charles O’Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies",
+      "slug": "2026-12-07-charles-o-rear-whose-verdant-landscape-became-the-backdrop-for-windows-xp-dies.html",
+      "path": "posts/2026-12-07-charles-o-rear-whose-verdant-landscape-became-the-backdrop-for-windows-xp-dies.html",
+      "date_iso": "2026-12-07T17:20:15+00:00",
+      "source": "https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html",
+      "summary": "An advertisement in Beijing in 2001 featured the wallpaper “Bliss,” photographed by Charles O’Rear, for the release of Windows XP in China."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50797518",
+      "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+      "slug": "2026-12-07-converge-yc-s23-is-hiring-a-product-engineer-nyc.html",
+      "path": "posts/2026-12-07-converge-yc-s23-is-hiring-a-product-engineer-nyc.html",
+      "date_iso": "2026-12-07T17:01:25+00:00",
+      "source": "https://www.runconverge.com/careers/product-engineer",
+      "summary": "Article URL: https://www.runconverge.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=50797518 Points: 0 # Comments: 0"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50797510",
+      "title": "They are vibecoding in the field",
+      "slug": "2026-12-07-they-are-vibecoding-in-the-field.html",
+      "path": "posts/2026-12-07-they-are-vibecoding-in-the-field.html",
+      "date_iso": "2026-12-07T17:00:54+00:00",
+      "source": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "summary": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 208 # Comments: 128"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50797440",
+      "title": "GitHub needs collective moderation primitives",
+      "slug": "2026-12-07-github-needs-collective-moderation-primitives.html",
+      "path": "posts/2026-12-07-github-needs-collective-moderation-primitives.html",
+      "date_iso": "2026-12-07T16:54:26+00:00",
+      "source": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "summary": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 136 # Comments: 60"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50797321",
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "slug": "2026-12-07-small-acts-of-kindness-matter-more-than-you-think-2023.html",
+      "path": "posts/2026-12-07-small-acts-of-kindness-matter-more-than-you-think-2023.html",
+      "date_iso": "2026-12-07T16:44:34+00:00",
+      "source": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "summary": "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 128 # Comments: 65"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50797207",
+      "title": "Little Snitch 7 is available",
+      "slug": "2026-12-07-little-snitch-7-is-available.html",
+      "path": "posts/2026-12-07-little-snitch-7-is-available.html",
+      "date_iso": "2026-12-07T16:35:15+00:00",
+      "source": "https://www.obdev.at/products/littlesnitch/index.html",
+      "summary": "Article URL: https://www.obdev.at/products/littlesnitch/index.html Comments URL: https://news.ycombinator.com/item?id=50797207 Points: 175 # Comments: 101"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50797112",
+      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+      "slug": "2026-12-07-exit-signs-a-deep-dive-into-the-backhaul-infrastructure-of-residential-proxies.html",
+      "path": "posts/2026-12-07-exit-signs-a-deep-dive-into-the-backhaul-infrastructure-of-residential-proxies.html",
+      "date_iso": "2026-12-07T16:26:54+00:00",
+      "source": "https://arxiv.org/abs/2612.07426",
+      "summary": "Article URL: https://arxiv.org/abs/2612.07426 Comments URL: https://news.ycombinator.com/item?id=50797112 Points: 126 # Comments: 60"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50796504",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "slug": "2026-12-07-ask-hn-is-ai-skill-irrelevant.html",
+      "path": "posts/2026-12-07-ask-hn-is-ai-skill-irrelevant.html",
+      "date_iso": "2026-12-07T15:39:06+00:00",
+      "source": "https://news.ycombinator.com/item?id=50796504",
+      "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50796407",
+      "title": "Bento: Take Software Apart",
+      "slug": "2026-12-07-bento-take-software-apart.html",
+      "path": "posts/2026-12-07-bento-take-software-apart.html",
+      "date_iso": "2026-12-07T15:30:00+00:00",
+      "source": "https://takeitapart.app/",
+      "summary": "Article URL: https://takeitapart.app/ Comments URL: https://news.ycombinator.com/item?id=50796407 Points: 125 # Comments: 55"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50796259",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "slug": "2026-12-07-lawmakers-probe-data-security-at-id-verification-firms.html",
+      "path": "posts/2026-12-07-lawmakers-probe-data-security-at-id-verification-firms.html",
+      "date_iso": "2026-12-07T15:19:41+00:00",
+      "source": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/ Comments URL: https://news.ycombinator.com/item?id=50796259 Points: 124 # Comments: 50"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+      "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+      "slug": "2026-12-07-how-jensen-huang-avoids-paying-taxes-on-billions-worth-of-nvidia-shares.html",
+      "path": "posts/2026-12-07-how-jensen-huang-avoids-paying-taxes-on-billions-worth-of-nvidia-shares.html",
+      "date_iso": "2026-12-07T15:18:30+00:00",
+      "source": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+      "summary": "Jensen Huang with his wife, Lori. Though the inflation-adjusted wealth of America’s richest 0.1 percent has tripled over the past 25 years, estate tax revenue has fallen thanks to maneuvers like those Mr. Huang has used."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50795676",
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "slug": "2026-12-07-materia-ui-a-final-fantasy-vii-ui-component-library.html",
+      "path": "posts/2026-12-07-materia-ui-a-final-fantasy-vii-ui-component-library.html",
+      "date_iso": "2026-12-07T14:32:15+00:00",
+      "source": "https://www.materia-ui.com/",
+      "summary": "Article URL: https://www.materia-ui.com/ Comments URL: https://news.ycombinator.com/item?id=50795676 Points: 633 # Comments: 130"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50795410",
+      "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+      "slug": "2026-12-07-ask-hn-were-you-notified-by-doordash-about-its-274m-account-data-breach.html",
+      "path": "posts/2026-12-07-ask-hn-were-you-notified-by-doordash-about-its-274m-account-data-breach.html",
+      "date_iso": "2026-12-07T14:06:55+00:00",
+      "source": "https://news.ycombinator.com/item?id=50795410",
+      "summary": "This morning, I received a notification from Have I Been Pwned that my personal information was exposed in the October 2026 DoorDash data breach. According to HIBP, the compromised data includes names, email addresses, phone numbers and physical addresses. What caught my attenti…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50795092",
+      "title": "The Flattening of Culture Enters the A.I. Era",
+      "slug": "2026-12-07-the-flattening-of-culture-enters-the-a-i-era.html",
+      "path": "posts/2026-12-07-the-flattening-of-culture-enters-the-a-i-era.html",
+      "date_iso": "2026-12-07T13:37:15+00:00",
+      "source": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+      "summary": "Article URL: https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era Comments URL: https://news.ycombinator.com/item?id=50795092 Points: 136 # Comments: 103"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50794739",
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "slug": "2026-12-07-p-256-workhorse-elliptic-curve-dies-at-29.html",
+      "path": "posts/2026-12-07-p-256-workhorse-elliptic-curve-dies-at-29.html",
+      "date_iso": "2026-12-07T13:02:00+00:00",
+      "source": "https://www.int08h.com/post/p-256-obituary/",
+      "summary": "Article URL: https://www.int08h.com/post/p-256-obituary/ Comments URL: https://news.ycombinator.com/item?id=50794739 Points: 155 # Comments: 43"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50794287",
+      "title": "Tesla and SpaceX end talks over merger",
+      "slug": "2026-12-07-tesla-and-spacex-end-talks-over-merger.html",
+      "path": "posts/2026-12-07-tesla-and-spacex-end-talks-over-merger.html",
+      "date_iso": "2026-12-07T12:12:10+00:00",
+      "source": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "summary": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-... https://www.wsj.com/livecoverage/stock-market-today-dow-sp-5... Comments URL: https://news.ycombinator.com/item?id=50794287 Points: 250 # Comments: 386"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50794140",
+      "title": "The smooth 4D Poincaré conjecture is false",
+      "slug": "2026-12-07-the-smooth-4d-poincar-conjecture-is-false.html",
+      "path": "posts/2026-12-07-the-smooth-4d-poincar-conjecture-is-false.html",
+      "date_iso": "2026-12-07T11:53:21+00:00",
+      "source": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "summary": "Article URL: https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/ Comments URL: https://news.ycombinator.com/item?id=50794140 Points: 136 # Comments: 99"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
+      "title": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
+      "slug": "2026-12-06-james-russell-has-died-he-created-the-technology-behind-compact-discs.html",
+      "path": "posts/2026-12-06-james-russell-has-died-he-created-the-technology-behind-compact-discs.html",
+      "date_iso": "2026-12-06T16:24:50+00:00",
+      "source": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
+      "summary": "He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95."
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
       "title": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
       "slug": "2026-12-06-a-i-toys-remain-easy-to-buy-despite-efforts-to-keep-them-from-children.html",
