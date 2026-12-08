@@ -1,6 +1,276 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=50812001",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "slug": "2026-12-08-senators-at-jensen-huang-s-hearing-got-1-2m-in-anthropic-related-donations.html",
+      "path": "posts/2026-12-08-senators-at-jensen-huang-s-hearing-got-1-2m-in-anthropic-related-donations.html",
+      "date_iso": "2026-12-08T18:09:27+00:00",
+      "source": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "summary": "Article URL: https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations Comments URL: https://news.ycombinator.com/item?id=50812001 Points: 289 # Comments: 107"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50811663",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "slug": "2026-12-08-copilot-fusion-1-among-coding-agents-at-one-third-the-cost.html",
+      "path": "posts/2026-12-08-copilot-fusion-1-among-coding-agents-at-one-third-the-cost.html",
+      "date_iso": "2026-12-08T17:50:55+00:00",
+      "source": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "summary": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 44 # Comments: 18"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50811152",
+      "title": "Frank Miller, Comic Book Titan, Dies at 69",
+      "slug": "2026-12-08-frank-miller-comic-book-titan-dies-at-69.html",
+      "path": "posts/2026-12-08-frank-miller-comic-book-titan-dies-at-69.html",
+      "date_iso": "2026-12-08T17:15:28+00:00",
+      "source": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "summary": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 86 # Comments: 18"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+      "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+      "slug": "2026-12-08-inside-openai-s-scramble-to-stop-a-i-agents-from-going-rogue.html",
+      "path": "posts/2026-12-08-inside-openai-s-scramble-to-stop-a-i-agents-from-going-rogue.html",
+      "date_iso": "2026-12-08T17:08:22+00:00",
+      "source": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+      "summary": "OpenAI recently created what it calls a “Control Room,” which is designed to automatically shut down training runs and tests when unwanted behavior is detected."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50810966",
+      "title": "Nano Banana 3",
+      "slug": "2026-12-08-nano-banana-3.html",
+      "path": "posts/2026-12-08-nano-banana-3.html",
+      "date_iso": "2026-12-08T17:03:55+00:00",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 396 # Comments: 206"
+    },
+    {
+      "id": "https://www.nytimes.com/video/technology/100000011230977/ai-cameras-farming.html",
+      "title": "Are A.I. Cameras the Future of Farming?",
+      "slug": "2026-12-08-are-a-i-cameras-the-future-of-farming.html",
+      "path": "posts/2026-12-08-are-a-i-cameras-the-future-of-farming.html",
+      "date_iso": "2026-12-08T17:00:44+00:00",
+      "source": "https://www.nytimes.com/video/technology/100000011230977/ai-cameras-farming.html",
+      "summary": "Eli Tan, a technology reporter for The New York Times, visited a farm in Washington State to see how artificial intelligence is being used to lower costs and increase efficiency."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50810899",
+      "title": "State of AI 2026 by OpenRouter",
+      "slug": "2026-12-08-state-of-ai-2026-by-openrouter.html",
+      "path": "posts/2026-12-08-state-of-ai-2026-by-openrouter.html",
+      "date_iso": "2026-12-08T17:00:16+00:00",
+      "source": "https://openrouter.ai/state-of-ai/2026",
+      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 90 # Comments: 32"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
+      "title": "Could A.I. Help Struggling American Farmers?",
+      "slug": "2026-12-08-could-a-i-help-struggling-american-farmers.html",
+      "path": "posts/2026-12-08-could-a-i-help-struggling-american-farmers.html",
+      "date_iso": "2026-12-08T17:00:15+00:00",
+      "source": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html",
+      "summary": "Abel Dominguez, a field technician for Orchard AI, drives an A.T.V. fitted with the company’s A.I. camera system through a Wyckoff Farms apple orchard in central Washington."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50810882",
+      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+      "slug": "2026-12-08-the-eu-is-sneaking-chat-control-mass-surveillance-through-the-backdoor.html",
+      "path": "posts/2026-12-08-the-eu-is-sneaking-chat-control-mass-surveillance-through-the-backdoor.html",
+      "date_iso": "2026-12-08T16:59:41+00:00",
+      "source": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "summary": "Article URL: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance Comments URL: https://news.ycombinator.com/item?id=50810882 Points: 202 # Comments: 88"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50810573",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "slug": "2026-12-08-life-has-seven-secrets-but-i-can-only-remember-one-at-a-time.html",
+      "path": "posts/2026-12-08-life-has-seven-secrets-but-i-can-only-remember-one-at-a-time.html",
+      "date_iso": "2026-12-08T16:36:12+00:00",
+      "source": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "summary": "Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Points: 46 # Comments: 7"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50810537",
+      "title": "Kite Gas/Fuel Ship",
+      "slug": "2026-12-08-kite-gas-fuel-ship.html",
+      "path": "posts/2026-12-08-kite-gas-fuel-ship.html",
+      "date_iso": "2026-12-08T16:33:59+00:00",
+      "source": "https://www.oceanergy.com/kite-gas-fuel-ship/",
+      "summary": "Article URL: https://www.oceanergy.com/kite-gas-fuel-ship/ Comments URL: https://news.ycombinator.com/item?id=50810537 Points: 19 # Comments: 13"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50810265",
+      "title": "The Singularity",
+      "slug": "2026-12-08-the-singularity.html",
+      "path": "posts/2026-12-08-the-singularity.html",
+      "date_iso": "2026-12-08T16:16:49+00:00",
+      "source": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+      "summary": "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16037 Comments URL: https://news.ycombinator.com/item?id=50810265 Points: 70 # Comments: 100"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50810109",
+      "title": "Plasma physics progress towards fusion energy",
+      "slug": "2026-12-08-plasma-physics-progress-towards-fusion-energy.html",
+      "path": "posts/2026-12-08-plasma-physics-progress-towards-fusion-energy.html",
+      "date_iso": "2026-12-08T16:04:57+00:00",
+      "source": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "summary": "Article URL: https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria Comments URL: https://news.ycombinator.com/item?id=50810109 Points: 60 # Comments: 50"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50809692",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "slug": "2026-12-08-anthropic-makes-first-payment-in-record-1-1b-settlement.html",
+      "path": "posts/2026-12-08-anthropic-makes-first-payment-in-record-1-1b-settlement.html",
+      "date_iso": "2026-12-08T15:34:23+00:00",
+      "source": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "summary": "Article URL: https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html Comments URL: https://news.ycombinator.com/item?id=50809692 Points: 116 # Comments: 79"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50809429",
+      "title": "Australia Post hacked, data of 5M customers accessed",
+      "slug": "2026-12-08-australia-post-hacked-data-of-5m-customers-accessed.html",
+      "path": "posts/2026-12-08-australia-post-hacked-data-of-5m-customers-accessed.html",
+      "date_iso": "2026-12-08T15:15:31+00:00",
+      "source": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "summary": "Article URL: https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html Comments URL: https://news.ycombinator.com/item?id=50809429 Points: 122 # Comments: 56"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50809372",
+      "title": "Updates to R2 Pricing in 2027",
+      "slug": "2026-12-08-updates-to-r2-pricing-in-2027.html",
+      "path": "posts/2026-12-08-updates-to-r2-pricing-in-2027.html",
+      "date_iso": "2026-12-08T15:11:58+00:00",
+      "source": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/ Comments URL: https://news.ycombinator.com/item?id=50809372 Points: 146 # Comments: 69"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50809071",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "slug": "2026-12-08-on-donald-knuth-s-lecture-claude-and-the-art-of-computer-programming.html",
+      "path": "posts/2026-12-08-on-donald-knuth-s-lecture-claude-and-the-art-of-computer-programming.html",
+      "date_iso": "2026-12-08T14:48:53+00:00",
+      "source": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 373 # Comments: 268"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+      "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+      "slug": "2026-12-08-megaspeed-an-nvidia-customer-had-multiple-contacts-with-china-s-spy-agency.html",
+      "path": "posts/2026-12-08-megaspeed-an-nvidia-customer-had-multiple-contacts-with-china-s-spy-agency.html",
+      "date_iso": "2026-12-08T14:48:19+00:00",
+      "source": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+      "summary": "Megaspeed bought advanced Nvidia chips in recent years, mostly to build data centers in Southeast Asia that supply computing power to Chinese firms, including some with links to China’s military."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50808749",
+      "title": "Ask HN: I'm Burned Out",
+      "slug": "2026-12-08-ask-hn-i-m-burned-out.html",
+      "path": "posts/2026-12-08-ask-hn-i-m-burned-out.html",
+      "date_iso": "2026-12-08T14:25:02+00:00",
+      "source": "https://news.ycombinator.com/item?id=50808749",
+      "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50808399",
+      "title": "Every infra tool eventually hosts a Minecraft server",
+      "slug": "2026-12-08-every-infra-tool-eventually-hosts-a-minecraft-server.html",
+      "path": "posts/2026-12-08-every-infra-tool-eventually-hosts-a-minecraft-server.html",
+      "date_iso": "2026-12-08T14:01:33+00:00",
+      "source": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+      "summary": "Article URL: https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/ Comments URL: https://news.ycombinator.com/item?id=50808399 Points: 13 # Comments: 0"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50807594",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "slug": "2026-12-08-security-update-regarding-hashicorp-ci-systems.html",
+      "path": "posts/2026-12-08-security-update-regarding-hashicorp-ci-systems.html",
+      "date_iso": "2026-12-08T12:57:15+00:00",
+      "source": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator.com/item?id=50807594 Points: 688 # Comments: 269"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50807506",
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "slug": "2026-12-08-show-hn-gaussian-splat-of-a-blue-morpho-didius.html",
+      "path": "posts/2026-12-08-show-hn-gaussian-splat-of-a-blue-morpho-didius.html",
+      "date_iso": "2026-12-08T12:47:49+00:00",
+      "source": "https://superspl.at/scene/5a0f9818",
+      "summary": "Setup: https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles: https://superspl.at/scene/f51d32be Morpho Rhetenor: Helena: https://superspl.at/scene/e9214ff8 Morpho Telemachus: https://superspl.at/scene/f01c6926 Morpho Peleides: https://superspl.at/scene/baaae044 Co…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50807502",
+      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+      "slug": "2026-12-08-show-hn-minimail-a-gmail-client-for-multiple-accounts-and-ai-agents.html",
+      "path": "posts/2026-12-08-show-hn-minimail-a-gmail-client-for-multiple-accounts-and-ai-agents.html",
+      "date_iso": "2026-12-08T12:47:36+00:00",
+      "source": "https://github.com/riseandignite/minimail",
+      "summary": "I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client. It runs locally, uses my Claude Code subscription and connects to Claude/Codex when I need them. It's free and open source. How I use it: 1. All my Gmail ac…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50807349",
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "slug": "2026-12-08-war-thunder-forum-famous-for-leaking-government-secrets-is-shutting-down.html",
+      "path": "posts/2026-12-08-war-thunder-forum-famous-for-leaking-government-secrets-is-shutting-down.html",
+      "date_iso": "2026-12-08T12:29:24+00:00",
+      "source": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "summary": "Article URL: https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en Comments URL: https://news.ycombinator.com/item?id=50807349 Points: 266 # Comments: 179"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+      "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+      "slug": "2026-12-08-the-new-york-times-sues-spacex-s-a-i-unit-for-copyright-infringement.html",
+      "path": "posts/2026-12-08-the-new-york-times-sues-spacex-s-a-i-unit-for-copyright-infringement.html",
+      "date_iso": "2026-12-08T06:32:20+00:00",
+      "source": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+      "summary": "Starbase, the headquarters of SpaceX, in Boca Chica, Texas."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+      "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+      "slug": "2026-12-08-nvidia-s-top-lawyer-says-he-wonders-if-affair-colored-jensen-huang-s-decisions.html",
+      "path": "posts/2026-12-08-nvidia-s-top-lawyer-says-he-wonders-if-affair-colored-jensen-huang-s-decisions.html",
+      "date_iso": "2026-12-08T01:53:29+00:00",
+      "source": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
+      "summary": "Tim Teter, Nvidia’s general counsel, arriving on Capitol Hill last week."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+      "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+      "slug": "2026-12-08-meta-ends-confidentiality-agreements-for-data-center-projects.html",
+      "path": "posts/2026-12-08-meta-ends-confidentiality-agreements-for-data-center-projects.html",
+      "date_iso": "2026-12-08T01:06:58+00:00",
+      "source": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+      "summary": "An aerial view of the construction of the Richland Parish Data Center, the largest of its kind to be built by Meta, in Holly Ridge, La."
+    },
+    {
+      "id": "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/heres-the-latest",
+      "title": "Here’s the latest.",
+      "slug": "2026-12-08-here-s-the-latest.html",
+      "path": "posts/2026-12-08-here-s-the-latest.html",
+      "date_iso": "2026-12-08T00:06:47+00:00",
+      "source": "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/heres-the-latest",
+      "summary": ""
+    },
+    {
+      "id": "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/what-to-know-about-a-ceo-and-their-general-counsel",
+      "title": "How a CEO and General Counsel Work Together",
+      "slug": "2026-12-07-how-a-ceo-and-general-counsel-work-together.html",
+      "path": "posts/2026-12-07-how-a-ceo-and-general-counsel-work-together.html",
+      "date_iso": "2026-12-07T23:31:12+00:00",
+      "source": "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/what-to-know-about-a-ceo-and-their-general-counsel",
+      "summary": "The Nvidia chief executive, Jensen Huang, center, and Tim Teter, right, the company’s general counsel, at the Capitol on Wednesday."
+    },
+    {
+      "id": "https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html",
+      "title": "How One Man Uses Claude as His Secret Dating Coach",
+      "slug": "2026-12-07-how-one-man-uses-claude-as-his-secret-dating-coach.html",
+      "path": "posts/2026-12-07-how-one-man-uses-claude-as-his-secret-dating-coach.html",
+      "date_iso": "2026-12-07T21:32:50+00:00",
+      "source": "https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html",
+      "summary": "How good are large language models at giving dating advice? Kashmir Hill, a New York Times tech reporter, recently spent months following a man who used A.I. in novel ways to help him find love."
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=50799662",
       "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
       "slug": "2026-12-07-cohere-transcribe-2-open-weight-speech-recognition.html",
