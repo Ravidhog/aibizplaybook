@@ -1,6 +1,213 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=50829167",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "slug": "2026-12-09-olo-a-whole-desktop-for-linux-in-the-spirit-of-beos.html",
+      "path": "posts/2026-12-09-olo-a-whole-desktop-for-linux-in-the-spirit-of-beos.html",
+      "date_iso": "2026-12-09T21:29:44+00:00",
+      "source": "https://olo-desktop.com/",
+      "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 19 # Comments: 3"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+      "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+      "slug": "2026-12-09-house-votes-to-ban-sales-of-chinese-cars-in-the-u-s.html",
+      "path": "posts/2026-12-09-house-votes-to-ban-sales-of-chinese-cars-in-the-u-s.html",
+      "date_iso": "2026-12-09T21:22:53+00:00",
+      "source": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+      "summary": "The law has strong support from lawmakers in both parties."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50828982",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "slug": "2026-12-09-after-oakland-installed-classroom-air-purifiers-kids-missed-less-school.html",
+      "path": "posts/2026-12-09-after-oakland-installed-classroom-air-purifiers-kids-missed-less-school.html",
+      "date_iso": "2026-12-09T21:16:45+00:00",
+      "source": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "summary": "Article URL: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/ Comments URL: https://news.ycombinator.com/item?id=50828982 Points: 3 # Comments: 0"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50828924",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "slug": "2026-12-09-backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin.html",
+      "path": "posts/2026-12-09-backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin.html",
+      "date_iso": "2026-12-09T21:12:15+00:00",
+      "source": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "summary": "Article URL: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/ Comments URL: https://news.ycombinator.com/item?id=50828924 Points: 34 # Comments: 7"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50828826",
+      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
+      "slug": "2026-12-09-google-says-13-quantum-computers-could-crack-a-bitcoin-key-in-21-seconds.html",
+      "path": "posts/2026-12-09-google-says-13-quantum-computers-could-crack-a-bitcoin-key-in-21-seconds.html",
+      "date_iso": "2026-12-09T21:04:49+00:00",
+      "source": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+      "summary": "Article URL: https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds Comments URL: https://news.ycombinator.com/item?id=50828826 Points: 55 # Comments: 32"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50828791",
+      "title": "How much water and electricity does AI use?",
+      "slug": "2026-12-09-how-much-water-and-electricity-does-ai-use.html",
+      "path": "posts/2026-12-09-how-much-water-and-electricity-does-ai-use.html",
+      "date_iso": "2026-12-09T21:02:22+00:00",
+      "source": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "summary": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Comments URL: https://news.ycombinator.com/item?id=50828791 Points: 64 # Comments: 56"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50828710",
+      "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+      "slug": "2026-12-09-chatgpt-flattering-a-17-year-old-for-fantasizing-about-carrying-out-a-shooting.html",
+      "path": "posts/2026-12-09-chatgpt-flattering-a-17-year-old-for-fantasizing-about-carrying-out-a-shooting.html",
+      "date_iso": "2026-12-09T20:56:23+00:00",
+      "source": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+      "summary": "Article URL: https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l Comments URL: https://news.ycombinator.com/item?id=50828710 Points: 48 # Comments: 15"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50828392",
+      "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+      "slug": "2026-12-09-microsoft-patches-1-300-flaws-warns-of-exchange-zero-day.html",
+      "path": "posts/2026-12-09-microsoft-patches-1-300-flaws-warns-of-exchange-zero-day.html",
+      "date_iso": "2026-12-09T20:34:25+00:00",
+      "source": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/ Comments URL: https://news.ycombinator.com/item?id=50828392 Points: 27 # Comments: 10"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50828344",
+      "title": "Plants That Live Off Fungi",
+      "slug": "2026-12-09-plants-that-live-off-fungi.html",
+      "path": "posts/2026-12-09-plants-that-live-off-fungi.html",
+      "date_iso": "2026-12-09T20:29:36+00:00",
+      "source": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+      "summary": "Article URL: https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html Comments URL: https://news.ycombinator.com/item?id=50828344 Points: 16 # Comments: 1"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+      "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
+      "slug": "2026-12-09-how-anthropic-s-ai-discovery-ignited-a-race-to-protect-the-internet.html",
+      "path": "posts/2026-12-09-how-anthropic-s-ai-discovery-ignited-a-race-to-protect-the-internet.html",
+      "date_iso": "2026-12-09T20:08:15+00:00",
+      "source": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
+      "summary": "Anthropic researchers addressed top internet companies and government bodies like the National Security Agency at its headquarters in San Francisco last Wednesday."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50827884",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "slug": "2026-12-09-libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech.html",
+      "path": "posts/2026-12-09-libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech.html",
+      "date_iso": "2026-12-09T19:55:07+00:00",
+      "source": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "summary": "Article URL: https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394 Comments URL: https://news.ycombinator.com/item?id=50827884 Points: 207 # Comments: 52"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50827147",
+      "title": "GPUI Has Its Own Repository",
+      "slug": "2026-12-09-gpui-has-its-own-repository.html",
+      "path": "posts/2026-12-09-gpui-has-its-own-repository.html",
+      "date_iso": "2026-12-09T19:05:35+00:00",
+      "source": "https://zed.dev/blog/gpui-own-repository",
+      "summary": "Article URL: https://zed.dev/blog/gpui-own-repository Comments URL: https://news.ycombinator.com/item?id=50827147 Points: 72 # Comments: 13"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50826852",
+      "title": "France bill would jail Monero and crypto-mixer users for five years",
+      "slug": "2026-12-09-france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years.html",
+      "path": "posts/2026-12-09-france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years.html",
+      "date_iso": "2026-12-09T18:48:27+00:00",
+      "source": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+      "summary": "Article URL: https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s Comments URL: https://news.ycombinator.com/item?id=50826852 Points: 186 # Comments: 165"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50826766",
+      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "slug": "2026-12-09-anthropic-ceo-approved-torrenting-pirated-books-for-ai-training.html",
+      "path": "posts/2026-12-09-anthropic-ceo-approved-torrenting-pirated-books-for-ai-training.html",
+      "date_iso": "2026-12-09T18:43:50+00:00",
+      "source": "https://twitter.com/i/trending/2130681329087906197",
+      "summary": "Article URL: https://twitter.com/i/trending/2130681329087906197 Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 260 # Comments: 116"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50826435",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "slug": "2026-12-09-kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges.html",
+      "path": "posts/2026-12-09-kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges.html",
+      "date_iso": "2026-12-09T18:24:12+00:00",
+      "source": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "summary": "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges Comments URL: https://news.ycombinator.com/item?id=50826435 Points: 202 # Comments: 68"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50826406",
+      "title": "Proofs for Free",
+      "slug": "2026-12-09-proofs-for-free.html",
+      "path": "posts/2026-12-09-proofs-for-free.html",
+      "date_iso": "2026-12-09T18:22:51+00:00",
+      "source": "https://elm-lang.org/news/proofs-for-free",
+      "summary": "Article URL: https://elm-lang.org/news/proofs-for-free Comments URL: https://news.ycombinator.com/item?id=50826406 Points: 120 # Comments: 34"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50826306",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "slug": "2026-12-09-the-internet-needs-new-locks-don-t-let-nsa-pick-them.html",
+      "path": "posts/2026-12-09-the-internet-needs-new-locks-don-t-let-nsa-pick-them.html",
+      "date_iso": "2026-12-09T18:16:47+00:00",
+      "source": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "summary": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/ Comments URL: https://news.ycombinator.com/item?id=50826306 Points: 466 # Comments: 136"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50825328",
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "slug": "2026-12-09-anthropic-tries-to-block-claude-from-being-used-to-crack-security-systems.html",
+      "path": "posts/2026-12-09-anthropic-tries-to-block-claude-from-being-used-to-crack-security-systems.html",
+      "date_iso": "2026-12-09T17:06:21+00:00",
+      "source": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "summary": "Article URL: https://www.bbc.com/news/articles/cmg46px4gee7o Comments URL: https://news.ycombinator.com/item?id=50825328 Points: 191 # Comments: 178"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50825254",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "slug": "2026-12-09-hashicorp-has-identified-unauthorized-access-to-hcp-terraform.html",
+      "path": "posts/2026-12-09-hashicorp-has-identified-unauthorized-access-to-hcp-terraform.html",
+      "date_iso": "2026-12-09T17:01:47+00:00",
+      "source": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844 Comments URL: https://news.ycombinator.com/item?id=50825254 Points: 295 # Comments: 91"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50823377",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "slug": "2026-12-09-theta-a-foundation-model-trained-on-neural-network-weights-directly.html",
+      "path": "posts/2026-12-09-theta-a-foundation-model-trained-on-neural-network-weights-directly.html",
+      "date_iso": "2026-12-09T14:59:58+00:00",
+      "source": "https://weightspacelabs.ai/theta/",
+      "summary": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 427 # Comments: 153"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50823019",
+      "title": "Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers",
+      "slug": "2026-12-09-show-hn-the-sticker-kitchen-turn-one-photo-into-fun-physical-vinyl-stickers.html",
+      "path": "posts/2026-12-09-show-hn-the-sticker-kitchen-turn-one-photo-into-fun-physical-vinyl-stickers.html",
+      "date_iso": "2026-12-09T14:30:26+00:00",
+      "source": "https://thestickerkitchen.com",
+      "summary": "Hi HN! Me and my wife have been working on The Sticker Kitchen for the last few months, a microservice where you upload an image and get 6 high-quality dishwasher-safe vinyl stickers mailed to you. We've just received our first sample batches from the printer and we were surpris…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50822639",
+      "title": "SwiftCrossUI",
+      "slug": "2026-12-09-swiftcrossui.html",
+      "path": "posts/2026-12-09-swiftcrossui.html",
+      "date_iso": "2026-12-09T13:57:57+00:00",
+      "source": "https://swiftcrossui.dev",
+      "summary": "Article URL: https://swiftcrossui.dev Comments URL: https://news.ycombinator.com/item?id=50822639 Points: 141 # Comments: 39"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/09/movies/14th-musk-documentaries-ai.html",
+      "title": "This Was the Year A.I. in Documentaries Became (Worryingly) Widespread",
+      "slug": "2026-12-09-this-was-the-year-a-i-in-documentaries-became-worryingly-widespread.html",
+      "path": "posts/2026-12-09-this-was-the-year-a-i-in-documentaries-became-worryingly-widespread.html",
+      "date_iso": "2026-12-09T10:02:30+00:00",
+      "source": "https://www.nytimes.com/2026/12/09/movies/14th-musk-documentaries-ai.html",
+      "summary": "The altered images can be distracting or puzzling but never seem essential. The filmmakers say such tools create deeper connections for the audience. Do they?"
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=50812001",
       "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
       "slug": "2026-12-08-senators-at-jensen-huang-s-hearing-got-1-2m-in-anthropic-related-donations.html",
