@@ -1,6 +1,204 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=50870018",
+      "title": "I found re-used images in Alzheimer's papers",
+      "slug": "2026-12-12-i-found-re-used-images-in-alzheimer-s-papers.html",
+      "path": "posts/2026-12-12-i-found-re-used-images-in-alzheimer-s-papers.html",
+      "date_iso": "2026-12-12T21:44:48+00:00",
+      "source": "https://science.caseyhandmer.com/alzheimers/",
+      "summary": "Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 91 # Comments: 33"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50869932",
+      "title": "Ask HN: How unsafe are old devices?",
+      "slug": "2026-12-12-ask-hn-how-unsafe-are-old-devices.html",
+      "path": "posts/2026-12-12-ask-hn-how-unsafe-are-old-devices.html",
+      "date_iso": "2026-12-12T21:36:41+00:00",
+      "source": "https://news.ycombinator.com/item?id=50869932",
+      "summary": "I read a news article that was quite sensationalist about \"the hackpocalypse\" urging us to throwaway our old routers and start hoarding toilet paper. But I made me wonder: my kids have hand me down android phones to play games on. I'm order to install things from the play store…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50869920",
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "slug": "2026-12-12-openai-claims-a-proof-of-schanuel-s-conjecture-pdf.html",
+      "path": "posts/2026-12-12-openai-claims-a-proof-of-schanuel-s-conjecture-pdf.html",
+      "date_iso": "2026-12-12T21:35:37+00:00",
+      "source": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50869920 Points: 64 # Comments: 20"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50869674",
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "slug": "2026-12-12-zinc-an-ocaml-bytecode-cpu-on-fpga.html",
+      "path": "posts/2026-12-12-zinc-an-ocaml-bytecode-cpu-on-fpga.html",
+      "date_iso": "2026-12-12T21:13:04+00:00",
+      "source": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "summary": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 36 # Comments: 0"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50869673",
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "slug": "2026-12-12-ai-has-cracked-russia-s-doomsday-radio-the-most-famous-numbers-station.html",
+      "path": "posts/2026-12-12-ai-has-cracked-russia-s-doomsday-radio-the-most-famous-numbers-station.html",
+      "date_iso": "2026-12-12T21:12:56+00:00",
+      "source": "https://100toolkit.com/blog/uvb-76/",
+      "summary": "Article URL: https://100toolkit.com/blog/uvb-76/ Comments URL: https://news.ycombinator.com/item?id=50869673 Points: 35 # Comments: 9"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50869237",
+      "title": "Solid PODS – Open standard file system to solve Major Data Breaches",
+      "slug": "2026-12-12-solid-pods-open-standard-file-system-to-solve-major-data-breaches.html",
+      "path": "posts/2026-12-12-solid-pods-open-standard-file-system-to-solve-major-data-breaches.html",
+      "date_iso": "2026-12-12T20:27:23+00:00",
+      "source": "https://solidcommunity.au/",
+      "summary": "Article URL: https://solidcommunity.au/ Comments URL: https://news.ycombinator.com/item?id=50869237 Points: 8 # Comments: 4"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50869171",
+      "title": "Cat Petting Simulator",
+      "slug": "2026-12-12-cat-petting-simulator.html",
+      "path": "posts/2026-12-12-cat-petting-simulator.html",
+      "date_iso": "2026-12-12T20:19:27+00:00",
+      "source": "https://pet-the-cat.pages.dev/",
+      "summary": "Article URL: https://pet-the-cat.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50869171 Points: 16 # Comments: 7"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50869011",
+      "title": "Deconstructing Creativity [pdf]",
+      "slug": "2026-12-12-deconstructing-creativity-pdf.html",
+      "path": "posts/2026-12-12-deconstructing-creativity-pdf.html",
+      "date_iso": "2026-12-12T20:03:57+00:00",
+      "source": "https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf",
+      "summary": "Article URL: https://repository.essex.ac.uk/1280/1/Deconstructing_Creativity.pdf Comments URL: https://news.ycombinator.com/item?id=50869011 Points: 18 # Comments: 1"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50868442",
+      "title": "Show HN: OiaPeda, a tiny jukebox on your home WiFi",
+      "slug": "2026-12-12-show-hn-oiapeda-a-tiny-jukebox-on-your-home-wifi.html",
+      "path": "posts/2026-12-12-show-hn-oiapeda-a-tiny-jukebox-on-your-home-wifi.html",
+      "date_iso": "2026-12-12T19:07:04+00:00",
+      "source": "https://github.com/victorcarrico/oiapeda",
+      "summary": "Just a one-prompt vibecoded script that I'm using with my wife as we work in the same room. edit: junkbox -> jukebox lol Comments URL: https://news.ycombinator.com/item?id=50868442 Points: 19 # Comments: 9"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50868134",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "slug": "2026-12-12-show-hn-fixing-ikea-s-locked-air-monitor-by-writing-to-its-sensor-s-i-c-bus.html",
+      "path": "posts/2026-12-12-show-hn-fixing-ikea-s-locked-air-monitor-by-writing-to-its-sensor-s-i-c-bus.html",
+      "date_iso": "2026-12-12T18:35:46+00:00",
+      "source": "https://github.com/tuct/alpstuga-esphome",
+      "summary": "Article URL: https://github.com/tuct/alpstuga-esphome Comments URL: https://news.ycombinator.com/item?id=50868134 Points: 33 # Comments: 8"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50867875",
+      "title": "The abc conjecture [pdf]",
+      "slug": "2026-12-12-the-abc-conjecture-pdf.html",
+      "path": "posts/2026-12-12-the-abc-conjecture-pdf.html",
+      "date_iso": "2026-12-12T18:11:14+00:00",
+      "source": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 417 # Comments: 412"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50867755",
+      "title": "Show HN: Hacker News Power Tools",
+      "slug": "2026-12-12-show-hn-hacker-news-power-tools.html",
+      "path": "posts/2026-12-12-show-hn-hacker-news-power-tools.html",
+      "date_iso": "2026-12-12T17:58:30+00:00",
+      "source": "https://veeragoni.github.io/hackernews-powertools/",
+      "summary": "I built this because its fun and useful. I hope many of you found it useful as well (pre-reqsuisite: Tampermonkey) dark theme AI Summaries using in built-browser AI or ChatPanel thread insights (links shared, top commenters, top threads) split-view like inbox Graph view and hugg…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50867684",
+      "title": "QEMU is wasting your time",
+      "slug": "2026-12-12-qemu-is-wasting-your-time.html",
+      "path": "posts/2026-12-12-qemu-is-wasting-your-time.html",
+      "date_iso": "2026-12-12T17:52:08+00:00",
+      "source": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "summary": "Article URL: https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time Comments URL: https://news.ycombinator.com/item?id=50867684 Points: 109 # Comments: 43"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50867581",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "slug": "2026-12-12-mediatek-ap-driver-wpa2-wpa3-auth-bypass-sae-key-recovery-pre-auth-dos-more.html",
+      "path": "posts/2026-12-12-mediatek-ap-driver-wpa2-wpa3-auth-bypass-sae-key-recovery-pre-auth-dos-more.html",
+      "date_iso": "2026-12-12T17:42:47+00:00",
+      "source": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 230 # Comments: 53"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50867211",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "slug": "2026-12-12-critical-security-update-in-home-assistant-2026-12-2.html",
+      "path": "posts/2026-12-12-critical-security-update-in-home-assistant-2026-12-2.html",
+      "date_iso": "2026-12-12T17:04:55+00:00",
+      "source": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "summary": "https://lwn.net/Articles/1113166/ https://blog.trailofbits.com/2026/12/10/unpatched-critical-v... Comments URL: https://news.ycombinator.com/item?id=50867211 Points: 114 # Comments: 113"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50867196",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "slug": "2026-12-12-tabletop-beamer-atmospheric-projection-mapping-for-tabletop-board-games.html",
+      "path": "posts/2026-12-12-tabletop-beamer-atmospheric-projection-mapping-for-tabletop-board-games.html",
+      "date_iso": "2026-12-12T17:02:50+00:00",
+      "source": "https://github.com/McFredward/TableTop-Beamer",
+      "summary": "Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 217 # Comments: 47"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50866224",
+      "title": "Where we live, and where we don't",
+      "slug": "2026-12-12-where-we-live-and-where-we-don-t.html",
+      "path": "posts/2026-12-12-where-we-live-and-where-we-don-t.html",
+      "date_iso": "2026-12-12T15:10:30+00:00",
+      "source": "https://wherewelive.bogachev.fr/",
+      "summary": "Article URL: https://wherewelive.bogachev.fr/ Comments URL: https://news.ycombinator.com/item?id=50866224 Points: 143 # Comments: 57"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50866006",
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "slug": "2026-12-12-ptolemy-a-3d-accelerated-mac-os-9-and-x-emulator-for-apple-silicon.html",
+      "path": "posts/2026-12-12-ptolemy-a-3d-accelerated-mac-os-9-and-x-emulator-for-apple-silicon.html",
+      "date_iso": "2026-12-12T14:46:13+00:00",
+      "source": "https://github.com/dadanobel/ptolemy",
+      "summary": "Article URL: https://github.com/dadanobel/ptolemy Comments URL: https://news.ycombinator.com/item?id=50866006 Points: 85 # Comments: 26"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50865757",
+      "title": "Ask HN: What are your favorite niche books?",
+      "slug": "2026-12-12-ask-hn-what-are-your-favorite-niche-books.html",
+      "path": "posts/2026-12-12-ask-hn-what-are-your-favorite-niche-books.html",
+      "date_iso": "2026-12-12T14:19:14+00:00",
+      "source": "https://news.ycombinator.com/item?id=50865757",
+      "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the ones above are Pan by Knut Hamsun - fiction/philosohy Emilia Galotti - Play/fiction Main criteria is o…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50865101",
+      "title": "Show HN: No Slop UI",
+      "slug": "2026-12-12-show-hn-no-slop-ui.html",
+      "path": "posts/2026-12-12-show-hn-no-slop-ui.html",
+      "date_iso": "2026-12-12T12:34:40+00:00",
+      "source": "https://no-slop-ui.dev/",
+      "summary": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd app…"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+      "title": "Iran War Could Usher in a New Energy World Order",
+      "slug": "2026-12-12-iran-war-could-usher-in-a-new-energy-world-order.html",
+      "path": "posts/2026-12-12-iran-war-could-usher-in-a-new-energy-world-order.html",
+      "date_iso": "2026-12-12T10:01:04+00:00",
+      "source": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
+      "summary": "A tanker at the Port of Fujairah in the United Arab Emirates. This year, the war with Iran is poised to cut the world’s demand for oil by around 2.6 percent."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+      "title": "Police Turn to A.I., Seeking More Tools to Help Solve Gun Crime",
+      "slug": "2026-12-12-police-turn-to-a-i-seeking-more-tools-to-help-solve-gun-crime.html",
+      "path": "posts/2026-12-12-police-turn-to-a-i-seeking-more-tools-to-help-solve-gun-crime.html",
+      "date_iso": "2026-12-12T10:00:09+00:00",
+      "source": "https://www.nytimes.com/2026/12/12/us/politics/ai-gun-crime-revelen-police.html",
+      "summary": "Detective Ronald Phillips, a criminal investigator for the New Castle County Police Department in Delaware, demonstrates how investigators use an A.I.-powered program called Revelen to analyze bullet casings from a crime scene."
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=50860580",
       "title": "Cosmopolitan v5.0",
       "slug": "2026-12-11-cosmopolitan-v5-0.html",
