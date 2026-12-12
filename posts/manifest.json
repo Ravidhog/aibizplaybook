@@ -1,6 +1,222 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=50860580",
+      "title": "Cosmopolitan v5.0",
+      "slug": "2026-12-11-cosmopolitan-v5-0.html",
+      "path": "posts/2026-12-11-cosmopolitan-v5-0.html",
+      "date_iso": "2026-12-11T23:10:41+00:00",
+      "source": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "summary": "Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 39 # Comments: 3"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50860362",
+      "title": "PostHog got attacked and what we're doing about it",
+      "slug": "2026-12-11-posthog-got-attacked-and-what-we-re-doing-about-it.html",
+      "path": "posts/2026-12-11-posthog-got-attacked-and-what-we-re-doing-about-it.html",
+      "date_iso": "2026-12-11T22:46:00+00:00",
+      "source": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "summary": "Article URL: https://posthog.com/blog/posthog-attack-dec-2026 Comments URL: https://news.ycombinator.com/item?id=50860362 Points: 35 # Comments: 16"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50859662",
+      "title": "Detecting unreported random number generation in scientific papers",
+      "slug": "2026-12-11-detecting-unreported-random-number-generation-in-scientific-papers.html",
+      "path": "posts/2026-12-11-detecting-unreported-random-number-generation-in-scientific-papers.html",
+      "date_iso": "2026-12-11T21:40:53+00:00",
+      "source": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "summary": "Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 43 # Comments: 4"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50859578",
+      "title": "Portable Markdown – A PDF Alternative",
+      "slug": "2026-12-11-portable-markdown-a-pdf-alternative.html",
+      "path": "posts/2026-12-11-portable-markdown-a-pdf-alternative.html",
+      "date_iso": "2026-12-11T21:32:56+00:00",
+      "source": "https://portablemarkdown.com",
+      "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 115 # Comments: 53"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50859459",
+      "title": "A kind thing more people should do",
+      "slug": "2026-12-11-a-kind-thing-more-people-should-do.html",
+      "path": "posts/2026-12-11-a-kind-thing-more-people-should-do.html",
+      "date_iso": "2026-12-11T21:23:24+00:00",
+      "source": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "summary": "Article URL: https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/ Comments URL: https://news.ycombinator.com/item?id=50859459 Points: 48 # Comments: 11"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50859326",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "slug": "2026-12-11-gpt-6-3-astra-is-1-point-behind-claude-fable-5-2-at-4x-lower-cost-per-task.html",
+      "path": "posts/2026-12-11-gpt-6-3-astra-is-1-point-behind-claude-fable-5-2-at-4x-lower-cost-per-task.html",
+      "date_iso": "2026-12-11T21:12:51+00:00",
+      "source": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 156 # Comments: 57"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50858627",
+      "title": "IBM banning communications about HashiCorp incident",
+      "slug": "2026-12-11-ibm-banning-communications-about-hashicorp-incident.html",
+      "path": "posts/2026-12-11-ibm-banning-communications-about-hashicorp-incident.html",
+      "date_iso": "2026-12-11T20:17:24+00:00",
+      "source": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642 Comments URL: https://news.ycombinator.com/item?id=50858627 Points: 264 # Comments: 69"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50858350",
+      "title": "Designing fault-tolerant industrial networks: Lessons learned the hard way",
+      "slug": "2026-12-11-designing-fault-tolerant-industrial-networks-lessons-learned-the-hard-way.html",
+      "path": "posts/2026-12-11-designing-fault-tolerant-industrial-networks-lessons-learned-the-hard-way.html",
+      "date_iso": "2026-12-11T19:56:12+00:00",
+      "source": "https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn",
+      "summary": "Article URL: https://iiotjob.com/blog/designing-fault-tolerant-industrial-networks-lessons-only-senior-engineers-learn Comments URL: https://news.ycombinator.com/item?id=50858350 Points: 48 # Comments: 3"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+      "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+      "slug": "2026-12-11-hack-exposes-passport-details-of-prince-harry-bill-gates-and-more-leaders.html",
+      "path": "posts/2026-12-11-hack-exposes-passport-details-of-prince-harry-bill-gates-and-more-leaders.html",
+      "date_iso": "2026-12-11T19:37:27+00:00",
+      "source": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+      "summary": "A passport control point at the Nnamdi Azikiwe International Airport in Abuja, Nigeria, in 2020."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50857431",
+      "title": "GPT-6.3 Astra",
+      "slug": "2026-12-11-gpt-6-3-astra.html",
+      "path": "posts/2026-12-11-gpt-6-3-astra.html",
+      "date_iso": "2026-12-11T18:57:48+00:00",
+      "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 979 # Comments: 551"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50857365",
+      "title": "Jank is being renamed to ClojureNative",
+      "slug": "2026-12-11-jank-is-being-renamed-to-clojurenative.html",
+      "path": "posts/2026-12-11-jank-is-being-renamed-to-clojurenative.html",
+      "date_iso": "2026-12-11T18:53:40+00:00",
+      "source": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "summary": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 249 # Comments: 51"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50856949",
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "slug": "2026-12-11-risc-v-isa-manuals-ratified-as-iso-iec-26791-international-standards.html",
+      "path": "posts/2026-12-11-risc-v-isa-manuals-ratified-as-iso-iec-26791-international-standards.html",
+      "date_iso": "2026-12-11T18:23:01+00:00",
+      "source": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "summary": "Article URL: https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/ Comments URL: https://news.ycombinator.com/item?id=50856949 Points: 74 # Comments: 22"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50856761",
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "slug": "2026-12-11-msnightmare-researcher-who-disclosed-14-windows-zero-days-reportedly-dead.html",
+      "path": "posts/2026-12-11-msnightmare-researcher-who-disclosed-14-windows-zero-days-reportedly-dead.html",
+      "date_iso": "2026-12-11T18:09:45+00:00",
+      "source": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "summary": "https://x.com/0x0SojalSec/status/2131363096803586440 https://x.com/frenlick/status/2131201312100688370 https://cybernews.com/security/nightmare-eclipse-abdelhamid-... Comments URL: https://news.ycombinator.com/item?id=50856761 Points: 448 # Comments: 227"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50856699",
+      "title": "Crush v1.0",
+      "slug": "2026-12-11-crush-v1-0.html",
+      "path": "posts/2026-12-11-crush-v1-0.html",
+      "date_iso": "2026-12-11T18:05:42+00:00",
+      "source": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "summary": "https://github.com/charmbracelet/crush Comments URL: https://news.ycombinator.com/item?id=50856699 Points: 161 # Comments: 112"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50856392",
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "slug": "2026-12-11-lean-is-cool-but-have-you-heard-of-dafny.html",
+      "path": "posts/2026-12-11-lean-is-cool-but-have-you-heard-of-dafny.html",
+      "date_iso": "2026-12-11T17:42:32+00:00",
+      "source": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "summary": "Article URL: https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny Comments URL: https://news.ycombinator.com/item?id=50856392 Points: 146 # Comments: 48"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50856305",
+      "title": "Secret Squares: Why Do Quadratic Forms Rule Physics?",
+      "slug": "2026-12-11-secret-squares-why-do-quadratic-forms-rule-physics.html",
+      "path": "posts/2026-12-11-secret-squares-why-do-quadratic-forms-rule-physics.html",
+      "date_iso": "2026-12-11T17:36:09+00:00",
+      "source": "https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/",
+      "summary": "Article URL: https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/ Comments URL: https://news.ycombinator.com/item?id=50856305 Points: 70 # Comments: 46"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50855968",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "slug": "2026-12-11-evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforcement-learning.html",
+      "path": "posts/2026-12-11-evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforcement-learning.html",
+      "date_iso": "2026-12-11T17:12:56+00:00",
+      "source": "https://arxiv.org/abs/2509.24372",
+      "summary": "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 167 # Comments: 37"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50855390",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "slug": "2026-12-11-claude-suspected-i-was-removing-drm-from-kindle-books-i-own-and-shut-itself-down.html",
+      "path": "posts/2026-12-11-claude-suspected-i-was-removing-drm-from-kindle-books-i-own-and-shut-itself-down.html",
+      "date_iso": "2026-12-11T16:36:22+00:00",
+      "source": "https://twitter.com/jcenters/status/2131159012800626885",
+      "summary": "Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 297 # Comments: 232"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50854831",
+      "title": "Ask HN: Technical books for learning AI?",
+      "slug": "2026-12-11-ask-hn-technical-books-for-learning-ai.html",
+      "path": "posts/2026-12-11-ask-hn-technical-books-for-learning-ai.html",
+      "date_iso": "2026-12-11T15:57:15+00:00",
+      "source": "https://news.ycombinator.com/item?id=50854831",
+      "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 91…"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+      "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
+      "slug": "2026-12-11-new-permitting-law-will-lead-to-more-power-lines-and-pipelines.html",
+      "path": "posts/2026-12-11-new-permitting-law-will-lead-to-more-power-lines-and-pipelines.html",
+      "date_iso": "2026-12-11T15:27:08+00:00",
+      "source": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+      "summary": "Transmission lines are among the kinds of energy projects that are expected to benefit from the new law. Environmentalists and Native Americans have critiqued the legislation."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50854365",
+      "title": "Drones that land on live power lines and recharge from the magnetic field",
+      "slug": "2026-12-11-drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field.html",
+      "path": "posts/2026-12-11-drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field.html",
+      "date_iso": "2026-12-11T15:26:35+00:00",
+      "source": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+      "summary": "Article URL: https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/ Comments URL: https://news.ycombinator.com/item?id=50854365 Points: 91 # Comments: 37"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50853931",
+      "title": "Radius",
+      "slug": "2026-12-11-radius.html",
+      "path": "posts/2026-12-11-radius.html",
+      "date_iso": "2026-12-11T14:57:28+00:00",
+      "source": "https://earendil.com/posts/radius/",
+      "summary": "Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 233 # Comments: 175"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html",
+      "title": "The Chips at the Center of Everything",
+      "slug": "2026-12-11-the-chips-at-the-center-of-everything.html",
+      "path": "posts/2026-12-11-the-chips-at-the-center-of-everything.html",
+      "date_iso": "2026-12-11T12:56:05+00:00",
+      "source": "https://www.nytimes.com/2026/12/11/podcasts/hardfork-chips-nvidia.html",
+      "summary": "“What exactly is a microchip?”"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html",
+      "title": "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.",
+      "slug": "2026-12-11-meet-the-new-movie-supervillain-his-power-is-money-and-his-lair-is-silicon-valley.html",
+      "path": "posts/2026-12-11-meet-the-new-movie-supervillain-his-power-is-money-and-his-lair-is-silicon-valley.html",
+      "date_iso": "2026-12-11T10:00:46+00:00",
+      "source": "https://www.nytimes.com/2026/12/11/magazine/movie-supervillain-tech-bros.html",
+      "summary": "Films and TV shows are portraying tech titans less as visionaries and more as evil geniuses driven by greed."
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
       "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
       "slug": "2026-12-10-jensen-huang-pledges-to-remake-nvidia-s-chip-business-to-prevent-smuggling.html",
