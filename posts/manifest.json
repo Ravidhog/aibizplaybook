@@ -1,6 +1,195 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=50881180",
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "slug": "2026-12-13-native-macos-on-oneplus-pad-2-pro.html",
+      "path": "posts/2026-12-13-native-macos-on-oneplus-pad-2-pro.html",
+      "date_iso": "2026-12-13T21:00:41+00:00",
+      "source": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "summary": "Article URL: https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md Comments URL: https://news.ycombinator.com/item?id=50881180 Points: 42 # Comments: 12"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50881178",
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "slug": "2026-12-13-bild-ai-yc-w25-is-a-founding-product-engineer.html",
+      "path": "posts/2026-12-13-bild-ai-yc-w25-is-a-founding-product-engineer.html",
+      "date_iso": "2026-12-13T21:00:31+00:00",
+      "source": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "summary": "Article URL: https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036 Comments URL: https://news.ycombinator.com/item?id=50881178 Points: 0 # Comments: 0"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50880582",
+      "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+      "slug": "2026-12-13-checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026.html",
+      "path": "posts/2026-12-13-checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026.html",
+      "date_iso": "2026-12-13T20:14:45+00:00",
+      "source": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+      "summary": "Article URL: https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/ Comments URL: https://news.ycombinator.com/item?id=50880582 Points: 25 # Comments: 8"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50880426",
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "slug": "2026-12-13-ask-hn-what-are-you-working-on-december-2026.html",
+      "path": "posts/2026-12-13-ask-hn-what-are-you-working-on-december-2026.html",
+      "date_iso": "2026-12-13T19:58:37+00:00",
+      "source": "https://news.ycombinator.com/item?id=50880426",
+      "summary": "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 88 # Comments: 295"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50880412",
+      "title": "Global Azure Outage",
+      "slug": "2026-12-13-global-azure-outage.html",
+      "path": "posts/2026-12-13-global-azure-outage.html",
+      "date_iso": "2026-12-13T19:57:19+00:00",
+      "source": "https://azure.status.microsoft/en-us/status",
+      "summary": "Article URL: https://azure.status.microsoft/en-us/status Comments URL: https://news.ycombinator.com/item?id=50880412 Points: 93 # Comments: 18"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50880229",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "slug": "2026-12-13-linux-for-m4-macs-with-vulkan-1-4-m5-launch-imminent-gravity-linux-release.html",
+      "path": "posts/2026-12-13-linux-for-m4-macs-with-vulkan-1-4-m5-launch-imminent-gravity-linux-release.html",
+      "date_iso": "2026-12-13T19:39:58+00:00",
+      "source": "https://gravitylinux.org/blog/m4-release/",
+      "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 207 # Comments: 83"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50879862",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "slug": "2026-12-13-ai-is-writing-the-equivalent-of-the-public-internet-every-15-days.html",
+      "path": "posts/2026-12-13-ai-is-writing-the-equivalent-of-the-public-internet-every-15-days.html",
+      "date_iso": "2026-12-13T19:06:06+00:00",
+      "source": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 244 # Comments: 199"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50879762",
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "slug": "2026-12-13-google-fi-adds-verizon-as-a-second-5g-network.html",
+      "path": "posts/2026-12-13-google-fi-adds-verizon-as-a-second-5g-network.html",
+      "date_iso": "2026-12-13T18:56:23+00:00",
+      "source": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "summary": "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n... https://arstechnica.com/google/2026/11/google-fi-adds-suppor... Comments URL: https://news.ycombinator.com/item?id=50879762 Points: 108 # Comments: 75"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50879699",
+      "title": "Consider the Lobster (2004) [pdf]",
+      "slug": "2026-12-13-consider-the-lobster-2004-pdf.html",
+      "path": "posts/2026-12-13-consider-the-lobster-2004-pdf.html",
+      "date_iso": "2026-12-13T18:50:14+00:00",
+      "source": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
+      "summary": "Article URL: https://www.columbia.edu/~col8/lobsterarticle.pdf Comments URL: https://news.ycombinator.com/item?id=50879699 Points: 80 # Comments: 21"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50878383",
+      "title": "A Language for Nobody",
+      "slug": "2026-12-13-a-language-for-nobody.html",
+      "path": "posts/2026-12-13-a-language-for-nobody.html",
+      "date_iso": "2026-12-13T16:38:05+00:00",
+      "source": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "summary": "Article URL: https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/ Comments URL: https://news.ycombinator.com/item?id=50878383 Points: 46 # Comments: 20"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50877748",
+      "title": "Rust Needs to Decentralize",
+      "slug": "2026-12-13-rust-needs-to-decentralize.html",
+      "path": "posts/2026-12-13-rust-needs-to-decentralize.html",
+      "date_iso": "2026-12-13T15:46:35+00:00",
+      "source": "https://jyn.dev/rust-needs-to-decentralize/",
+      "summary": "Article URL: https://jyn.dev/rust-needs-to-decentralize/ Comments URL: https://news.ycombinator.com/item?id=50877748 Points: 129 # Comments: 73"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50876802",
+      "title": "First steps on a new server",
+      "slug": "2026-12-13-first-steps-on-a-new-server.html",
+      "path": "posts/2026-12-13-first-steps-on-a-new-server.html",
+      "date_iso": "2026-12-13T14:28:14+00:00",
+      "source": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 328 # Comments: 158"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50876782",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "slug": "2026-12-13-deterministic-bittorrent-infohashes-for-open-weight-models.html",
+      "path": "posts/2026-12-13-deterministic-bittorrent-infohashes-for-open-weight-models.html",
+      "date_iso": "2026-12-13T14:26:20+00:00",
+      "source": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "summary": "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points: 211 # Comments: 37"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50876644",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "slug": "2026-12-13-i-turned-my-hometown-into-a-144-km-open-world-by-talking-to-an-old-echo-dot.html",
+      "path": "posts/2026-12-13-i-turned-my-hometown-into-a-144-km-open-world-by-talking-to-an-old-echo-dot.html",
+      "date_iso": "2026-12-13T14:14:38+00:00",
+      "source": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 266 # Comments: 133"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50876124",
+      "title": "Ask HN: Best Podcasts of 2026?",
+      "slug": "2026-12-13-ask-hn-best-podcasts-of-2026.html",
+      "path": "posts/2026-12-13-ask-hn-best-podcasts-of-2026.html",
+      "date_iso": "2026-12-13T13:22:22+00:00",
+      "source": "https://news.ycombinator.com/item?id=50876124",
+      "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint Comments URL: https://news.ycombinator.com/item?id=50876124 Points: 130 # Comments: 189"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50875702",
+      "title": "Apple's password reset was offline with error 503",
+      "slug": "2026-12-13-apple-s-password-reset-was-offline-with-error-503.html",
+      "path": "posts/2026-12-13-apple-s-password-reset-was-offline-with-error-503.html",
+      "date_iso": "2026-12-13T12:37:27+00:00",
+      "source": "https://iforgot.apple.com/",
+      "summary": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 356 # Comments: 203"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50875205",
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "slug": "2026-12-13-engineered-fabric-cools-skin-by-up-to-12-c-in-extreme-heat.html",
+      "path": "posts/2026-12-13-engineered-fabric-cools-skin-by-up-to-12-c-in-extreme-heat.html",
+      "date_iso": "2026-12-13T11:30:43+00:00",
+      "source": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 225 # Comments: 106"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50874752",
+      "title": "Disappearing White Christmas",
+      "slug": "2026-12-13-disappearing-white-christmas.html",
+      "path": "posts/2026-12-13-disappearing-white-christmas.html",
+      "date_iso": "2026-12-13T10:33:27+00:00",
+      "source": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 356 # Comments: 192"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50873078",
+      "title": "Memory safe C and C++, checked at compile time",
+      "slug": "2026-12-13-memory-safe-c-and-c-checked-at-compile-time.html",
+      "path": "posts/2026-12-13-memory-safe-c-and-c-checked-at-compile-time.html",
+      "date_iso": "2026-12-13T05:21:47+00:00",
+      "source": "https://safe-c-project.github.io/",
+      "summary": "Article URL: https://safe-c-project.github.io/ Comments URL: https://news.ycombinator.com/item?id=50873078 Points: 327 # Comments: 234"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50872798",
+      "title": "Ask HN: What are you optimistic about?",
+      "slug": "2026-12-13-ask-hn-what-are-you-optimistic-about.html",
+      "path": "posts/2026-12-13-ask-hn-what-are-you-optimistic-about.html",
+      "date_iso": "2026-12-13T04:16:47+00:00",
+      "source": "https://news.ycombinator.com/item?id=50872798",
+      "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-question/what-are-you-optimistic-about) Comments URL: https://news.ycombinator.com/item?id=50872798 Poin…"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
+      "title": "San Francisco Hosts a Jensen Huang Look-Alike Contest",
+      "slug": "2026-12-12-san-francisco-hosts-a-jensen-huang-look-alike-contest.html",
+      "path": "posts/2026-12-12-san-francisco-hosts-a-jensen-huang-look-alike-contest.html",
+      "date_iso": "2026-12-12T23:53:22+00:00",
+      "source": "https://www.nytimes.com/2026/12/12/technology/san-francisco-jensen-huang-look-alike-contest.html",
+      "summary": "Contestants in the Jensen Huang look-alike contest lined up in San Francisco’s Mission Dolores Park on Saturday afternoon. All, of course, wore leather jackets."
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=50870018",
       "title": "I found re-used images in Alzheimer's papers",
       "slug": "2026-12-12-i-found-re-used-images-in-alzheimer-s-papers.html",
