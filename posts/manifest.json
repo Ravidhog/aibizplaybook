@@ -1,6 +1,240 @@
 {
   "posts": [
     {
+      "id": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+      "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+      "slug": "2026-12-15-2-white-house-aides-played-role-in-helping-trump-reassure-nvidia-about-huang.html",
+      "path": "posts/2026-12-15-2-white-house-aides-played-role-in-helping-trump-reassure-nvidia-about-huang.html",
+      "date_iso": "2026-12-15T02:29:27+00:00",
+      "source": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+      "summary": "Nvidia chief executive Jensen Huang departs Capitol Hill after testifying before the House Permanent Select Committee on Intelligence in a closed-door, classified hearing on Thursday."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50899866",
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "slug": "2026-12-15-kill-your-darlings-your-network-edge-needs-to-go.html",
+      "path": "posts/2026-12-15-kill-your-darlings-your-network-edge-needs-to-go.html",
+      "date_iso": "2026-12-15T01:44:10+00:00",
+      "source": "https://taggart-tech.com/edge/",
+      "summary": "Article URL: https://taggart-tech.com/edge/ Comments URL: https://news.ycombinator.com/item?id=50899866 Points: 23 # Comments: 4"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50899849",
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "slug": "2026-12-15-haiku-activity-and-contract-report-november-2026.html",
+      "path": "posts/2026-12-15-haiku-activity-and-contract-report-november-2026.html",
+      "date_iso": "2026-12-15T01:41:33+00:00",
+      "source": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "summary": "Article URL: https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026 Comments URL: https://news.ycombinator.com/item?id=50899849 Points: 21 # Comments: 4"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50899414",
+      "title": "Vaught's Conjecture Is False",
+      "slug": "2026-12-15-vaught-s-conjecture-is-false.html",
+      "path": "posts/2026-12-15-vaught-s-conjecture-is-false.html",
+      "date_iso": "2026-12-15T00:42:17+00:00",
+      "source": "https://hexagonmath.org/2612.01919v1",
+      "summary": "Article URL: https://hexagonmath.org/2612.01919v1 Comments URL: https://news.ycombinator.com/item?id=50899414 Points: 16 # Comments: 9"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50899404",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "slug": "2026-12-15-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling.html",
+      "path": "posts/2026-12-15-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling.html",
+      "date_iso": "2026-12-15T00:41:50+00:00",
+      "source": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "summary": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 196 # Comments: 84"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50897868",
+      "title": "360-JEPA: Latent Prediction Is All You Need (2026)",
+      "slug": "2026-12-14-360-jepa-latent-prediction-is-all-you-need-2026.html",
+      "path": "posts/2026-12-14-360-jepa-latent-prediction-is-all-you-need-2026.html",
+      "date_iso": "2026-12-14T22:02:43+00:00",
+      "source": "https://deepcybo-physai.github.io/360-JEPA/",
+      "summary": "Article URL: https://deepcybo-physai.github.io/360-JEPA/ Comments URL: https://news.ycombinator.com/item?id=50897868 Points: 40 # Comments: 3"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50897197",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "slug": "2026-12-14-unauthorized-access-to-the-information-system-of-france-s-ministry-of-finance.html",
+      "path": "posts/2026-12-14-unauthorized-access-to-the-information-system-of-france-s-ministry-of-finance.html",
+      "date_iso": "2026-12-14T21:12:33+00:00",
+      "source": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 144 # Comments: 35"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50896804",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "slug": "2026-12-14-macbooks-can-feel-what-you-type-read-keystrokes-from-the-built-in-motion-sensor.html",
+      "path": "posts/2026-12-14-macbooks-can-feel-what-you-type-read-keystrokes-from-the-built-in-motion-sensor.html",
+      "date_iso": "2026-12-14T20:43:21+00:00",
+      "source": "https://github.com/ds-kimi/keytremor",
+      "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 209 # Comments: 70"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50896194",
+      "title": "Ant Colony Simulation",
+      "slug": "2026-12-14-ant-colony-simulation.html",
+      "path": "posts/2026-12-14-ant-colony-simulation.html",
+      "date_iso": "2026-12-14T20:04:48+00:00",
+      "source": "https://antcolonysimulation.com/",
+      "summary": "Article URL: https://antcolonysimulation.com/ Comments URL: https://news.ycombinator.com/item?id=50896194 Points: 127 # Comments: 31"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50895419",
+      "title": "Technical Review at Oxide",
+      "slug": "2026-12-14-technical-review-at-oxide.html",
+      "path": "posts/2026-12-14-technical-review-at-oxide.html",
+      "date_iso": "2026-12-14T19:25:33+00:00",
+      "source": "https://rfd.shared.oxide.computer/rfd/0801",
+      "summary": "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 222 # Comments: 66"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50895210",
+      "title": "I got hacked and now treat local security with more care",
+      "slug": "2026-12-14-i-got-hacked-and-now-treat-local-security-with-more-care.html",
+      "path": "posts/2026-12-14-i-got-hacked-and-now-treat-local-security-with-more-care.html",
+      "date_iso": "2026-12-14T19:14:50+00:00",
+      "source": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 197 # Comments: 74"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50895017",
+      "title": "Skydive",
+      "slug": "2026-12-14-skydive.html",
+      "path": "posts/2026-12-14-skydive.html",
+      "date_iso": "2026-12-14T19:02:44+00:00",
+      "source": "https://openai.com/index/meet-skydive/",
+      "summary": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 1128 # Comments: 1022"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50894740",
+      "title": "Simulating iOS and Android",
+      "slug": "2026-12-14-simulating-ios-and-android.html",
+      "path": "posts/2026-12-14-simulating-ios-and-android.html",
+      "date_iso": "2026-12-14T18:45:56+00:00",
+      "source": "https://peachsim.com/why",
+      "summary": "Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 164 # Comments: 27"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50894458",
+      "title": "Permission received from Arm to keep running this site",
+      "slug": "2026-12-14-permission-received-from-arm-to-keep-running-this-site.html",
+      "path": "posts/2026-12-14-permission-received-from-arm-to-keep-running-this-site.html",
+      "date_iso": "2026-12-14T18:28:49+00:00",
+      "source": "https://arm.jonpalmisc.com/?date=20261214",
+      "summary": "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 722 # Comments: 82"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50894420",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "slug": "2026-12-14-wait-till-ai-turns-its-attention-to-papers-in-the-humanities-and-social-sciences.html",
+      "path": "posts/2026-12-14-wait-till-ai-turns-its-attention-to-papers-in-the-humanities-and-social-sciences.html",
+      "date_iso": "2026-12-14T18:25:33+00:00",
+      "source": "https://twitter.com/paulg/status/2132515722815316160",
+      "summary": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 92 # Comments: 109"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50894248",
+      "title": "No home",
+      "slug": "2026-12-14-no-home.html",
+      "path": "posts/2026-12-14-no-home.html",
+      "date_iso": "2026-12-14T18:15:13+00:00",
+      "source": "https://ethanmarcotte.com/wrote/no-home/",
+      "summary": "Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 349 # Comments: 126"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50893962",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "slug": "2026-12-14-i-cut-gta-online-loading-times-by-70-2021.html",
+      "path": "posts/2026-12-14-i-cut-gta-online-loading-times-by-70-2021.html",
+      "date_iso": "2026-12-14T18:00:33+00:00",
+      "source": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "summary": "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 278 # Comments: 115"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50893491",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "slug": "2026-12-14-us-cybersecurity-firm-kryptos-logic-provided-code-which-powered-predator-spyware.html",
+      "path": "posts/2026-12-14-us-cybersecurity-firm-kryptos-logic-provided-code-which-powered-predator-spyware.html",
+      "date_iso": "2026-12-14T17:30:31+00:00",
+      "source": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "summary": "Article URL: https://www.lighthousereports.com/investigation/hidden-exploits/ Comments URL: https://news.ycombinator.com/item?id=50893491 Points: 216 # Comments: 25"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50893397",
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "slug": "2026-12-14-show-hn-grad-open-source-post-training-stack-for-developers.html",
+      "path": "posts/2026-12-14-show-hn-grad-open-source-post-training-stack-for-developers.html",
+      "date_iso": "2026-12-14T17:25:06+00:00",
+      "source": "https://github.com/gradiated/grad",
+      "summary": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with. we'd already been reviewing traces every week for the last 2 years t…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50893169",
+      "title": "Gemini Agent",
+      "slug": "2026-12-14-gemini-agent.html",
+      "path": "posts/2026-12-14-gemini-agent.html",
+      "date_iso": "2026-12-14T17:12:31+00:00",
+      "source": "https://gemini.google/overview/agent/",
+      "summary": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 441 # Comments: 216"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50892557",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "slug": "2026-12-14-nih-director-says-havana-syndrome-research-was-manipulated-unethical.html",
+      "path": "posts/2026-12-14-nih-director-says-havana-syndrome-research-was-manipulated-unethical.html",
+      "date_iso": "2026-12-14T16:41:25+00:00",
+      "source": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "summary": "https://www.politico.com/news/2026/12/09/nih-bhattacharya-ha... https://www.thecipherbrief.com/inside-the-cia-havana-syndrom... https://www.axios.com/2026/12/08/havana-syndrome-cia-cover-u... Comments URL: https://news.ycombinator.com/item?id=50892557 Points: 129 # Comments: 112"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+      "slug": "2026-12-14-the-deepening-challenges-facing-a-i-data-center-companies.html",
+      "path": "posts/2026-12-14-the-deepening-challenges-facing-a-i-data-center-companies.html",
+      "date_iso": "2026-12-14T16:04:10+00:00",
+      "source": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "summary": "The floor of the New York Stock Exchange. The stock market is wobbling as “neoclouds,” the companies that provide A.I. computing power, find it tougher to raise money."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
+      "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
+      "slug": "2026-12-14-g-m-and-ford-race-to-try-to-catch-up-to-china-on-batteries.html",
+      "path": "posts/2026-12-14-g-m-and-ford-race-to-try-to-catch-up-to-china-on-batteries.html",
+      "date_iso": "2026-12-14T15:49:50+00:00",
+      "source": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
+      "summary": "At the General Motor’s lab, minerals and chemicals churn inside giant stainless steel vats to create a secret sauce for electric vehicle batteries."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+      "slug": "2026-12-14-microsoft-outage-affects-cloud-services-a-month-after-major-disruption.html",
+      "path": "posts/2026-12-14-microsoft-outage-affects-cloud-services-a-month-after-major-disruption.html",
+      "date_iso": "2026-12-14T11:40:20+00:00",
+      "source": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+      "summary": "The Indian airline IndiGo was one of the companies affected by the Microsoft Azure outage."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+      "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+      "slug": "2026-12-14-privately-held-start-ups-like-openai-are-making-investors-rich-few-can-participate.html",
+      "path": "posts/2026-12-14-privately-held-start-ups-like-openai-are-making-investors-rich-few-can-participate.html",
+      "date_iso": "2026-12-14T10:01:39+00:00",
+      "source": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+      "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
+      "title": "U.N. Outlines A.I.’s Potential for Child Harm in New Report",
+      "slug": "2026-12-14-u-n-outlines-a-i-s-potential-for-child-harm-in-new-report.html",
+      "path": "posts/2026-12-14-u-n-outlines-a-i-s-potential-for-child-harm-in-new-report.html",
+      "date_iso": "2026-12-14T00:00:05+00:00",
+      "source": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html",
+      "summary": "Dario Amodei, a co-founder and the chief executive of Anthropic, delivered remarks by video at the United Nations headquarters in New York in September."
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=50881180",
       "title": "Native macOS on OnePlus Pad 2 Pro",
       "slug": "2026-12-13-native-macos-on-oneplus-pad-2-pro.html",
