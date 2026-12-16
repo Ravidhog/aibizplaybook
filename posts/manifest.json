@@ -1,6 +1,222 @@
 {
   "posts": [
     {
+      "id": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+      "slug": "2026-12-16-google-agrees-to-pay-1-billion-and-let-students-search-online-without-a-i.html",
+      "path": "posts/2026-12-16-google-agrees-to-pay-1-billion-and-let-students-search-online-without-a-i.html",
+      "date_iso": "2026-12-16T17:41:25+00:00",
+      "source": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "summary": "Demonstrators gathered outside Google’s offices in Chicago last month to protest the company’s policies on artificial intelligence in schools."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50922488",
+      "title": "Why is there such glee for AI subsuming humanity?",
+      "slug": "2026-12-16-why-is-there-such-glee-for-ai-subsuming-humanity.html",
+      "path": "posts/2026-12-16-why-is-there-such-glee-for-ai-subsuming-humanity.html",
+      "date_iso": "2026-12-16T17:10:35+00:00",
+      "source": "https://news.ycombinator.com/item?id=50922488",
+      "summary": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I also feel glee- at the prospect of all o…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50922351",
+      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "slug": "2026-12-16-statular-yc-s23-is-hiring-a-founding-engineer.html",
+      "path": "posts/2026-12-16-statular-yc-s23-is-hiring-a-founding-engineer.html",
+      "date_iso": "2026-12-16T17:00:27+00:00",
+      "source": "https://www.workatastartup.com/jobs/130698",
+      "summary": "Article URL: https://www.workatastartup.com/jobs/130698 Comments URL: https://news.ycombinator.com/item?id=50922351 Points: 0 # Comments: 0"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+      "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+      "slug": "2026-12-16-states-sue-a-i-companies-over-ultrahazardous-activity.html",
+      "path": "posts/2026-12-16-states-sue-a-i-companies-over-ultrahazardous-activity.html",
+      "date_iso": "2026-12-16T16:58:15+00:00",
+      "source": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+      "summary": "“Big Tech leaders have shown time and again that they cannot be trusted to self-regulate, to build products that put the safety of their users first or to prioritize the public good over their own financial interests,” Raúl Torrez, New Mexico’s attorney general, said in a statem…"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+      "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
+      "slug": "2026-12-16-cut-off-from-nvidia-china-s-a-i-companies-fear-becoming-cannon-fodder.html",
+      "path": "posts/2026-12-16-cut-off-from-nvidia-china-s-a-i-companies-fear-becoming-cannon-fodder.html",
+      "date_iso": "2026-12-16T16:54:35+00:00",
+      "source": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+      "summary": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50922254",
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "slug": "2026-12-16-new-deepseek-flash-beats-sonnet-5-5-and-gpt-6-astra-on-our-coding-benchmark.html",
+      "path": "posts/2026-12-16-new-deepseek-flash-beats-sonnet-5-5-and-gpt-6-astra-on-our-coding-benchmark.html",
+      "date_iso": "2026-12-16T16:53:55+00:00",
+      "source": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "summary": "Article URL: https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark Comments URL: https://news.ycombinator.com/item?id=50922254 Points: 29 # Comments: 5"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50921838",
+      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "slug": "2026-12-16-799-a-month-water-heater-uses-two-rtx-4090s-to-heat-your-shower-and-run-ai.html",
+      "path": "posts/2026-12-16-799-a-month-water-heater-uses-two-rtx-4090s-to-heat-your-shower-and-run-ai.html",
+      "date_iso": "2026-12-16T16:24:50+00:00",
+      "source": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "summary": "Article URL: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html Comments URL: https://news.ycombinator.com/item?id=50921838 Points: 64 # Comments: 64"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50921804",
+      "title": "AI Undermines Decades of Research on Effective Problem Solving",
+      "slug": "2026-12-16-ai-undermines-decades-of-research-on-effective-problem-solving.html",
+      "path": "posts/2026-12-16-ai-undermines-decades-of-research-on-effective-problem-solving.html",
+      "date_iso": "2026-12-16T16:23:17+00:00",
+      "source": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 23 # Comments: 4"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50921788",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "slug": "2026-12-16-allstate-has-been-attacked-almost-continuously-by-ai-tools.html",
+      "path": "posts/2026-12-16-allstate-has-been-attacked-almost-continuously-by-ai-tools.html",
+      "date_iso": "2026-12-16T16:22:03+00:00",
+      "source": "https://www.allstate.com/serviceupdate",
+      "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 123 # Comments: 63"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
+      "title": "How to Protect Your Private Information From Hackers",
+      "slug": "2026-12-16-how-to-protect-your-private-information-from-hackers.html",
+      "path": "posts/2026-12-16-how-to-protect-your-private-information-from-hackers.html",
+      "date_iso": "2026-12-16T16:11:02+00:00",
+      "source": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
+      "summary": "You can’t prevent data breaches, but you can try to limit your exposure."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50921547",
+      "title": "Gemini Titanium",
+      "slug": "2026-12-16-gemini-titanium.html",
+      "path": "posts/2026-12-16-gemini-titanium.html",
+      "date_iso": "2026-12-16T16:03:28+00:00",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 272 # Comments: 130"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50921426",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "slug": "2026-12-16-google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html",
+      "path": "posts/2026-12-16-google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html",
+      "date_iso": "2026-12-16T15:54:59+00:00",
+      "source": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 221 # Comments: 58"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50920909",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "slug": "2026-12-16-opensky-open-source-alternative-to-openai-skydive.html",
+      "path": "posts/2026-12-16-opensky-open-source-alternative-to-openai-skydive.html",
+      "date_iso": "2026-12-16T15:19:06+00:00",
+      "source": "https://github.com/saadkamal/opensky",
+      "summary": "Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 154 # Comments: 51"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50920167",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "slug": "2026-12-16-micron-and-apple-expand-partnership-with-american-made-memory.html",
+      "path": "posts/2026-12-16-micron-and-apple-expand-partnership-with-american-made-memory.html",
+      "date_iso": "2026-12-16T14:29:14+00:00",
+      "source": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "summary": "Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ Comments URL: https://news.ycombinator.com/item?id=50920167 Points: 210 # Comments: 79"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
+      "title": "How Hackers Are Stealing Your Deepest Secrets",
+      "slug": "2026-12-16-how-hackers-are-stealing-your-deepest-secrets.html",
+      "path": "posts/2026-12-16-how-hackers-are-stealing-your-deepest-secrets.html",
+      "date_iso": "2026-12-16T14:15:31+00:00",
+      "source": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
+      "summary": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50919789",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "slug": "2026-12-16-decoupling-the-unix-dynamic-linker-from-the-c-library.html",
+      "path": "posts/2026-12-16-decoupling-the-unix-dynamic-linker-from-the-c-library.html",
+      "date_iso": "2026-12-16T14:01:47+00:00",
+      "source": "https://arxiv.org/abs/2612.23815",
+      "summary": "Article URL: https://arxiv.org/abs/2612.23815 Comments URL: https://news.ycombinator.com/item?id=50919789 Points: 134 # Comments: 44"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
+      "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
+      "slug": "2026-12-16-tommy-robinson-far-right-activist-is-spared-prison-after-harassing-journalists.html",
+      "path": "posts/2026-12-16-tommy-robinson-far-right-activist-is-spared-prison-after-harassing-journalists.html",
+      "date_iso": "2026-12-16T13:32:31+00:00",
+      "source": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
+      "summary": "Tommy Robinson leaving Southwark Crown Court in London on Wednesday. He was found guilty in October of harassing journalists."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50919046",
+      "title": "OpenAI: Dynamic Weird Machine Programming",
+      "slug": "2026-12-16-openai-dynamic-weird-machine-programming.html",
+      "path": "posts/2026-12-16-openai-dynamic-weird-machine-programming.html",
+      "date_iso": "2026-12-16T13:05:07+00:00",
+      "source": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "summary": "Article URL: https://openai.com/index/dynamic-weird-machine-programming/ Comments URL: https://news.ycombinator.com/item?id=50919046 Points: 64 # Comments: 36"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50918356",
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "slug": "2026-12-16-ubiquiti-introduces-unifi-remote-and-hardware-kvm.html",
+      "path": "posts/2026-12-16-ubiquiti-introduces-unifi-remote-and-hardware-kvm.html",
+      "date_iso": "2026-12-16T12:02:30+00:00",
+      "source": "https://blog.ui.com/article/introducing-unifi-remote",
+      "summary": "Article URL: https://blog.ui.com/article/introducing-unifi-remote Comments URL: https://news.ycombinator.com/item?id=50918356 Points: 195 # Comments: 75"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50917420",
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "slug": "2026-12-16-pwned-rewind-your-data-breach-history-in-review.html",
+      "path": "posts/2026-12-16-pwned-rewind-your-data-breach-history-in-review.html",
+      "date_iso": "2026-12-16T10:19:51+00:00",
+      "source": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "summary": "Article URL: https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/ Comments URL: https://news.ycombinator.com/item?id=50917420 Points: 94 # Comments: 25"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50917360",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "slug": "2026-12-16-volumetric-clouds-in-webgl-2-rendered-in-real-time-in-the-browser.html",
+      "path": "posts/2026-12-16-volumetric-clouds-in-webgl-2-rendered-in-real-time-in-the-browser.html",
+      "date_iso": "2026-12-16T10:14:21+00:00",
+      "source": "https://cloud-lab-lovis.vercel.app",
+      "summary": "Article URL: https://cloud-lab-lovis.vercel.app Comments URL: https://news.ycombinator.com/item?id=50917360 Points: 358 # Comments: 73"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50916849",
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "slug": "2026-12-16-north-korea-behind-83-of-global-crypto-theft-in-2026-report-says.html",
+      "path": "posts/2026-12-16-north-korea-behind-83-of-global-crypto-theft-in-2026-report-says.html",
+      "date_iso": "2026-12-16T09:09:48+00:00",
+      "source": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "summary": "Article URL: https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/ Comments URL: https://news.ycombinator.com/item?id=50916849 Points: 283 # Comments: 180"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50914594",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "slug": "2026-12-16-elliptic-curve-discrete-logarithms-in-l-1-2-time.html",
+      "path": "posts/2026-12-16-elliptic-curve-discrete-logarithms-in-l-1-2-time.html",
+      "date_iso": "2026-12-16T03:48:24+00:00",
+      "source": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "summary": "Article URL: https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026 Comments URL: https://news.ycombinator.com/item?id=50914594 Points: 222 # Comments: 94"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50914441",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "slug": "2026-12-16-ai-attack-tools-are-making-margin-calls-on-tech-debt.html",
+      "path": "posts/2026-12-16-ai-attack-tools-are-making-margin-calls-on-tech-debt.html",
+      "date_iso": "2026-12-16T03:26:39+00:00",
+      "source": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 418 # Comments: 254"
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=50913660",
       "title": "Way faster lossless compression with LLMs",
       "slug": "2026-12-16-way-faster-lossless-compression-with-llms.html",
@@ -26,6 +242,15 @@
       "date_iso": "2026-12-16T00:26:59+00:00",
       "source": "https://www.youtube.com/watch?v=1Lka-hNXP74",
       "summary": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 188 # Comments: 39"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+      "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+      "slug": "2026-12-16-jensen-huang-nvidia-ceo-admitted-sex-with-more-foreign-women-prompting-concerns.html",
+      "path": "posts/2026-12-16-jensen-huang-nvidia-ceo-admitted-sex-with-more-foreign-women-prompting-concerns.html",
+      "date_iso": "2026-12-16T00:12:24+00:00",
+      "source": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+      "summary": "Jensen Huang, the chief executive of Nvidia, testifying before the Senate Banking Committee this month."
     },
     {
       "id": "https://news.ycombinator.com/item?id=50912733",
