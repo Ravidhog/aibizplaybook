@@ -1,6 +1,195 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=50913660",
+      "title": "Way faster lossless compression with LLMs",
+      "slug": "2026-12-16-way-faster-lossless-compression-with-llms.html",
+      "path": "posts/2026-12-16-way-faster-lossless-compression-with-llms.html",
+      "date_iso": "2026-12-16T01:42:12+00:00",
+      "source": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "summary": "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/ Comments URL: https://news.ycombinator.com/item?id=50913660 Points: 14 # Comments: 2"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50913292",
+      "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+      "slug": "2026-12-16-can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out.html",
+      "path": "posts/2026-12-16-can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out.html",
+      "date_iso": "2026-12-16T01:02:34+00:00",
+      "source": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "summary": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/ Comments URL: https://news.ycombinator.com/item?id=50913292 Points: 30 # Comments: 29"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50912948",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "slug": "2026-12-16-rtings-discovers-tv-firmware-mentioning-their-name-used-to-cheat-during-testing-video.html",
+      "path": "posts/2026-12-16-rtings-discovers-tv-firmware-mentioning-their-name-used-to-cheat-during-testing-video.html",
+      "date_iso": "2026-12-16T00:26:59+00:00",
+      "source": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "summary": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 188 # Comments: 39"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50912733",
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "slug": "2026-12-16-hospital-closures-cut-patient-mortality-by-shifting-patients-to-better-hospitals.html",
+      "path": "posts/2026-12-16-hospital-closures-cut-patient-mortality-by-shifting-patients-to-better-hospitals.html",
+      "date_iso": "2026-12-16T00:03:43+00:00",
+      "source": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "summary": "Article URL: https://www.aeaweb.org/articles?id=10.1257/aer.20231366 Comments URL: https://news.ycombinator.com/item?id=50912733 Points: 47 # Comments: 39"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50911482",
+      "title": "Gemini Decision 2",
+      "slug": "2026-12-15-gemini-decision-2.html",
+      "path": "posts/2026-12-15-gemini-decision-2.html",
+      "date_iso": "2026-12-15T22:07:20+00:00",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 215 # Comments: 72"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50911359",
+      "title": "AI was cheap until we couldn't work without it",
+      "slug": "2026-12-15-ai-was-cheap-until-we-couldn-t-work-without-it.html",
+      "path": "posts/2026-12-15-ai-was-cheap-until-we-couldn-t-work-without-it.html",
+      "date_iso": "2026-12-15T21:57:34+00:00",
+      "source": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 84 # Comments: 143"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50910904",
+      "title": "Statement on Blacklight Findings",
+      "slug": "2026-12-15-statement-on-blacklight-findings.html",
+      "path": "posts/2026-12-15-statement-on-blacklight-findings.html",
+      "date_iso": "2026-12-15T21:21:36+00:00",
+      "source": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "summary": "Article URL: https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/ Comments URL: https://news.ycombinator.com/item?id=50910904 Points: 70 # Comments: 16"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50910683",
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "slug": "2026-12-15-ask-hn-is-hacker-news-getting-slower.html",
+      "path": "posts/2026-12-15-ask-hn-is-hacker-news-getting-slower.html",
+      "date_iso": "2026-12-15T21:02:43+00:00",
+      "source": "https://news.ycombinator.com/item?id=50910683",
+      "summary": "Hacker News' speedy navigation is one of my favorite things about the site. In fact, for years HN has been my unofficial internet connectivity test. But for the past few days, there's been a noticeable lag during navigation. I'm not sure if it's my network, my user profile, or H…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50910525",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "slug": "2026-12-15-privacy-and-security-notice-health100-personal-health-records-privacy-policy.html",
+      "path": "posts/2026-12-15-privacy-and-security-notice-health100-personal-health-records-privacy-policy.html",
+      "date_iso": "2026-12-15T20:48:44+00:00",
+      "source": "https://www.health100.com/phr_privacy_policy",
+      "summary": "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 337 # Comments: 99"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50910359",
+      "title": "Cornell-born detector that sees atoms now on the market",
+      "slug": "2026-12-15-cornell-born-detector-that-sees-atoms-now-on-the-market.html",
+      "path": "posts/2026-12-15-cornell-born-detector-that-sees-atoms-now-on-the-market.html",
+      "date_iso": "2026-12-15T20:34:56+00:00",
+      "source": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+      "summary": "Article URL: https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market Comments URL: https://news.ycombinator.com/item?id=50910359 Points: 46 # Comments: 12"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50909348",
+      "title": "OpenPilot 1.0",
+      "slug": "2026-12-15-openpilot-1-0.html",
+      "path": "posts/2026-12-15-openpilot-1-0.html",
+      "date_iso": "2026-12-15T19:14:36+00:00",
+      "source": "https://blog.comma.ai/openpilot1.0/",
+      "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 618 # Comments: 233"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50908817",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "slug": "2026-12-15-lyria-4-evolving-music-generation-into-co-production.html",
+      "path": "posts/2026-12-15-lyria-4-evolving-music-generation-into-co-production.html",
+      "date_iso": "2026-12-15T18:36:08+00:00",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/ Comments URL: https://news.ycombinator.com/item?id=50908817 Points: 76 # Comments: 71"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50908326",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "slug": "2026-12-15-ask-hn-are-you-using-your-co-workers-vibecoded-tools.html",
+      "path": "posts/2026-12-15-ask-hn-are-you-using-your-co-workers-vibecoded-tools.html",
+      "date_iso": "2026-12-15T18:02:09+00:00",
+      "source": "https://news.ycombinator.com/item?id=50908326",
+      "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but n…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50907779",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "slug": "2026-12-15-fibmalloc-the-new-fastest-general-purpose-memory-allocator.html",
+      "path": "posts/2026-12-15-fibmalloc-the-new-fastest-general-purpose-memory-allocator.html",
+      "date_iso": "2026-12-15T17:26:23+00:00",
+      "source": "https://github.com/rfgplk/fibmalloc",
+      "summary": "Article URL: https://github.com/rfgplk/fibmalloc Comments URL: https://news.ycombinator.com/item?id=50907779 Points: 146 # Comments: 43"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html",
+      "title": "Former Tesla Executive Sterling Anderson Could Succeed Mary Barra at GM",
+      "slug": "2026-12-15-former-tesla-executive-sterling-anderson-could-succeed-mary-barra-at-gm.html",
+      "path": "posts/2026-12-15-former-tesla-executive-sterling-anderson-could-succeed-mary-barra-at-gm.html",
+      "date_iso": "2026-12-15T17:23:10+00:00",
+      "source": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html",
+      "summary": "Sterling Anderson, chief product officer at General Motors, will become the company’s next president."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50906969",
+      "title": "Sprites 2",
+      "slug": "2026-12-15-sprites-2.html",
+      "path": "posts/2026-12-15-sprites-2.html",
+      "date_iso": "2026-12-15T16:32:53+00:00",
+      "source": "https://docs.fly.io/sprites/sprites-2/overview",
+      "summary": "Article URL: https://docs.fly.io/sprites/sprites-2/overview Comments URL: https://news.ycombinator.com/item?id=50906969 Points: 112 # Comments: 75"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50906767",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "slug": "2026-12-15-the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-75-mb.html",
+      "path": "posts/2026-12-15-the-anthropic-and-openai-sdks-blew-up-my-go-binary-size-by-75-mb.html",
+      "date_iso": "2026-12-15T16:19:24+00:00",
+      "source": "https://jo3-l.dev/posts/chonky-sdk/",
+      "summary": "Article URL: https://jo3-l.dev/posts/chonky-sdk/ Comments URL: https://news.ycombinator.com/item?id=50906767 Points: 170 # Comments: 104"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50906571",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "slug": "2026-12-15-researcher-releases-ios-zero-day-after-no-response-from-apple.html",
+      "path": "posts/2026-12-15-researcher-releases-ios-zero-day-after-no-response-from-apple.html",
+      "date_iso": "2026-12-15T16:03:32+00:00",
+      "source": "https://github.com/lostfnm/hotd0g",
+      "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 1820 # Comments: 938"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50906148",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "slug": "2026-12-15-zruby-a-ruby-implementation-in-zig.html",
+      "path": "posts/2026-12-15-zruby-a-ruby-implementation-in-zig.html",
+      "date_iso": "2026-12-15T15:31:05+00:00",
+      "source": "https://github.com/tenderlove/zruby",
+      "summary": "Article URL: https://github.com/tenderlove/zruby Comments URL: https://news.ycombinator.com/item?id=50906148 Points: 209 # Comments: 38"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50906026",
+      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "slug": "2026-12-15-show-hn-amda-run-cuda-binaries-on-amd-gpus-without-rocm-10-mb-pure-rust.html",
+      "path": "posts/2026-12-15-show-hn-amda-run-cuda-binaries-on-amd-gpus-without-rocm-10-mb-pure-rust.html",
+      "date_iso": "2026-12-15T15:21:50+00:00",
+      "source": "https://github.com/cleett/amda",
+      "summary": "Article URL: https://github.com/cleett/amda Comments URL: https://news.ycombinator.com/item?id=50906026 Points: 94 # Comments: 21"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50905886",
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "slug": "2026-12-15-show-hn-dedalus-machines-putting-the-e-back-in-ec2.html",
+      "path": "posts/2026-12-15-show-hn-dedalus-machines-putting-the-e-back-in-ec2.html",
+      "date_iso": "2026-12-15T15:10:39+00:00",
+      "source": "https://news.ycombinator.com/item?id=50905886",
+      "summary": "When I was young and naïve, I was in love with AWS Lambda. Only billed when it's used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root access? Fine, I'll live. No Docker? Really?? Nothing can run longer than 15 minutes?…"
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
       "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
       "slug": "2026-12-15-2-white-house-aides-played-role-in-helping-trump-reassure-nvidia-about-huang.html",
