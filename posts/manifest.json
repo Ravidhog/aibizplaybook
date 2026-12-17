@@ -1,6 +1,249 @@
 {
   "posts": [
     {
+      "id": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+      "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
+      "slug": "2026-12-17-how-nvidia-s-secretive-high-pressure-influence-campaign-reshaped-a-i-rules.html",
+      "path": "posts/2026-12-17-how-nvidia-s-secretive-high-pressure-influence-campaign-reshaped-a-i-rules.html",
+      "date_iso": "2026-12-17T13:34:55+00:00",
+      "source": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+      "summary": "Jensen Huang, Nvidia’s chief executive, departing Capitol Hill after testifying before the House Permanent Select Committee on Intelligence in a closed-door, classified hearing earlier this month."
+    },
+    {
+      "id": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony",
+      "title": "What are the export controls at issue in Lutnick’s testimony?",
+      "slug": "2026-12-17-what-are-the-export-controls-at-issue-in-lutnick-s-testimony.html",
+      "path": "posts/2026-12-17-what-are-the-export-controls-at-issue-in-lutnick-s-testimony.html",
+      "date_iso": "2026-12-17T13:16:36+00:00",
+      "source": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/what-are-the-export-controls-at-issue-in-lutnicks-testimony",
+      "summary": "Export restrictions have been around for decades and were seen as a linchpin in the United States’ modern battle with China."
+    },
+    {
+      "id": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/heres-the-latest",
+      "title": "Here’s the latest.",
+      "slug": "2026-12-17-here-s-the-latest.html",
+      "path": "posts/2026-12-17-here-s-the-latest.html",
+      "date_iso": "2026-12-17T13:15:30+00:00",
+      "source": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/heres-the-latest",
+      "summary": ""
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html",
+      "title": "Lutnick’s latest strategy: Blame the Biden administration.",
+      "slug": "2026-12-17-lutnick-s-latest-strategy-blame-the-biden-administration.html",
+      "path": "posts/2026-12-17-lutnick-s-latest-strategy-blame-the-biden-administration.html",
+      "date_iso": "2026-12-17T12:51:41+00:00",
+      "source": "https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-biden.html",
+      "summary": "Commerce Secretary Howard Lutnick has attacked the Biden administration."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.html",
+      "title": "Cantor Fitzgerald Gets Defensive on Ties to Howard Lutnick",
+      "slug": "2026-12-17-cantor-fitzgerald-gets-defensive-on-ties-to-howard-lutnick.html",
+      "path": "posts/2026-12-17-cantor-fitzgerald-gets-defensive-on-ties-to-howard-lutnick.html",
+      "date_iso": "2026-12-17T12:34:17+00:00",
+      "source": "https://www.nytimes.com/2026/12/17/technology/cantor-fitzgerald-howard-lutnick.html",
+      "summary": "Howard Lutnick steered Cantor Fitzgerald for decades, before recusing himself last year to hand over leadership to his sons Kyle, right, and Brandon."
+    },
+    {
+      "id": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/lutnick-took-a-softer-line-on-nvidia-as-calls-for-tougher-controls-grew",
+      "title": "Lutnick took a softer line on Nvidia as calls for tougher controls grew.",
+      "slug": "2026-12-17-lutnick-took-a-softer-line-on-nvidia-as-calls-for-tougher-controls-grew.html",
+      "path": "posts/2026-12-17-lutnick-took-a-softer-line-on-nvidia-as-calls-for-tougher-controls-grew.html",
+      "date_iso": "2026-12-17T11:55:24+00:00",
+      "source": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony/lutnick-took-a-softer-line-on-nvidia-as-calls-for-tougher-controls-grew",
+      "summary": "Jensen Huang at the Capitol last week."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50934184",
+      "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+      "slug": "2026-12-17-tiktok-fined-a-record-2b-in-europe-over-addictive-design.html",
+      "path": "posts/2026-12-17-tiktok-fined-a-record-2b-in-europe-over-addictive-design.html",
+      "date_iso": "2026-12-17T11:25:20+00:00",
+      "source": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+      "summary": "Article URL: https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html Comments URL: https://news.ycombinator.com/item?id=50934184 Points: 52 # Comments: 31"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50933620",
+      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+      "slug": "2026-12-17-ask-hn-anyone-nervous-we-ll-see-an-explosion-in-cyber-attacks-over-christmas.html",
+      "path": "posts/2026-12-17-ask-hn-anyone-nervous-we-ll-see-an-explosion-in-cyber-attacks-over-christmas.html",
+      "date_iso": "2026-12-17T10:19:50+00:00",
+      "source": "https://news.ycombinator.com/item?id=50933620",
+      "summary": "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the break to see how much they can get away with. Anyone else nervo…"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+      "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+      "slug": "2026-12-17-howard-lutnick-to-face-senate-grilling-about-nvidia-and-jensen-huang.html",
+      "path": "posts/2026-12-17-howard-lutnick-to-face-senate-grilling-about-nvidia-and-jensen-huang.html",
+      "date_iso": "2026-12-17T10:05:04+00:00",
+      "source": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+      "summary": "Commerce Secretary Howard Lutnick’s critics in Congress and the administration say he has been too lax in his oversight of technology exports."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
+      "title": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
+      "slug": "2026-12-17-arm-race-inside-the-labs-trying-to-build-intelligent-robots.html",
+      "path": "posts/2026-12-17-arm-race-inside-the-labs-trying-to-build-intelligent-robots.html",
+      "date_iso": "2026-12-17T10:02:36+00:00",
+      "source": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
+      "summary": "Will they need reams of real-world data? Or can they be trained largely in A.I. simulations? At two labs, you can watch the different ideas in action."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50933107",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "slug": "2026-12-17-opus5-5-safeguards-trigger-when-asking-about-huawei-gpu-and-local-models.html",
+      "path": "posts/2026-12-17-opus5-5-safeguards-trigger-when-asking-about-huawei-gpu-and-local-models.html",
+      "date_iso": "2026-12-17T09:18:12+00:00",
+      "source": "https://news.ycombinator.com/item?id=50933107",
+      "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the at…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50932698",
+      "title": "The case of the bug that caused network cards to catch fire",
+      "slug": "2026-12-17-the-case-of-the-bug-that-caused-network-cards-to-catch-fire.html",
+      "path": "posts/2026-12-17-the-case-of-the-bug-that-caused-network-cards-to-catch-fire.html",
+      "date_iso": "2026-12-17T08:25:49+00:00",
+      "source": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/",
+      "summary": "Article URL: https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/ Comments URL: https://news.ycombinator.com/item?id=50932698 Points: 29 # Comments: 5"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50929378",
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "slug": "2026-12-17-a-woman-buried-in-france-23k-years-ago-carried-siberian-dna.html",
+      "path": "posts/2026-12-17-a-woman-buried-in-france-23k-years-ago-carried-siberian-dna.html",
+      "date_iso": "2026-12-17T01:49:38+00:00",
+      "source": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 Comments URL: https://news.ycombinator.com/item?id=50929378 Points: 112 # Comments: 39"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50928992",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "slug": "2026-12-17-pgbouncer-1-26-2-fixes-10-cves-including-login-with-the-password-md5.html",
+      "path": "posts/2026-12-17-pgbouncer-1-26-2-fixes-10-cves-including-login-with-the-password-md5.html",
+      "date_iso": "2026-12-17T01:12:08+00:00",
+      "source": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 241 # Comments: 68"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50928210",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "slug": "2026-12-17-linux-privilege-escalation-on-every-kernel-from-v4-20.html",
+      "path": "posts/2026-12-17-linux-privilege-escalation-on-every-kernel-from-v4-20.html",
+      "date_iso": "2026-12-17T00:04:32+00:00",
+      "source": "https://seclists.org/oss-sec/2026/q4/1214",
+      "summary": "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 515 # Comments: 209"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50927980",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "slug": "2026-12-16-tell-hn-canada-just-passed-privacy-destroying-bill-c-22-companies-are-leaving.html",
+      "path": "posts/2026-12-16-tell-hn-canada-just-passed-privacy-destroying-bill-c-22-companies-are-leaving.html",
+      "date_iso": "2026-12-16T23:44:46+00:00",
+      "source": "https://news.ycombinator.com/item?id=50927980",
+      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50927560",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "slug": "2026-12-16-show-hn-i-m-80-and-built-a-wisdom-playground-with-ai.html",
+      "path": "posts/2026-12-16-show-hn-i-m-80-and-built-a-wisdom-playground-with-ai.html",
+      "date_iso": "2026-12-16T23:02:25+00:00",
+      "source": "https://wisdomtable.ai/",
+      "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through…"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
+      "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion",
+      "slug": "2026-12-16-texas-flexes-its-computer-chip-muscle-with-tsmc-and-samsung-expansion.html",
+      "path": "posts/2026-12-16-texas-flexes-its-computer-chip-muscle-with-tsmc-and-samsung-expansion.html",
+      "date_iso": "2026-12-16T22:37:16+00:00",
+      "source": "https://www.nytimes.com/2026/12/16/technology/texas-chip-factory-tsmc-samsung.html",
+      "summary": "Taiwan Semiconductor Manufacturing Company, which is investing in a large site in Arizona, plans to build a manufacturing campus in Texas."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50926931",
+      "title": "Windscribe Is Leaving Canada",
+      "slug": "2026-12-16-windscribe-is-leaving-canada.html",
+      "path": "posts/2026-12-16-windscribe-is-leaving-canada.html",
+      "date_iso": "2026-12-16T22:05:48+00:00",
+      "source": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "summary": "Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50926931 Points: 582 # Comments: 134"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
+      "title": "Meta Rolls Out New Teen Safety Features After Landmark Settlement",
+      "slug": "2026-12-16-meta-rolls-out-new-teen-safety-features-after-landmark-settlement.html",
+      "path": "posts/2026-12-16-meta-rolls-out-new-teen-safety-features-after-landmark-settlement.html",
+      "date_iso": "2026-12-16T20:57:23+00:00",
+      "source": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
+      "summary": "Meta is introducing new safety features on Instagram and Facebook for its teenage users."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50925648",
+      "title": "Muse Ember 1.1",
+      "slug": "2026-12-16-muse-ember-1-1.html",
+      "path": "posts/2026-12-16-muse-ember-1-1.html",
+      "date_iso": "2026-12-16T20:31:53+00:00",
+      "source": "https://dev.meta.ai/models/muse-ember",
+      "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 205 # Comments: 83"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50925298",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "slug": "2026-12-16-gemini-live-1-and-gemini-live-duplex-1.html",
+      "path": "posts/2026-12-16-gemini-live-1-and-gemini-live-duplex-1.html",
+      "date_iso": "2026-12-16T20:07:25+00:00",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 335 # Comments: 127"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50925154",
+      "title": "Own Your Phone",
+      "slug": "2026-12-16-own-your-phone.html",
+      "path": "posts/2026-12-16-own-your-phone.html",
+      "date_iso": "2026-12-16T19:58:25+00:00",
+      "source": "https://www.ownyourphone.org/",
+      "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 1439 # Comments: 398"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50925121",
+      "title": "Upcoming Critical PHP Security Release",
+      "slug": "2026-12-16-upcoming-critical-php-security-release.html",
+      "path": "posts/2026-12-16-upcoming-critical-php-security-release.html",
+      "date_iso": "2026-12-16T19:56:01+00:00",
+      "source": "https://www.php.net/archive/2026.php",
+      "summary": "Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 328 # Comments: 200"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50924548",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "slug": "2026-12-16-tapping-don-t-allow-did-not-stop-an-app-from-accessing-camera-in-ios.html",
+      "path": "posts/2026-12-16-tapping-don-t-allow-did-not-stop-an-app-from-accessing-camera-in-ios.html",
+      "date_iso": "2026-12-16T19:19:40+00:00",
+      "source": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "summary": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 517 # Comments: 138"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50924202",
+      "title": "The end of Anna's Archive",
+      "slug": "2026-12-16-the-end-of-anna-s-archive.html",
+      "path": "posts/2026-12-16-the-end-of-anna-s-archive.html",
+      "date_iso": "2026-12-16T18:58:40+00:00",
+      "source": "https://annas-archive.gl/",
+      "summary": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 3502 # Comments: 870"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50923985",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "slug": "2026-12-16-redis-confirms-breach-8-4-mb-of-backups-from-26-customer-databases-taken.html",
+      "path": "posts/2026-12-16-redis-confirms-breach-8-4-mb-of-backups-from-26-customer-databases-taken.html",
+      "date_iso": "2026-12-16T18:45:47+00:00",
+      "source": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "summary": "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 393 # Comments: 99"
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
       "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
       "slug": "2026-12-16-google-agrees-to-pay-1-billion-and-let-students-search-online-without-a-i.html",
@@ -98,6 +341,15 @@
       "date_iso": "2026-12-16T16:03:28+00:00",
       "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 272 # Comments: 130"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50921498",
+      "title": "What's using all my System Data on iOS?",
+      "slug": "2026-12-16-what-s-using-all-my-system-data-on-ios.html",
+      "path": "posts/2026-12-16-what-s-using-all-my-system-data-on-ios.html",
+      "date_iso": "2026-12-16T16:00:10+00:00",
+      "source": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "summary": "Article URL: https://sebastian.io/blog/tracking-ios-storage-system-data Comments URL: https://news.ycombinator.com/item?id=50921498 Points: 263 # Comments: 79"
     },
     {
       "id": "https://news.ycombinator.com/item?id=50921426",
