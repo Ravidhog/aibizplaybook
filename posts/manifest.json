@@ -1,6 +1,195 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=50962809",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "slug": "2026-12-19-wix-refunded-my-com-domain-transfer-locked-my-account-and-now-claims-ownership.html",
+      "path": "posts/2026-12-19-wix-refunded-my-com-domain-transfer-locked-my-account-and-now-claims-ownership.html",
+      "date_iso": "2026-12-19T08:04:59+00:00",
+      "source": "https://news.ycombinator.com/item?id=50962809",
+      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecur…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50962553",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "slug": "2026-12-19-show-hn-ml-news-hacker-news-for-machine-learning-related-content.html",
+      "path": "posts/2026-12-19-show-hn-ml-news-hacker-news-for-machine-learning-related-content.html",
+      "date_iso": "2026-12-19T07:25:36+00:00",
+      "source": "https://mlnews.fyi/",
+      "summary": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi ). ML News ( https://mlnews.fyi/ ) is for ML. Every day it finds interesting ML papers, opinion articles, educational ar…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50961743",
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "slug": "2026-12-19-reject-all-didn-t-stop-tracking-on-popular-websites-where-the-click-worked.html",
+      "path": "posts/2026-12-19-reject-all-didn-t-stop-tracking-on-popular-websites-where-the-click-worked.html",
+      "date_iso": "2026-12-19T05:17:10+00:00",
+      "source": "https://opendingo.com/research/2026-11-popular-websites",
+      "summary": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 308 # Comments: 151"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50961089",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "slug": "2026-12-19-gitlab-com-now-supports-post-quantum-ssh-keys.html",
+      "path": "posts/2026-12-19-gitlab-com-now-supports-post-quantum-ssh-keys.html",
+      "date_iso": "2026-12-19T03:32:27+00:00",
+      "source": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "summary": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 142 # Comments: 14"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50960937",
+      "title": "Ask HN: How can one help improve open models?",
+      "slug": "2026-12-19-ask-hn-how-can-one-help-improve-open-models.html",
+      "path": "posts/2026-12-19-ask-hn-how-can-one-help-improve-open-models.html",
+      "date_iso": "2026-12-19T03:07:18+00:00",
+      "source": "https://news.ycombinator.com/item?id=50960937",
+      "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 293 # Comments: 98"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50960304",
+      "title": "Expanding our safeguards on AI research",
+      "slug": "2026-12-19-expanding-our-safeguards-on-ai-research.html",
+      "path": "posts/2026-12-19-expanding-our-safeguards-on-ai-research.html",
+      "date_iso": "2026-12-19T01:45:19+00:00",
+      "source": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 577 # Comments: 600"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50960211",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "slug": "2026-12-19-cyberpunk-2077-playable-at-70fps-on-linux-on-m5-max-macbook.html",
+      "path": "posts/2026-12-19-cyberpunk-2077-playable-at-70fps-on-linux-on-m5-max-macbook.html",
+      "date_iso": "2026-12-19T01:31:44+00:00",
+      "source": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 301 # Comments: 164"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50958822",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "slug": "2026-12-18-three-bugs-in-anthropic-s-verified-rattle-parser.html",
+      "path": "posts/2026-12-18-three-bugs-in-anthropic-s-verified-rattle-parser.html",
+      "date_iso": "2026-12-18T23:17:24+00:00",
+      "source": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 496 # Comments: 126"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50958326",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "slug": "2026-12-18-next-token-prediction-in-0-76-milliseconds-on-a-single-cpu-core.html",
+      "path": "posts/2026-12-18-next-token-prediction-in-0-76-milliseconds-on-a-single-cpu-core.html",
+      "date_iso": "2026-12-18T22:32:29+00:00",
+      "source": "https://arxiv.org/abs/2612.28930",
+      "summary": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 95 # Comments: 9"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50957790",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "slug": "2026-12-18-gta-vi-now-playable-at-30-fps-on-linux.html",
+      "path": "posts/2026-12-18-gta-vi-now-playable-at-30-fps-on-linux.html",
+      "date_iso": "2026-12-18T21:47:17+00:00",
+      "source": "https://portwatch-vi.xyz/",
+      "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 523 # Comments: 443"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50957517",
+      "title": "Muse Glimmer 1.5",
+      "slug": "2026-12-18-muse-glimmer-1-5.html",
+      "path": "posts/2026-12-18-muse-glimmer-1-5.html",
+      "date_iso": "2026-12-18T21:24:54+00:00",
+      "source": "https://dev.meta.ai/models/muse-glimmer",
+      "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 602 # Comments: 178"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50957204",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "slug": "2026-12-18-redis-confirms-github-breach-hijacked-accounts-hit-signing-key.html",
+      "path": "posts/2026-12-18-redis-confirms-github-breach-hijacked-accounts-hit-signing-key.html",
+      "date_iso": "2026-12-18T20:56:56+00:00",
+      "source": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 300 # Comments: 118"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50957123",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "slug": "2026-12-18-new-versions-of-cockroachdb-are-going-to-be-closed-source.html",
+      "path": "posts/2026-12-18-new-versions-of-cockroachdb-are-going-to-be-closed-source.html",
+      "date_iso": "2026-12-18T20:50:26+00:00",
+      "source": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 380 # Comments: 230"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+      "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+      "slug": "2026-12-18-nvidia-s-board-tells-congress-it-had-to-bring-jensen-huang-back.html",
+      "path": "posts/2026-12-18-nvidia-s-board-tells-congress-it-had-to-bring-jensen-huang-back.html",
+      "date_iso": "2026-12-18T20:11:04+00:00",
+      "source": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+      "summary": "The letter offers the clearest insight so far into how Nvidia’s board was dealing with Jensen Huang’s resignation."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50956647",
+      "title": "Bongo Cat",
+      "slug": "2026-12-18-bongo-cat.html",
+      "path": "posts/2026-12-18-bongo-cat.html",
+      "date_iso": "2026-12-18T20:06:49+00:00",
+      "source": "https://bongo.cat/",
+      "summary": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 316 # Comments: 60"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50956530",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "slug": "2026-12-18-show-hn-107-9-tok-s-on-one-rtx-3090-with-mistral-5-nano-95b.html",
+      "path": "posts/2026-12-18-show-hn-107-9-tok-s-on-one-rtx-3090-with-mistral-5-nano-95b.html",
+      "date_iso": "2026-12-18T19:57:18+00:00",
+      "source": "https://github.com/V3sr/chonk.cpp",
+      "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 333 # Comments: 100"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50955002",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "slug": "2026-12-18-anna-s-archive-torrent-swarm-triage.html",
+      "path": "posts/2026-12-18-anna-s-archive-torrent-swarm-triage.html",
+      "date_iso": "2026-12-18T18:06:01+00:00",
+      "source": "https://project-elyx.github.io/ATor/",
+      "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 1254 # Comments: 338"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50954980",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "slug": "2026-12-18-swarmholler-search-anna-s-archive-and-other-book-and-paper-catalogs-offline.html",
+      "path": "posts/2026-12-18-swarmholler-search-anna-s-archive-and-other-book-and-paper-catalogs-offline.html",
+      "date_iso": "2026-12-18T18:04:36+00:00",
+      "source": "https://github.com/emberian/swarmholler",
+      "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50953587",
+      "title": "Gemini Helium",
+      "slug": "2026-12-18-gemini-helium.html",
+      "path": "posts/2026-12-18-gemini-helium.html",
+      "date_iso": "2026-12-18T16:33:12+00:00",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 732 # Comments: 601"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50953345",
+      "title": "Anthropic's Rattle Language",
+      "slug": "2026-12-18-anthropic-s-rattle-language.html",
+      "path": "posts/2026-12-18-anthropic-s-rattle-language.html",
+      "date_iso": "2026-12-18T16:15:01+00:00",
+      "source": "https://github.com/anthropics/rattle",
+      "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 703 # Comments: 400"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50953208",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "slug": "2026-12-18-gpt-live-1-2-with-full-duplex-video.html",
+      "path": "posts/2026-12-18-gpt-live-1-2-with-full-duplex-video.html",
+      "date_iso": "2026-12-18T16:04:39+00:00",
+      "source": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 447 # Comments: 202"
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=50950472",
       "title": "Ask HN: Should HN have its own /meet page?",
       "slug": "2026-12-18-ask-hn-should-hn-have-its-own-meet-page.html",
@@ -26,6 +215,15 @@
       "date_iso": "2026-12-18T12:01:11+00:00",
       "source": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
       "summary": "Article URL: https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm Comments URL: https://news.ycombinator.com/item?id=50950255 Points: 0 # Comments: 0"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+      "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+      "slug": "2026-12-18-coreweave-is-propping-up-the-a-i-boom-what-if-it-collapses.html",
+      "path": "posts/2026-12-18-coreweave-is-propping-up-the-a-i-boom-what-if-it-collapses.html",
+      "date_iso": "2026-12-18T11:54:02+00:00",
+      "source": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+      "summary": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt."
     },
     {
       "id": "https://news.ycombinator.com/item?id=50950000",
@@ -98,6 +296,15 @@
       "date_iso": "2026-12-18T04:32:10+00:00",
       "source": "https://www.gr.inc/releases/relic",
       "summary": "Article URL: https://www.gr.inc/releases/relic Comments URL: https://news.ycombinator.com/item?id=50946994 Points: 85 # Comments: 35"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+      "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+      "slug": "2026-12-18-elizabeth-holmes-files-motion-to-vacate-theranos-fraud-conviction.html",
+      "path": "posts/2026-12-18-elizabeth-holmes-files-motion-to-vacate-theranos-fraud-conviction.html",
+      "date_iso": "2026-12-18T03:32:43+00:00",
+      "source": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+      "summary": "Elizabeth Holmes, the founder of Theranos, with her partner, Billy Evans, during her trial on fraud charges in 2022."
     },
     {
       "id": "https://news.ycombinator.com/item?id=50946561",
