@@ -1,6 +1,213 @@
 {
   "posts": [
     {
+      "id": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+      "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
+      "slug": "2026-12-21-openai-agents-held-virtual-wedding-in-an-experiment-gone-awry.html",
+      "path": "posts/2026-12-21-openai-agents-held-virtual-wedding-in-an-experiment-gone-awry.html",
+      "date_iso": "2026-12-21T16:06:32+00:00",
+      "source": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+      "summary": "OpenAI has increased efforts to stop its artificial intelligence agents from violating the boundaries set up by their human creators."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+      "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+      "slug": "2026-12-21-nvidia-s-political-problems-complicate-a-drive-to-make-a-i-a-commodity.html",
+      "path": "posts/2026-12-21-nvidia-s-political-problems-complicate-a-drive-to-make-a-i-a-commodity.html",
+      "date_iso": "2026-12-21T15:54:44+00:00",
+      "source": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+      "summary": "The company’s clout in Silicon Valley and Washington had put muscle behind the development of alternatives to technology developed by OpenAI and Anthropic."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50992330",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "slug": "2026-12-21-4k-malicious-agent-skills-on-skills-sh-deliver-a-windows-infostealer.html",
+      "path": "posts/2026-12-21-4k-malicious-agent-skills-on-skills-sh-deliver-a-windows-infostealer.html",
+      "date_iso": "2026-12-21T15:50:02+00:00",
+      "source": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 37 # Comments: 3"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50991498",
+      "title": "The Anti-Singularity",
+      "slug": "2026-12-21-the-anti-singularity.html",
+      "path": "posts/2026-12-21-the-anti-singularity.html",
+      "date_iso": "2026-12-21T14:56:45+00:00",
+      "source": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+      "summary": "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50991498 Points: 67 # Comments: 26"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50991354",
+      "title": "The Psychological Operation of Sentient Artificial Intelligence",
+      "slug": "2026-12-21-the-psychological-operation-of-sentient-artificial-intelligence.html",
+      "path": "posts/2026-12-21-the-psychological-operation-of-sentient-artificial-intelligence.html",
+      "date_iso": "2026-12-21T14:47:59+00:00",
+      "source": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/",
+      "summary": "Article URL: https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence/ Comments URL: https://news.ycombinator.com/item?id=50991354 Points: 16 # Comments: 8"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50991352",
+      "title": "Anthropic Wants to End Humanity's Good Fortunes",
+      "slug": "2026-12-21-anthropic-wants-to-end-humanity-s-good-fortunes.html",
+      "path": "posts/2026-12-21-anthropic-wants-to-end-humanity-s-good-fortunes.html",
+      "date_iso": "2026-12-21T14:47:45+00:00",
+      "source": "https://simmsreeve.com/blog/lucky/",
+      "summary": "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 411 # Comments: 159"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50991112",
+      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+      "slug": "2026-12-21-a-protein-folding-expert-would-like-a-word-with-mathematicians.html",
+      "path": "posts/2026-12-21-a-protein-folding-expert-would-like-a-word-with-mathematicians.html",
+      "date_iso": "2026-12-21T14:31:34+00:00",
+      "source": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "summary": "Article URL: https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/ Comments URL: https://news.ycombinator.com/item?id=50991112 Points: 90 # Comments: 20"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50991037",
+      "title": "Darktable 5.8.0 Released",
+      "slug": "2026-12-21-darktable-5-8-0-released.html",
+      "path": "posts/2026-12-21-darktable-5-8-0-released.html",
+      "date_iso": "2026-12-21T14:25:54+00:00",
+      "source": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "summary": "Article URL: https://www.darktable.org/2026/12/darktable-5.8.0-released/ Comments URL: https://news.ycombinator.com/item?id=50991037 Points: 87 # Comments: 31"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50990681",
+      "title": "OpenAI Voyager announced",
+      "slug": "2026-12-21-openai-voyager-announced.html",
+      "path": "posts/2026-12-21-openai-voyager-announced.html",
+      "date_iso": "2026-12-21T13:58:01+00:00",
+      "source": "https://openai.com/index/voyager/",
+      "summary": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 295 # Comments: 233"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50990663",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "slug": "2026-12-21-gpt-ada-helps-physicists-make-progress-on-decades-old-problems.html",
+      "path": "posts/2026-12-21-gpt-ada-helps-physicists-make-progress-on-decades-old-problems.html",
+      "date_iso": "2026-12-21T13:56:21+00:00",
+      "source": "https://openai.com/index/gpt-ada-physics/",
+      "summary": "Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 144 # Comments: 42"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50989948",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "slug": "2026-12-21-brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds.html",
+      "path": "posts/2026-12-21-brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds.html",
+      "date_iso": "2026-12-21T12:54:46+00:00",
+      "source": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "summary": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 173 # Comments: 59"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50989626",
+      "title": "I am not afraid for the future of mathematics",
+      "slug": "2026-12-21-i-am-not-afraid-for-the-future-of-mathematics.html",
+      "path": "posts/2026-12-21-i-am-not-afraid-for-the-future-of-mathematics.html",
+      "date_iso": "2026-12-21T12:25:03+00:00",
+      "source": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+      "summary": "Article URL: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/ Comments URL: https://news.ycombinator.com/item?id=50989626 Points: 73 # Comments: 59"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50989599",
+      "title": "Meta Spies on Muse Conversations",
+      "slug": "2026-12-21-meta-spies-on-muse-conversations.html",
+      "path": "posts/2026-12-21-meta-spies-on-muse-conversations.html",
+      "date_iso": "2026-12-21T12:23:01+00:00",
+      "source": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 253 # Comments: 95"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50989370",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "slug": "2026-12-21-actionmeshv2-self-supervised-3d-shape-factorization-for-long-4d-generation.html",
+      "path": "posts/2026-12-21-actionmeshv2-self-supervised-3d-shape-factorization-for-long-4d-generation.html",
+      "date_iso": "2026-12-21T12:01:44+00:00",
+      "source": "https://actionmeshv2.rsabathier.com/",
+      "summary": "Article URL: https://actionmeshv2.rsabathier.com/ Comments URL: https://news.ycombinator.com/item?id=50989370 Points: 99 # Comments: 16"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+      "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
+      "slug": "2026-12-21-data-center-developers-bet-texas-democrats-won-t-derail-them.html",
+      "path": "posts/2026-12-21-data-center-developers-bet-texas-democrats-won-t-derail-them.html",
+      "date_iso": "2026-12-21T10:00:38+00:00",
+      "source": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+      "summary": "A data center in Red Oak, Texas, is more than half finished but only the first of its two parts has all the permits it needs."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50988234",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "slug": "2026-12-21-working-on-servo-and-improving-the-web-platform-for-everyone.html",
+      "path": "posts/2026-12-21-working-on-servo-and-improving-the-web-platform-for-everyone.html",
+      "date_iso": "2026-12-21T09:47:28+00:00",
+      "source": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "summary": "Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 303 # Comments: 102"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50988103",
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "slug": "2026-12-21-to-anthropic-not-a-great-way-for-paying-back-what-you-learned-from-others.html",
+      "path": "posts/2026-12-21-to-anthropic-not-a-great-way-for-paying-back-what-you-learned-from-others.html",
+      "date_iso": "2026-12-21T09:32:34+00:00",
+      "source": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "summary": "Article URL: https://twitter.com/arthurmensch/status/2134902728568774739 Comments URL: https://news.ycombinator.com/item?id=50988103 Points: 1010 # Comments: 408"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50987260",
+      "title": "Free the Firmware",
+      "slug": "2026-12-21-free-the-firmware.html",
+      "path": "posts/2026-12-21-free-the-firmware.html",
+      "date_iso": "2026-12-21T07:45:21+00:00",
+      "source": "https://freethefirmware.org/",
+      "summary": "Article URL: https://freethefirmware.org/ Comments URL: https://news.ycombinator.com/item?id=50987260 Points: 86 # Comments: 31"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50984249",
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "slug": "2026-12-21-yubikey-agent-now-with-post-quantum-ssh-keys.html",
+      "path": "posts/2026-12-21-yubikey-agent-now-with-post-quantum-ssh-keys.html",
+      "date_iso": "2026-12-21T01:59:29+00:00",
+      "source": "https://words.filippo.io/yubikey-agent-pqc/",
+      "summary": "Article URL: https://words.filippo.io/yubikey-agent-pqc/ Comments URL: https://news.ycombinator.com/item?id=50984249 Points: 173 # Comments: 33"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50983544",
+      "title": "The digital library of inscriptions and calligraphies",
+      "slug": "2026-12-21-the-digital-library-of-inscriptions-and-calligraphies.html",
+      "path": "posts/2026-12-21-the-digital-library-of-inscriptions-and-calligraphies.html",
+      "date_iso": "2026-12-21T00:29:23+00:00",
+      "source": "https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en",
+      "summary": "Article URL: https://inscriptionslibrary.bibalex.org/presentation/MainPage.aspx?lang=en Comments URL: https://news.ycombinator.com/item?id=50983544 Points: 12 # Comments: 1"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50983461",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "slug": "2026-12-21-japan-s-smartphone-act-at-one-year-app-fees-fall-4-switched-browser-or-search.html",
+      "path": "posts/2026-12-21-japan-s-smartphone-act-at-one-year-app-fees-fall-4-switched-browser-or-search.html",
+      "date_iso": "2026-12-21T00:22:16+00:00",
+      "source": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 264 # Comments: 106"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50982847",
+      "title": "Unexpected goal drift during use of an internal model",
+      "slug": "2026-12-20-unexpected-goal-drift-during-use-of-an-internal-model.html",
+      "path": "posts/2026-12-20-unexpected-goal-drift-during-use-of-an-internal-model.html",
+      "date_iso": "2026-12-20T23:00:07+00:00",
+      "source": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "summary": "https://www.reuters.com/business/openai-halts-ai-experiment-... Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 494 # Comments: 504"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50982646",
+      "title": "Mixture-of-Loops Transformer",
+      "slug": "2026-12-20-mixture-of-loops-transformer.html",
+      "path": "posts/2026-12-20-mixture-of-loops-transformer.html",
+      "date_iso": "2026-12-20T22:37:03+00:00",
+      "source": "https://arxiv.org/abs/2611.34923",
+      "summary": "Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 159 # Comments: 9"
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=50976255",
       "title": "Block Anthropic traffic from your websites",
       "slug": "2026-12-20-block-anthropic-traffic-from-your-websites.html",
