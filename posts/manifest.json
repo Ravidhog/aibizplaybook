@@ -1,6 +1,195 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=51006911",
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "slug": "2026-12-22-endometriosis-a-cancer-like-phenomenon.html",
+      "path": "posts/2026-12-22-endometriosis-a-cancer-like-phenomenon.html",
+      "date_iso": "2026-12-22T14:08:25+00:00",
+      "source": "https://www.intechopen.com/chapters/1241764",
+      "summary": "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 42 # Comments: 4"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51006486",
+      "title": "Linux on Apple Silicon M1-M6",
+      "slug": "2026-12-22-linux-on-apple-silicon-m1-m6.html",
+      "path": "posts/2026-12-22-linux-on-apple-silicon-m1-m6.html",
+      "date_iso": "2026-12-22T13:38:26+00:00",
+      "source": "https://aurorasilicon.org/",
+      "summary": "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 68 # Comments: 40"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51006467",
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "slug": "2026-12-22-openwrt-25-12-7-fixes-critical-vulnerability.html",
+      "path": "posts/2026-12-22-openwrt-25-12-7-fixes-critical-vulnerability.html",
+      "date_iso": "2026-12-22T13:37:05+00:00",
+      "source": "https://lwn.net/Articles/1115634/",
+      "summary": "Article URL: https://lwn.net/Articles/1115634/ Comments URL: https://news.ycombinator.com/item?id=51006467 Points: 4 # Comments: 0"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51005287",
+      "title": "A Language Model Built by Hand",
+      "slug": "2026-12-22-a-language-model-built-by-hand.html",
+      "path": "posts/2026-12-22-a-language-model-built-by-hand.html",
+      "date_iso": "2026-12-22T11:50:33+00:00",
+      "source": "https://www.vals.ai/research/hand-built-language-model",
+      "summary": "Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 42 # Comments: 12"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51005157",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "slug": "2026-12-22-bosch-launches-official-heat-pump-apis-for-local-and-remote-access.html",
+      "path": "posts/2026-12-22-bosch-launches-official-heat-pump-apis-for-local-and-remote-access.html",
+      "date_iso": "2026-12-22T11:36:06+00:00",
+      "source": "https://developer.bosch-homecomfortgroup.com/",
+      "summary": "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 163 # Comments: 79"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51004507",
+      "title": "A Little Gift: Inboxctl",
+      "slug": "2026-12-22-a-little-gift-inboxctl.html",
+      "path": "posts/2026-12-22-a-little-gift-inboxctl.html",
+      "date_iso": "2026-12-22T10:27:33+00:00",
+      "source": "https://xlii.space/eng/little-gift-inboxctl/",
+      "summary": "Article URL: https://xlii.space/eng/little-gift-inboxctl/ Comments URL: https://news.ycombinator.com/item?id=51004507 Points: 55 # Comments: 24"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51004152",
+      "title": "Astra Refuses to Write Code",
+      "slug": "2026-12-22-astra-refuses-to-write-code.html",
+      "path": "posts/2026-12-22-astra-refuses-to-write-code.html",
+      "date_iso": "2026-12-22T09:46:26+00:00",
+      "source": "https://news.ycombinator.com/item?id=51004152",
+      "summary": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51004044",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "slug": "2026-12-22-ask-hn-any-way-we-could-have-an-additional-non-ai-frontpage.html",
+      "path": "posts/2026-12-22-ask-hn-any-way-we-could-have-an-additional-non-ai-frontpage.html",
+      "date_iso": "2026-12-22T09:36:14+00:00",
+      "source": "https://news.ycombinator.com/item?id=51004044",
+      "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 752 # Comments: 336"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51002983",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "slug": "2026-12-22-i-m-canceling-my-anthropic-max-subscription.html",
+      "path": "posts/2026-12-22-i-m-canceling-my-anthropic-max-subscription.html",
+      "date_iso": "2026-12-22T07:34:38+00:00",
+      "source": "https://news.ycombinator.com/item?id=51002983",
+      "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 806 # Comments: 197"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51002970",
+      "title": "Zotero 11",
+      "slug": "2026-12-22-zotero-11.html",
+      "path": "posts/2026-12-22-zotero-11.html",
+      "date_iso": "2026-12-22T07:32:58+00:00",
+      "source": "https://www.zotero.org/blog/zotero-11/",
+      "summary": "Article URL: https://www.zotero.org/blog/zotero-11/ Comments URL: https://news.ycombinator.com/item?id=51002970 Points: 92 # Comments: 10"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51002896",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "slug": "2026-12-22-ask-hn-where-did-you-move-to-from-claude-code.html",
+      "path": "posts/2026-12-22-ask-hn-where-did-you-move-to-from-claude-code.html",
+      "date_iso": "2026-12-22T07:21:28+00:00",
+      "source": "https://news.ycombinator.com/item?id=51002896",
+      "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What h…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51002442",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "slug": "2026-12-22-claude-won-t-finish-an-xss-audit-on-my-own-website-without-defense-access.html",
+      "path": "posts/2026-12-22-claude-won-t-finish-an-xss-audit-on-my-own-website-without-defense-access.html",
+      "date_iso": "2026-12-22T06:05:14+00:00",
+      "source": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "summary": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 1151 # Comments: 315"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51002321",
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "slug": "2026-12-22-a-simple-shot-shows-promise-to-reverse-osteoarthritis-within-weeks.html",
+      "path": "posts/2026-12-22-a-simple-shot-shows-promise-to-reverse-osteoarthritis-within-weeks.html",
+      "date_iso": "2026-12-22T05:48:35+00:00",
+      "source": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "summary": "Article URL: https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks Comments URL: https://news.ycombinator.com/item?id=51002321 Points: 168 # Comments: 40"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51001011",
+      "title": "A map of almost 40k places in the US that have been renamed",
+      "slug": "2026-12-22-a-map-of-almost-40k-places-in-the-us-that-have-been-renamed.html",
+      "path": "posts/2026-12-22-a-map-of-almost-40k-places-in-the-us-that-have-been-renamed.html",
+      "date_iso": "2026-12-22T02:39:45+00:00",
+      "source": "https://www.beautifulpublicdata.com/places-renamed/",
+      "summary": "Article URL: https://www.beautifulpublicdata.com/places-renamed/ Comments URL: https://news.ycombinator.com/item?id=51001011 Points: 42 # Comments: 42"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51000903",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "slug": "2026-12-22-anthropic-and-opus-5-6-safeguards-block-researching-your-own-family-tree.html",
+      "path": "posts/2026-12-22-anthropic-and-opus-5-6-safeguards-block-researching-your-own-family-tree.html",
+      "date_iso": "2026-12-22T02:25:42+00:00",
+      "source": "https://news.ycombinator.com/item?id=51000903",
+      "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 658 # Comments: 98"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51000839",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "slug": "2026-12-22-deepseek-prices-may-be-causing-anthropic-to-influence-government-regulations.html",
+      "path": "posts/2026-12-22-deepseek-prices-may-be-causing-anthropic-to-influence-government-regulations.html",
+      "date_iso": "2026-12-22T02:18:16+00:00",
+      "source": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 920 # Comments: 453"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51000756",
+      "title": "Kimi K3.2 Flash",
+      "slug": "2026-12-22-kimi-k3-2-flash.html",
+      "path": "posts/2026-12-22-kimi-k3-2-flash.html",
+      "date_iso": "2026-12-22T02:10:43+00:00",
+      "source": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "summary": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 767 # Comments: 145"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51000025",
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "slug": "2026-12-22-show-hn-600-1200x-realtime-tts-0-7-mb-distilled-kokorotts.html",
+      "path": "posts/2026-12-22-show-hn-600-1200x-realtime-tts-0-7-mb-distilled-kokorotts.html",
+      "date_iso": "2026-12-22T00:48:53+00:00",
+      "source": "https://mesmer.tools/free-tools/tts-generator",
+      "summary": "Article URL: https://mesmer.tools/free-tools/tts-generator Comments URL: https://news.ycombinator.com/item?id=51000025 Points: 211 # Comments: 44"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50999634",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "slug": "2026-12-22-claude-5-6-sonnet-and-opus-provided-anthropic-will-let-them-work-for-you.html",
+      "path": "posts/2026-12-22-claude-5-6-sonnet-and-opus-provided-anthropic-will-let-them-work-for-you.html",
+      "date_iso": "2026-12-22T00:09:39+00:00",
+      "source": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "summary": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 587 # Comments: 91"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=50999227",
+      "title": "\"I can't give you that tokenizer\"",
+      "slug": "2026-12-21-i-can-t-give-you-that-tokenizer.html",
+      "path": "posts/2026-12-21-i-can-t-give-you-that-tokenizer.html",
+      "date_iso": "2026-12-21T23:34:20+00:00",
+      "source": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 2475 # Comments: 692"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+      "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+      "slug": "2026-12-21-nvidia-s-jensen-huang-tells-employees-i-let-you-down.html",
+      "path": "posts/2026-12-21-nvidia-s-jensen-huang-tells-employees-i-let-you-down.html",
+      "date_iso": "2026-12-21T18:47:32+00:00",
+      "source": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+      "summary": "“The last several weeks have been incredibly difficult for you and humbling for me,” Jensen Huang, Nvidia’s chief executive, said in a note to employees on Monday."
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
       "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
       "slug": "2026-12-21-openai-agents-held-virtual-wedding-in-an-experiment-gone-awry.html",
