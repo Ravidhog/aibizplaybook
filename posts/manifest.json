@@ -1,6 +1,249 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=51022963",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "slug": "2026-12-23-show-hn-inferrax-rust-and-metal-4-1-llm-engine-running-95b-moe-in-23-gib.html",
+      "path": "posts/2026-12-23-show-hn-inferrax-rust-and-metal-4-1-llm-engine-running-95b-moe-in-23-gib.html",
+      "date_iso": "2026-12-23T13:43:24+00:00",
+      "source": "https://github.com/erfanzar/inferrex",
+      "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 31 # Comments: 6"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51022771",
+      "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+      "slug": "2026-12-23-walkable-library-of-alexandria-48-bc-in-154-kb-of-procedural-three-js.html",
+      "path": "posts/2026-12-23-walkable-library-of-alexandria-48-bc-in-154-kb-of-procedural-three-js.html",
+      "date_iso": "2026-12-23T13:25:58+00:00",
+      "source": "https://sunfield.dev/alexandria",
+      "summary": "Article URL: https://sunfield.dev/alexandria Comments URL: https://news.ycombinator.com/item?id=51022771 Points: 6 # Comments: 2"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51022760",
+      "title": "The Great AI Freakout Is Coming",
+      "slug": "2026-12-23-the-great-ai-freakout-is-coming.html",
+      "path": "posts/2026-12-23-the-great-ai-freakout-is-coming.html",
+      "date_iso": "2026-12-23T13:24:42+00:00",
+      "source": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 28 # Comments: 17"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51022703",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "slug": "2026-12-23-claude-5-6-kills-guaranteed-json-outputs-and-bills-you-when-it-fails.html",
+      "path": "posts/2026-12-23-claude-5-6-kills-guaranteed-json-outputs-and-bills-you-when-it-fails.html",
+      "date_iso": "2026-12-23T13:19:20+00:00",
+      "source": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "summary": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51022703 Points: 57 # Comments: 17"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51022690",
+      "title": "Undocumented Hacker News Features",
+      "slug": "2026-12-23-undocumented-hacker-news-features.html",
+      "path": "posts/2026-12-23-undocumented-hacker-news-features.html",
+      "date_iso": "2026-12-23T13:18:34+00:00",
+      "source": "https://github.com/minimaxir/hacker-news-undocumented",
+      "summary": "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 94 # Comments: 38"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51022452",
+      "title": "Making sense of Anthropic's crypto dump",
+      "slug": "2026-12-23-making-sense-of-anthropic-s-crypto-dump.html",
+      "path": "posts/2026-12-23-making-sense-of-anthropic-s-crypto-dump.html",
+      "date_iso": "2026-12-23T12:58:14+00:00",
+      "source": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "summary": "Article URL: https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/ Comments URL: https://news.ycombinator.com/item?id=51022452 Points: 17 # Comments: 1"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51022222",
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "slug": "2026-12-23-companies-race-to-make-their-cochlear-implants-invisible.html",
+      "path": "posts/2026-12-23-companies-race-to-make-their-cochlear-implants-invisible.html",
+      "date_iso": "2026-12-23T12:36:47+00:00",
+      "source": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "summary": "Article URL: https://spectrum.ieee.org/fully-implantable-cochlear-implant-device Comments URL: https://news.ycombinator.com/item?id=51022222 Points: 25 # Comments: 6"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51022194",
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "slug": "2026-12-23-the-uk-web-archive-continuing-our-work-behind-the-scenes.html",
+      "path": "posts/2026-12-23-the-uk-web-archive-continuing-our-work-behind-the-scenes.html",
+      "date_iso": "2026-12-23T12:33:51+00:00",
+      "source": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "summary": "Article URL: https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes Comments URL: https://news.ycombinator.com/item?id=51022194 Points: 30 # Comments: 2"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51021960",
+      "title": "Building a Flying Whale",
+      "slug": "2026-12-23-building-a-flying-whale.html",
+      "path": "posts/2026-12-23-building-a-flying-whale.html",
+      "date_iso": "2026-12-23T12:14:13+00:00",
+      "source": "https://uzupan.com/projects/flying-whale/",
+      "summary": "Article URL: https://uzupan.com/projects/flying-whale/ Comments URL: https://news.ycombinator.com/item?id=51021960 Points: 16 # Comments: 6"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51021826",
+      "title": "Show HN: Cubicles",
+      "slug": "2026-12-23-show-hn-cubicles.html",
+      "path": "posts/2026-12-23-show-hn-cubicles.html",
+      "date_iso": "2026-12-23T11:58:33+00:00",
+      "source": "https://karimmaassen.com/cubicles/",
+      "summary": "A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember. Comments URL: https://news.ycombinator.com/item?id=51021826 Points: 26 # Comments: 16"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51021542",
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "slug": "2026-12-23-ask-hn-what-is-your-experience-with-deepseek-harness.html",
+      "path": "posts/2026-12-23-ask-hn-what-is-your-experience-with-deepseek-harness.html",
+      "date_iso": "2026-12-23T11:29:39+00:00",
+      "source": "https://news.ycombinator.com/item?id=51021542",
+      "summary": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience. Comments URL: https://news.ycombinator.com/item?id=51021542 Points: 70 # Comm…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51021098",
+      "title": "How the Clipboard Works (2022)",
+      "slug": "2026-12-23-how-the-clipboard-works-2022.html",
+      "path": "posts/2026-12-23-how-the-clipboard-works-2022.html",
+      "date_iso": "2026-12-23T10:34:21+00:00",
+      "source": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
+      "summary": "Article URL: https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/ Comments URL: https://news.ycombinator.com/item?id=51021098 Points: 42 # Comments: 5"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+      "title": "Are We Starting to Talk Like Chatbots?",
+      "slug": "2026-12-23-are-we-starting-to-talk-like-chatbots.html",
+      "path": "posts/2026-12-23-are-we-starting-to-talk-like-chatbots.html",
+      "date_iso": "2026-12-23T10:02:16+00:00",
+      "source": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+      "summary": "We’re saturated in A.I.-generated language. Research suggests that it may be planting words in our heads."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
+      "title": "Season’s Greetings! With an Assist From A.I.",
+      "slug": "2026-12-23-season-s-greetings-with-an-assist-from-a-i.html",
+      "path": "posts/2026-12-23-season-s-greetings-with-an-assist-from-a-i.html",
+      "date_iso": "2026-12-23T10:01:55+00:00",
+      "source": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
+      "summary": "Write holiday cards yourself, or use artificial intelligence? Some people who took part in the annual ritual had mixed feelings about getting some technological help."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "title": "Have We Reached the End of Normal?",
+      "slug": "2026-12-23-have-we-reached-the-end-of-normal.html",
+      "path": "posts/2026-12-23-have-we-reached-the-end-of-normal.html",
+      "date_iso": "2026-12-23T10:01:49+00:00",
+      "source": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
+      "summary": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51020661",
+      "title": "The PhD System in Mathematics",
+      "slug": "2026-12-23-the-phd-system-in-mathematics.html",
+      "path": "posts/2026-12-23-the-phd-system-in-mathematics.html",
+      "date_iso": "2026-12-23T09:36:47+00:00",
+      "source": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "summary": "Article URL: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/ Comments URL: https://news.ycombinator.com/item?id=51020661 Points: 97 # Comments: 48"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51020354",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "slug": "2026-12-23-ask-hn-will-ai-safety-and-guardrails-ultimately-lead-us-to-a-dystopia.html",
+      "path": "posts/2026-12-23-ask-hn-will-ai-safety-and-guardrails-ultimately-lead-us-to-a-dystopia.html",
+      "date_iso": "2026-12-23T08:57:45+00:00",
+      "source": "https://news.ycombinator.com/item?id=51020354",
+      "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI mod…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51019938",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "slug": "2026-12-23-tell-hn-claude-is-stopping-my-everything.html",
+      "path": "posts/2026-12-23-tell-hn-claude-is-stopping-my-everything.html",
+      "date_iso": "2026-12-23T08:07:08+00:00",
+      "source": "https://news.ycombinator.com/item?id=51019938",
+      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've developed…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51019777",
+      "title": "Microsoft's 1.4B Buildings",
+      "slug": "2026-12-23-microsoft-s-1-4b-buildings.html",
+      "path": "posts/2026-12-23-microsoft-s-1-4b-buildings.html",
+      "date_iso": "2026-12-23T07:44:01+00:00",
+      "source": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "summary": "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 127 # Comments: 24"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51019482",
+      "title": "Baldur's Gate II",
+      "slug": "2026-12-23-baldur-s-gate-ii.html",
+      "path": "posts/2026-12-23-baldur-s-gate-ii.html",
+      "date_iso": "2026-12-23T07:10:24+00:00",
+      "source": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "summary": "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 189 # Comments: 77"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51019417",
+      "title": "Using GitHub from IPv6-only hosts",
+      "slug": "2026-12-23-using-github-from-ipv6-only-hosts.html",
+      "path": "posts/2026-12-23-using-github-from-ipv6-only-hosts.html",
+      "date_iso": "2026-12-23T07:02:00+00:00",
+      "source": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "summary": "Article URL: https://bitblueten.de/posts/2026-01-24-github-ipv6/ Comments URL: https://news.ycombinator.com/item?id=51019417 Points: 118 # Comments: 54"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51019239",
+      "title": "Targeted model compression leads to compute multipliers",
+      "slug": "2026-12-23-targeted-model-compression-leads-to-compute-multipliers.html",
+      "path": "posts/2026-12-23-targeted-model-compression-leads-to-compute-multipliers.html",
+      "date_iso": "2026-12-23T06:36:28+00:00",
+      "source": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "summary": "Article URL: https://www.doubleai.com/research/compression-and-mechanistic-intervention Comments URL: https://news.ycombinator.com/item?id=51019239 Points: 85 # Comments: 19"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51019176",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "slug": "2026-12-23-moonshot-kimi-3-2-flash.html",
+      "path": "posts/2026-12-23-moonshot-kimi-3-2-flash.html",
+      "date_iso": "2026-12-23T06:27:34+00:00",
+      "source": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 279 # Comments: 86"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+      "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+      "slug": "2026-12-23-chip-export-bills-could-reorder-trade-and-risk-retaliation.html",
+      "path": "posts/2026-12-23-chip-export-bills-could-reorder-trade-and-risk-retaliation.html",
+      "date_iso": "2026-12-23T01:11:17+00:00",
+      "source": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+      "summary": "Congress passed a package of five bills containing an array of measures that would restrict the export of advanced artificial intelligence chips and chip manufacturing equipment to China."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+      "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+      "slug": "2026-12-22-u-s-chips-powered-iranian-drones-that-attacked-american-forces.html",
+      "path": "posts/2026-12-22-u-s-chips-powered-iranian-drones-that-attacked-american-forces.html",
+      "date_iso": "2026-12-22T21:00:05+00:00",
+      "source": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+      "summary": "An Nvidia Jetson Orin module that was used in a Russian A.I.-powered drone in Ukraine. Nvidia chips have also been found in Iranian drones, even though chip sales to Iran are banned."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
+      "title": "The Chaos of Amazon Is Staring Right at Us",
+      "slug": "2026-12-22-the-chaos-of-amazon-is-staring-right-at-us.html",
+      "path": "posts/2026-12-22-the-chaos-of-amazon-is-staring-right-at-us.html",
+      "date_iso": "2026-12-22T20:01:47+00:00",
+      "source": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
+      "summary": "Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+      "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+      "slug": "2026-12-22-u-s-restrictions-on-a-i-chips-draws-backlash-from-china-europe-and-japan.html",
+      "path": "posts/2026-12-22-u-s-restrictions-on-a-i-chips-draws-backlash-from-china-europe-and-japan.html",
+      "date_iso": "2026-12-22T15:54:21+00:00",
+      "source": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
+      "summary": "New U.S. legislation passed unanimously by the House and the Senate is aimed at cracking down on the flow of the most advanced semiconductors to China."
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=51006911",
       "title": "Endometriosis: A Cancer-Like Phenomenon",
       "slug": "2026-12-22-endometriosis-a-cancer-like-phenomenon.html",
