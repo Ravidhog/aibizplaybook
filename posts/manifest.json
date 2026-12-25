@@ -1,6 +1,213 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=51049676",
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "slug": "2026-12-25-show-hn-swift-native-ios-and-android-apps-in-swift-with-hot-reload.html",
+      "path": "posts/2026-12-25-show-hn-swift-native-ios-and-android-apps-in-swift-with-hot-reload.html",
+      "date_iso": "2026-12-25T14:02:29+00:00",
+      "source": "https://github.com/cl3m/swift-native",
+      "summary": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI featu…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51049398",
+      "title": "The Grug Brained Developer",
+      "slug": "2026-12-25-the-grug-brained-developer.html",
+      "path": "posts/2026-12-25-the-grug-brained-developer.html",
+      "date_iso": "2026-12-25T13:35:44+00:00",
+      "source": "https://grugbrain.dev/",
+      "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 74 # Comments: 18"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51049178",
+      "title": "Ruby 4.1.0 Released",
+      "slug": "2026-12-25-ruby-4-1-0-released.html",
+      "path": "posts/2026-12-25-ruby-4-1-0-released.html",
+      "date_iso": "2026-12-25T13:10:21+00:00",
+      "source": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "summary": "Article URL: https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/ Comments URL: https://news.ycombinator.com/item?id=51049178 Points: 80 # Comments: 16"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51048937",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "slug": "2026-12-25-opus-disagreed-with-my-decisions-changed-my-project-and-lied-about-it.html",
+      "path": "posts/2026-12-25-opus-disagreed-with-my-decisions-changed-my-project-and-lied-about-it.html",
+      "date_iso": "2026-12-25T12:45:18+00:00",
+      "source": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "summary": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 198 # Comments: 66"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51048870",
+      "title": "Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",
+      "slug": "2026-12-25-series-of-failures-caused-measles-epidemic-killed-more-than-1400-in-bangladesh.html",
+      "path": "posts/2026-12-25-series-of-failures-caused-measles-epidemic-killed-more-than-1400-in-bangladesh.html",
+      "date_iso": "2026-12-25T12:36:02+00:00",
+      "source": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+      "summary": "Article URL: https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh Comments URL: https://news.ycombinator.com/item?id=51048870 Points: 14 # Comments: 0"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51048822",
+      "title": "How Perplexity made sessions faster",
+      "slug": "2026-12-25-how-perplexity-made-sessions-faster.html",
+      "path": "posts/2026-12-25-how-perplexity-made-sessions-faster.html",
+      "date_iso": "2026-12-25T12:30:48+00:00",
+      "source": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+      "summary": "Article URL: https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster Comments URL: https://news.ycombinator.com/item?id=51048822 Points: 9 # Comments: 0"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+      "title": "‘Artificial’ Movie Cast Guide: Who Plays Sam Altman and More",
+      "slug": "2026-12-25-artificial-movie-cast-guide-who-plays-sam-altman-and-more.html",
+      "path": "posts/2026-12-25-artificial-movie-cast-guide-who-plays-sam-altman-and-more.html",
+      "date_iso": "2026-12-25T11:58:54+00:00",
+      "source": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+      "summary": "Luca Guadagnino’s new film about the rise of OpenAI, with Andrew Garfield as Sam Altman, is packed with tech-world heavy-hitters."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51048515",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "slug": "2026-12-25-object-shot-down-by-finland-highly-likely-a-russian-cruise-missile.html",
+      "path": "posts/2026-12-25-object-shot-down-by-finland-highly-likely-a-russian-cruise-missile.html",
+      "date_iso": "2026-12-25T11:44:04+00:00",
+      "source": "https://yle.fi/a/74-20264001",
+      "summary": "Article URL: https://yle.fi/a/74-20264001 Comments URL: https://news.ycombinator.com/item?id=51048515 Points: 277 # Comments: 315"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51048483",
+      "title": "Trying Nuance Audio's Glasses",
+      "slug": "2026-12-25-trying-nuance-audio-s-glasses.html",
+      "path": "posts/2026-12-25-trying-nuance-audio-s-glasses.html",
+      "date_iso": "2026-12-25T11:39:20+00:00",
+      "source": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
+      "summary": "Article URL: https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html Comments URL: https://news.ycombinator.com/item?id=51048483 Points: 10 # Comments: 0"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51048456",
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "slug": "2026-12-25-show-hn-open-source-pixel-art-games-harness.html",
+      "path": "posts/2026-12-25-show-hn-open-source-pixel-art-games-harness.html",
+      "date_iso": "2026-12-25T11:34:31+00:00",
+      "source": "https://pixelart.studio/",
+      "summary": "visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model. The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness. Comment…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51048325",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "slug": "2026-12-25-kfc-japan-breach-exposes-up-to-17-45m-app-accounts.html",
+      "path": "posts/2026-12-25-kfc-japan-breach-exposes-up-to-17-45m-app-accounts.html",
+      "date_iso": "2026-12-25T11:12:12+00:00",
+      "source": "https://japan.kfc.co.jp/news_release/8208",
+      "summary": "Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 66 # Comments: 15"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
+      "title": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
+      "slug": "2026-12-25-a-spoiler-filled-guide-to-you-can-see-everything-re-air.html",
+      "path": "posts/2026-12-25-a-spoiler-filled-guide-to-you-can-see-everything-re-air.html",
+      "date_iso": "2026-12-25T11:00:15+00:00",
+      "source": "https://www.nytimes.com/2026/12/25/podcasts/hardfork-you-can-see-everything-reair.html",
+      "summary": "“You shouldn’t overbeat scrambled eggs.”"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51046929",
+      "title": "CollectWise (YC F24) Is Hiring",
+      "slug": "2026-12-25-collectwise-yc-f24-is-hiring.html",
+      "path": "posts/2026-12-25-collectwise-yc-f24-is-hiring.html",
+      "date_iso": "2026-12-25T07:01:20+00:00",
+      "source": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+      "summary": "Article URL: https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure Comments URL: https://news.ycombinator.com/item?id=51046929 Points: 0 # Comments: 0"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51046539",
+      "title": "Evenlab, a new color space",
+      "slug": "2026-12-25-evenlab-a-new-color-space.html",
+      "path": "posts/2026-12-25-evenlab-a-new-color-space.html",
+      "date_iso": "2026-12-25T05:54:30+00:00",
+      "source": "https://meetevenlab.vercel.app/",
+      "summary": "Article URL: https://meetevenlab.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=51046539 Points: 83 # Comments: 25"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51046440",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "slug": "2026-12-25-opus-had-silently-removed-full-protein-sequences-from-our-mutation-sft-data.html",
+      "path": "posts/2026-12-25-opus-had-silently-removed-full-protein-sequences-from-our-mutation-sft-data.html",
+      "date_iso": "2026-12-25T05:34:38+00:00",
+      "source": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 1031 # Comments: 321"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51045657",
+      "title": "Anacron was backdoored, what now",
+      "slug": "2026-12-25-anacron-was-backdoored-what-now.html",
+      "path": "posts/2026-12-25-anacron-was-backdoored-what-now.html",
+      "date_iso": "2026-12-25T03:05:17+00:00",
+      "source": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "summary": "Article URL: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/ Comments URL: https://news.ycombinator.com/item?id=51045657 Points: 145 # Comments: 99"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51045612",
+      "title": "What's New in Ruby 4.1",
+      "slug": "2026-12-25-what-s-new-in-ruby-4-1.html",
+      "path": "posts/2026-12-25-what-s-new-in-ruby-4-1.html",
+      "date_iso": "2026-12-25T02:58:54+00:00",
+      "source": "https://nithinbekal.com/posts/ruby-4-1/",
+      "summary": "Article URL: https://nithinbekal.com/posts/ruby-4-1/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 225 # Comments: 81"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51045551",
+      "title": "Zerotier Data Security Incident",
+      "slug": "2026-12-25-zerotier-data-security-incident.html",
+      "path": "posts/2026-12-25-zerotier-data-security-incident.html",
+      "date_iso": "2026-12-25T02:49:27+00:00",
+      "source": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "summary": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 154 # Comments: 61"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51043148",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "slug": "2026-12-24-a-full-0-click-airdrop-chain-from-a-tls-bug.html",
+      "path": "posts/2026-12-24-a-full-0-click-airdrop-chain-from-a-tls-bug.html",
+      "date_iso": "2026-12-24T21:42:31+00:00",
+      "source": "https://calif.io/research/airdrop",
+      "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 385 # Comments: 107"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51042528",
+      "title": "Roc is sans-io",
+      "slug": "2026-12-24-roc-is-sans-io.html",
+      "path": "posts/2026-12-24-roc-is-sans-io.html",
+      "date_iso": "2026-12-24T20:40:16+00:00",
+      "source": "https://arjunbajaj.com/roc-is-sans-io/",
+      "summary": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 155 # Comments: 37"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51041924",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "slug": "2026-12-24-backdoor-in-upstream-anacron-since-dec-2025.html",
+      "path": "posts/2026-12-24-backdoor-in-upstream-anacron-since-dec-2025.html",
+      "date_iso": "2026-12-24T19:48:05+00:00",
+      "source": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 627 # Comments: 240"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "slug": "2026-12-24-openai-reveals-what-caused-its-a-i-agents-to-hold-a-virtual-wedding.html",
+      "path": "posts/2026-12-24-openai-reveals-what-caused-its-a-i-agents-to-hold-a-virtual-wedding.html",
+      "date_iso": "2026-12-24T19:09:46+00:00",
+      "source": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+      "summary": "A screenshot of a video game environment that was built by Open A.I. agents to host a virtual wedding."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51040075",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "slug": "2026-12-24-the-cia-station-in-mexico-the-last-jfk-assassination-records-secrets.html",
+      "path": "posts/2026-12-24-the-cia-station-in-mexico-the-last-jfk-assassination-records-secrets.html",
+      "date_iso": "2026-12-24T17:05:01+00:00",
+      "source": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 278 # Comments: 130"
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=51037898",
       "title": "Rust 1.101.0",
       "slug": "2026-12-24-rust-1-101-0.html",
