@@ -1,6 +1,213 @@
 {
   "posts": [
     {
+      "id": "https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html",
+      "title": "The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing",
+      "slug": "2026-12-28-the-tech-that-was-fixed-in-2026-and-tech-that-still-needs-fixing.html",
+      "path": "posts/2026-12-28-the-tech-that-was-fixed-in-2026-and-tech-that-still-needs-fixing.html",
+      "date_iso": "2026-12-28T17:08:17+00:00",
+      "source": "https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html",
+      "summary": "The year encapsulated the highs and lows of technology powered by artificial intelligence, from competent A.I. assistants to “pervert glasses.”"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51090336",
+      "title": "Claymation with Three.js",
+      "slug": "2026-12-28-claymation-with-three-js.html",
+      "path": "posts/2026-12-28-claymation-with-three-js.html",
+      "date_iso": "2026-12-28T16:52:49+00:00",
+      "source": "https://github.com/fournarin/claymation",
+      "summary": "Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 36 # Comments: 3"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51089303",
+      "title": "Magic the Gathering and D&D staff have unionized",
+      "slug": "2026-12-28-magic-the-gathering-and-d-d-staff-have-unionized.html",
+      "path": "posts/2026-12-28-magic-the-gathering-and-d-d-staff-have-unionized.html",
+      "date_iso": "2026-12-28T15:43:25+00:00",
+      "source": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+      "summary": "Article URL: https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory Comments URL: https://news.ycombinator.com/item?id=51089303 Points: 123 # Comments: 43"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51089265",
+      "title": "QBasically",
+      "slug": "2026-12-28-qbasically.html",
+      "path": "posts/2026-12-28-qbasically.html",
+      "date_iso": "2026-12-28T15:40:59+00:00",
+      "source": "https://www.qbasically.com/",
+      "summary": "Article URL: https://www.qbasically.com/ Comments URL: https://news.ycombinator.com/item?id=51089265 Points: 52 # Comments: 14"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
+      "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
+      "slug": "2026-12-28-u-s-cities-turn-to-public-power-amid-outages-and-poor-service.html",
+      "path": "posts/2026-12-28-u-s-cities-turn-to-public-power-amid-outages-and-poor-service.html",
+      "date_iso": "2026-12-28T15:40:34+00:00",
+      "source": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
+      "summary": "An Xcel Energy electrical substation in Slayton, Minn. Residents there have been working to replace Xcel with their own municipal electric utility."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51087429",
+      "title": "OpenSSH 10.7",
+      "slug": "2026-12-28-openssh-10-7.html",
+      "path": "posts/2026-12-28-openssh-10-7.html",
+      "date_iso": "2026-12-28T13:41:43+00:00",
+      "source": "https://www.openssh.org/releasenotes.html",
+      "summary": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 324 # Comments: 64"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51087392",
+      "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+      "slug": "2026-12-28-cacti-flaw-cvss-9-8-unauthenticated-visitor-creates-an-admin-account.html",
+      "path": "posts/2026-12-28-cacti-flaw-cvss-9-8-unauthenticated-visitor-creates-an-admin-account.html",
+      "date_iso": "2026-12-28T13:38:58+00:00",
+      "source": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+      "summary": "Article URL: https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g Comments URL: https://news.ycombinator.com/item?id=51087392 Points: 18 # Comments: 1"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51086990",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "slug": "2026-12-28-a-spacex-odyssey-hacking-the-starlink-user-terminal.html",
+      "path": "posts/2026-12-28-a-spacex-odyssey-hacking-the-starlink-user-terminal.html",
+      "date_iso": "2026-12-28T13:07:00+00:00",
+      "source": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "summary": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th... Comments URL: https://news.ycombinator.com/item?id=51086990 Points: 134 # Comments: 16"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51086720",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "slug": "2026-12-28-fastapi-now-supports-mcp-powered-by-fastmcp.html",
+      "path": "posts/2026-12-28-fastapi-now-supports-mcp-powered-by-fastmcp.html",
+      "date_iso": "2026-12-28T12:43:26+00:00",
+      "source": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "summary": "Article URL: https://fastapi.tiangolo.com/tutorial/mcp/ Comments URL: https://news.ycombinator.com/item?id=51086720 Points: 100 # Comments: 29"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51086663",
+      "title": "SomebodyGPT – Humans Replace AI",
+      "slug": "2026-12-28-somebodygpt-humans-replace-ai.html",
+      "path": "posts/2026-12-28-somebodygpt-humans-replace-ai.html",
+      "date_iso": "2026-12-28T12:39:41+00:00",
+      "source": "https://somebodygpt.com/",
+      "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 309 # Comments: 144"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51086611",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "slug": "2026-12-28-anthropic-is-stealing-researchers-work-and-banning-their-accounts.html",
+      "path": "posts/2026-12-28-anthropic-is-stealing-researchers-work-and-banning-their-accounts.html",
+      "date_iso": "2026-12-28T12:36:17+00:00",
+      "source": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "summary": "Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 907 # Comments: 278"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51085572",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "slug": "2026-12-28-scientists-found-the-missing-nutrients-bees-need-boosting-colonies-up-to-15x.html",
+      "path": "posts/2026-12-28-scientists-found-the-missing-nutrients-bees-need-boosting-colonies-up-to-15x.html",
+      "date_iso": "2026-12-28T11:09:37+00:00",
+      "source": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm Comments URL: https://news.ycombinator.com/item?id=51085572 Points: 275 # Comments: 80"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51085553",
+      "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+      "slug": "2026-12-28-insecure-rsa-keys-in-china-s-passport-issuing-certificates.html",
+      "path": "posts/2026-12-28-insecure-rsa-keys-in-china-s-passport-issuing-certificates.html",
+      "date_iso": "2026-12-28T11:07:42+00:00",
+      "source": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "summary": "Article URL: https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html Comments URL: https://news.ycombinator.com/item?id=51085553 Points: 151 # Comments: 18"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51085372",
+      "title": "I Give Up on Games",
+      "slug": "2026-12-28-i-give-up-on-games.html",
+      "path": "posts/2026-12-28-i-give-up-on-games.html",
+      "date_iso": "2026-12-28T10:49:57+00:00",
+      "source": "https://ivysly.com/blog/i-give-up-on-games",
+      "summary": "Article URL: https://ivysly.com/blog/i-give-up-on-games Comments URL: https://news.ycombinator.com/item?id=51085372 Points: 387 # Comments: 369"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51085152",
+      "title": "Exploring CPU Caches",
+      "slug": "2026-12-28-exploring-cpu-caches.html",
+      "path": "posts/2026-12-28-exploring-cpu-caches.html",
+      "date_iso": "2026-12-28T10:30:31+00:00",
+      "source": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "summary": "Article URL: https://david.alvarezrosa.com/posts/exploring-cpu-caches/ Comments URL: https://news.ycombinator.com/item?id=51085152 Points: 52 # Comments: 8"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+      "title": "A.I. Images Have Destroyed the Social Institution of Photography",
+      "slug": "2026-12-28-a-i-images-have-destroyed-the-social-institution-of-photography.html",
+      "path": "posts/2026-12-28-a-i-images-have-destroyed-the-social-institution-of-photography.html",
+      "date_iso": "2026-12-28T10:02:31+00:00",
+      "source": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+      "summary": "Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling the greatest rupture of our visual culture in 200 years."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51084462",
+      "title": "NetHack 5.0.1",
+      "slug": "2026-12-28-nethack-5-0-1.html",
+      "path": "posts/2026-12-28-nethack-5-0-1.html",
+      "date_iso": "2026-12-28T09:21:31+00:00",
+      "source": "https://www.nethack.org/common/index.html",
+      "summary": "Article URL: https://www.nethack.org/common/index.html Comments URL: https://news.ycombinator.com/item?id=51084462 Points: 162 # Comments: 49"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51084326",
+      "title": "U.S. has launched military strike on Cuba",
+      "slug": "2026-12-28-u-s-has-launched-military-strike-on-cuba.html",
+      "path": "posts/2026-12-28-u-s-has-launched-military-strike-on-cuba.html",
+      "date_iso": "2026-12-28T09:09:05+00:00",
+      "source": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "summary": "Article URL: https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military Comments URL: https://news.ycombinator.com/item?id=51084326 Points: 709 # Comments: 740"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51084032",
+      "title": "Joining Thinking Machines",
+      "slug": "2026-12-28-joining-thinking-machines.html",
+      "path": "posts/2026-12-28-joining-thinking-machines.html",
+      "date_iso": "2026-12-28T08:42:48+00:00",
+      "source": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "summary": "Article URL: https://www.andyrdt.com/posts/joining-thinking-machines Comments URL: https://news.ycombinator.com/item?id=51084032 Points: 149 # Comments: 53"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51081476",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "slug": "2026-12-28-university-of-arizona-systems-down-after-cybersecurity-incident.html",
+      "path": "posts/2026-12-28-university-of-arizona-systems-down-after-cybersecurity-incident.html",
+      "date_iso": "2026-12-28T03:45:35+00:00",
+      "source": "https://it.arizona.edu/incident",
+      "summary": "Article URL: https://it.arizona.edu/incident Comments URL: https://news.ycombinator.com/item?id=51081476 Points: 199 # Comments: 19"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51081074",
+      "title": "Writing Leads to Thinking",
+      "slug": "2026-12-28-writing-leads-to-thinking.html",
+      "path": "posts/2026-12-28-writing-leads-to-thinking.html",
+      "date_iso": "2026-12-28T02:59:06+00:00",
+      "source": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "summary": "Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 686 # Comments: 157"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51080837",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "slug": "2026-12-28-anthropic-engineer-confirms-putting-a-trojan-in-claude-desktop.html",
+      "path": "posts/2026-12-28-anthropic-engineer-confirms-putting-a-trojan-in-claude-desktop.html",
+      "date_iso": "2026-12-28T02:32:15+00:00",
+      "source": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 2244 # Comments: 632"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51080177",
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "slug": "2026-12-28-ask-hn-what-are-you-building-in-your-christmas-holidays.html",
+      "path": "posts/2026-12-28-ask-hn-what-are-you-building-in-your-christmas-holidays.html",
+      "date_iso": "2026-12-28T01:14:56+00:00",
+      "source": "https://news.ycombinator.com/item?id=51080177",
+      "summary": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on! Still early stage, lots of bugs included, but that's what we're building things like this for, right? Video: https://www.youtube.com/watch?v=cS_yhG3PGwI PS: Also,…"
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=51073769",
       "title": "Agents write code faster than your pipeline can check it",
       "slug": "2026-12-27-agents-write-code-faster-than-your-pipeline-can-check-it.html",
