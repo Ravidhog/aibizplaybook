@@ -1,6 +1,213 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=51104927",
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "slug": "2026-12-29-be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "path": "posts/2026-12-29-be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "date_iso": "2026-12-29T15:20:13+00:00",
+      "source": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "summary": "Article URL: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html Comments URL: https://news.ycombinator.com/item?id=51104927 Points: 5 # Comments: 0"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+      "slug": "2026-12-29-musk-altman-zuckerberg-and-others-to-testify-in-congress-on-a-i-safety.html",
+      "path": "posts/2026-12-29-musk-altman-zuckerberg-and-others-to-testify-in-congress-on-a-i-safety.html",
+      "date_iso": "2026-12-29T15:03:19+00:00",
+      "source": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+      "summary": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51104266",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "slug": "2026-12-29-show-hn-kanti-tts-254kb-cpu-only-open-source-neural-tts-model.html",
+      "path": "posts/2026-12-29-show-hn-kanti-tts-254kb-cpu-only-open-source-neural-tts-model.html",
+      "date_iso": "2026-12-29T14:34:56+00:00",
+      "source": "https://kantiai.com/",
+      "summary": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,67…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51104172",
+      "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+      "slug": "2026-12-29-ask-hn-with-cheap-cracked-llms-will-jailbreaking-freemium-services-bloom.html",
+      "path": "posts/2026-12-29-ask-hn-with-cheap-cracked-llms-will-jailbreaking-freemium-services-bloom.html",
+      "date_iso": "2026-12-29T14:28:09+00:00",
+      "source": "https://news.ycombinator.com/item?id=51104172",
+      "summary": "with jailbroken OWM becoming easily available (e.g. https://openuncensored.com/) sound like an easy thing to decompile & cricumvent ads on e.g. Spotify / Youtube / others. One can easily save a few 100 bucks / year by not having to subscribe anymore, e.g. to spotify This ofc is…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51104148",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "slug": "2026-12-29-i-m-starting-to-feel-like-i-need-a-lawyer-present-when-talking-to-claude.html",
+      "path": "posts/2026-12-29-i-m-starting-to-feel-like-i-need-a-lawyer-present-when-talking-to-claude.html",
+      "date_iso": "2026-12-29T14:26:54+00:00",
+      "source": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "summary": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 54 # Comments: 6"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51104011",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "slug": "2026-12-29-google-says-attacker-copied-gemini-4-hydrogen-and-carbon-code.html",
+      "path": "posts/2026-12-29-google-says-attacker-copied-gemini-4-hydrogen-and-carbon-code.html",
+      "date_iso": "2026-12-29T14:16:35+00:00",
+      "source": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 336 # Comments: 195"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51103319",
+      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "slug": "2026-12-29-claimed-lean-proofs-of-langlands-reciprocity-grand-riemann-etc.html",
+      "path": "posts/2026-12-29-claimed-lean-proofs-of-langlands-reciprocity-grand-riemann-etc.html",
+      "date_iso": "2026-12-29T13:22:29+00:00",
+      "source": "https://github.com/constantterm/gln/tree/main",
+      "summary": "Article URL: https://github.com/constantterm/gln/tree/main Comments URL: https://news.ycombinator.com/item?id=51103319 Points: 90 # Comments: 10"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51102377",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "slug": "2026-12-29-langlands-reciprocity-for-gl-n-over-number-fields-and-grand-riemann-hypothesis.html",
+      "path": "posts/2026-12-29-langlands-reciprocity-for-gl-n-over-number-fields-and-grand-riemann-hypothesis.html",
+      "date_iso": "2026-12-29T11:58:22+00:00",
+      "source": "https://github.com/constantterm/gln",
+      "summary": "Article URL: https://github.com/constantterm/gln Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 99 # Comments: 62"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51102198",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "slug": "2026-12-29-sony-updates-playstation-privacy-policy-with-ai-rules-users-can-t-opt-out-of.html",
+      "path": "posts/2026-12-29-sony-updates-playstation-privacy-policy-with-ai-rules-users-can-t-opt-out-of.html",
+      "date_iso": "2026-12-29T11:37:46+00:00",
+      "source": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 393 # Comments: 218"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51101985",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "slug": "2026-12-29-anthropic-removes-claude-feature-that-silently-scanned-your-devices.html",
+      "path": "posts/2026-12-29-anthropic-removes-claude-feature-that-silently-scanned-your-devices.html",
+      "date_iso": "2026-12-29T11:12:53+00:00",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 326 # Comments: 119"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51101836",
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "slug": "2026-12-29-those-times-the-us-military-tried-to-shoot-down-the-planet-venus.html",
+      "path": "posts/2026-12-29-those-times-the-us-military-tried-to-shoot-down-the-planet-venus.html",
+      "date_iso": "2026-12-29T10:54:19+00:00",
+      "source": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "summary": "Article URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html Comments URL: https://news.ycombinator.com/item?id=51101836 Points: 170 # Comments: 44"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html",
+      "title": "What to Know About Elizabeth Holmes’s New Legal Fight",
+      "slug": "2026-12-29-what-to-know-about-elizabeth-holmes-s-new-legal-fight.html",
+      "path": "posts/2026-12-29-what-to-know-about-elizabeth-holmes-s-new-legal-fight.html",
+      "date_iso": "2026-12-29T10:01:50+00:00",
+      "source": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-theranos-court.html",
+      "summary": "Elizabeth Holmes entering federal prison in Bryan, Texas, in May 2023."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+      "slug": "2026-12-29-how-megaspeed-became-a-conduit-for-nvidia-chips-to-china.html",
+      "path": "posts/2026-12-29-how-megaspeed-became-a-conduit-for-nvidia-chips-to-china.html",
+      "date_iso": "2026-12-29T10:01:06+00:00",
+      "source": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+      "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51099304",
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "slug": "2026-12-29-32silicon-run-32-bit-mac-apps-on-apple-silicon-without-rosetta.html",
+      "path": "posts/2026-12-29-32silicon-run-32-bit-mac-apps-on-apple-silicon-without-rosetta.html",
+      "date_iso": "2026-12-29T05:21:30+00:00",
+      "source": "https://github.com/JacksonDam/32Silicon",
+      "summary": "Article URL: https://github.com/JacksonDam/32Silicon Comments URL: https://news.ycombinator.com/item?id=51099304 Points: 65 # Comments: 22"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51098599",
+      "title": "Gratitude in the Time of Private Equity",
+      "slug": "2026-12-29-gratitude-in-the-time-of-private-equity.html",
+      "path": "posts/2026-12-29-gratitude-in-the-time-of-private-equity.html",
+      "date_iso": "2026-12-29T03:48:08+00:00",
+      "source": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "summary": "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 159 # Comments: 68"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51097527",
+      "title": "OpenRouter for Uncensored Models",
+      "slug": "2026-12-29-openrouter-for-uncensored-models.html",
+      "path": "posts/2026-12-29-openrouter-for-uncensored-models.html",
+      "date_iso": "2026-12-29T01:30:04+00:00",
+      "source": "https://openuncensored.com",
+      "summary": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 543 # Comments: 184"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51097445",
+      "title": "Removing a fraud prevention test from Claude",
+      "slug": "2026-12-29-removing-a-fraud-prevention-test-from-claude.html",
+      "path": "posts/2026-12-29-removing-a-fraud-prevention-test-from-claude.html",
+      "date_iso": "2026-12-29T01:18:53+00:00",
+      "source": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 938 # Comments: 661"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51097400",
+      "title": "Humane",
+      "slug": "2026-12-29-humane.html",
+      "path": "posts/2026-12-29-humane.html",
+      "date_iso": "2026-12-29T01:13:50+00:00",
+      "source": "https://www.yanirnulman.com/humane",
+      "summary": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 296 # Comments: 113"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51095312",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "slug": "2026-12-28-the-recovery-of-the-morris-worm-s-original-source-code-after-38-years.html",
+      "path": "posts/2026-12-28-the-recovery-of-the-morris-worm-s-original-source-code-after-38-years.html",
+      "date_iso": "2026-12-28T22:13:22+00:00",
+      "source": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "summary": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 308 # Comments: 64"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51093851",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "slug": "2026-12-28-check-if-claude-desktop-s-hidden-device-check-ran-on-your-computer.html",
+      "path": "posts/2026-12-28-check-if-claude-desktop-s-hidden-device-check-ran-on-your-computer.html",
+      "date_iso": "2026-12-28T20:36:56+00:00",
+      "source": "https://github.com/LayoutXML/Umber-Finch-check",
+      "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 1070 # Comments: 353"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51093837",
+      "title": "Time to DeClaude",
+      "slug": "2026-12-28-time-to-declaude.html",
+      "path": "posts/2026-12-28-time-to-declaude.html",
+      "date_iso": "2026-12-28T20:36:07+00:00",
+      "source": "https://de-claude.net/",
+      "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1918 # Comments: 477"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51093501",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "slug": "2026-12-28-linux-man-pages-are-no-longer-maintained-due-to-lack-of-funding.html",
+      "path": "posts/2026-12-28-linux-man-pages-are-no-longer-maintained-due-to-lack-of-funding.html",
+      "date_iso": "2026-12-28T20:16:25+00:00",
+      "source": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "summary": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 940 # Comments: 412"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51093131",
+      "title": "The Mind of a DeepSeek Engineer",
+      "slug": "2026-12-28-the-mind-of-a-deepseek-engineer.html",
+      "path": "posts/2026-12-28-the-mind-of-a-deepseek-engineer.html",
+      "date_iso": "2026-12-28T19:51:59+00:00",
+      "source": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "summary": "Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 792 # Comments: 372"
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html",
       "title": "The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing",
       "slug": "2026-12-28-the-tech-that-was-fixed-in-2026-and-tech-that-still-needs-fixing.html",
