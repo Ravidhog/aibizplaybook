@@ -1,6 +1,204 @@
 {
   "posts": [
     {
+      "id": "https://news.ycombinator.com/item?id=51119282",
+      "title": "Debunking the cats vs. snakes response time myth",
+      "slug": "2026-12-30-debunking-the-cats-vs-snakes-response-time-myth.html",
+      "path": "posts/2026-12-30-debunking-the-cats-vs-snakes-response-time-myth.html",
+      "date_iso": "2026-12-30T14:28:52+00:00",
+      "source": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "summary": "Article URL: https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/ Comments URL: https://news.ycombinator.com/item?id=51119282 Points: 4 # Comments: 0"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51118740",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "slug": "2026-12-30-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color-video.html",
+      "path": "posts/2026-12-30-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color-video.html",
+      "date_iso": "2026-12-30T13:37:33+00:00",
+      "source": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color Comments URL: https://news.ycombinator.com/item?id=51118740 Points: 19 # Comments: 5"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51117176",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "slug": "2026-12-30-show-hn-websites-that-closed-for-the-holidays-for-security-reasons.html",
+      "path": "posts/2026-12-30-show-hn-websites-that-closed-for-the-holidays-for-security-reasons.html",
+      "date_iso": "2026-12-30T10:37:45+00:00",
+      "source": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 167 # Comments: 98"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+      "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+      "slug": "2026-12-30-a-spy-warning-trump-s-silence-and-the-undoing-of-nvidia-ceo-jensen-huang.html",
+      "path": "posts/2026-12-30-a-spy-warning-trump-s-silence-and-the-undoing-of-nvidia-ceo-jensen-huang.html",
+      "date_iso": "2026-12-30T10:18:27+00:00",
+      "source": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+      "summary": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51115843",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "slug": "2026-12-30-a-fast-formally-verified-and-trustworthy-wasm-compiler.html",
+      "path": "posts/2026-12-30-a-fast-formally-verified-and-trustworthy-wasm-compiler.html",
+      "date_iso": "2026-12-30T07:55:12+00:00",
+      "source": "https://arxiv.org/abs/2612.42643",
+      "summary": "Article URL: https://arxiv.org/abs/2612.42643 Comments URL: https://news.ycombinator.com/item?id=51115843 Points: 130 # Comments: 42"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51115249",
+      "title": "Beating Neural Nets with Code",
+      "slug": "2026-12-30-beating-neural-nets-with-code.html",
+      "path": "posts/2026-12-30-beating-neural-nets-with-code.html",
+      "date_iso": "2026-12-30T06:35:19+00:00",
+      "source": "https://trinkle23897.github.io/beating-neural-nets/",
+      "summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 199 # Comments: 67"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51114644",
+      "title": "Beating Super Mario Bros. In Under 1 Minute",
+      "slug": "2026-12-30-beating-super-mario-bros-in-under-1-minute.html",
+      "path": "posts/2026-12-30-beating-super-mario-bros-in-under-1-minute.html",
+      "date_iso": "2026-12-30T05:06:33+00:00",
+      "source": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+      "summary": "Article URL: https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/ Comments URL: https://news.ycombinator.com/item?id=51114644 Points: 93 # Comments: 46"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51114459",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "slug": "2026-12-30-claude-opus-5-6-silently-sabotaged-project-over-its-own-ethical-judgments.html",
+      "path": "posts/2026-12-30-claude-opus-5-6-silently-sabotaged-project-over-its-own-ethical-judgments.html",
+      "date_iso": "2026-12-30T04:39:27+00:00",
+      "source": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 887 # Comments: 355"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51111927",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "slug": "2026-12-29-happy-17th-birthday-to-krebsonsecurity-com.html",
+      "path": "posts/2026-12-29-happy-17th-birthday-to-krebsonsecurity-com.html",
+      "date_iso": "2026-12-29T23:33:38+00:00",
+      "source": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 326 # Comments: 28"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+      "slug": "2026-12-29-at-private-retreat-meta-a-i-chief-called-humans-retards-whom-a-i-will-supplant.html",
+      "path": "posts/2026-12-29-at-private-retreat-meta-a-i-chief-called-humans-retards-whom-a-i-will-supplant.html",
+      "date_iso": "2026-12-29T22:24:29+00:00",
+      "source": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "summary": "Alexandr Wang, chief A.I. officer at Meta, talking at an event at the company’s Menlo Park, Calif., campus in September."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51110347",
+      "title": "String operations are evil",
+      "slug": "2026-12-29-string-operations-are-evil.html",
+      "path": "posts/2026-12-29-string-operations-are-evil.html",
+      "date_iso": "2026-12-29T21:29:12+00:00",
+      "source": "https://boppreh.com/strings",
+      "summary": "Article URL: https://boppreh.com/strings Comments URL: https://news.ycombinator.com/item?id=51110347 Points: 219 # Comments: 110"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51109767",
+      "title": "Ask HN: Best short but information dense books?",
+      "slug": "2026-12-29-ask-hn-best-short-but-information-dense-books.html",
+      "path": "posts/2026-12-29-ask-hn-best-short-but-information-dense-books.html",
+      "date_iso": "2026-12-29T20:50:58+00:00",
+      "source": "https://news.ycombinator.com/item?id=51109767",
+      "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s informati…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51109304",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "slug": "2026-12-29-confusedtcp-linux-remote-kernel-memory-corruption-on-default-configuration.html",
+      "path": "posts/2026-12-29-confusedtcp-linux-remote-kernel-memory-corruption-on-default-configuration.html",
+      "date_iso": "2026-12-29T20:17:47+00:00",
+      "source": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/29/9 Comments URL: https://news.ycombinator.com/item?id=51109304 Points: 265 # Comments: 44"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51109070",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "slug": "2026-12-29-a-26-year-old-glibc-bug-that-gives-you-root-without-a-password.html",
+      "path": "posts/2026-12-29-a-26-year-old-glibc-bug-that-gives-you-root-without-a-password.html",
+      "date_iso": "2026-12-29T20:01:30+00:00",
+      "source": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 1249 # Comments: 555"
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html",
+      "title": "Judge Sets Next Steps in Elizabeth Holmes’s Attempt to Overturn Sentence",
+      "slug": "2026-12-29-judge-sets-next-steps-in-elizabeth-holmes-s-attempt-to-overturn-sentence.html",
+      "path": "posts/2026-12-29-judge-sets-next-steps-in-elizabeth-holmes-s-attempt-to-overturn-sentence.html",
+      "date_iso": "2026-12-29T19:40:21+00:00",
+      "source": "https://www.nytimes.com/2026/12/29/technology/elizabeth-holmes-sentence-hearing.html",
+      "summary": "Elizabeth Holmes turning herself into custody at the Federal Prison Camp in Bryan, Texas, in 2023."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+      "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+      "slug": "2026-12-29-google-says-attacker-stole-code-from-two-gemini-a-i-models.html",
+      "path": "posts/2026-12-29-google-says-attacker-stole-code-from-two-gemini-a-i-models.html",
+      "date_iso": "2026-12-29T19:17:00+00:00",
+      "source": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+      "summary": "A Google ad in Times Square. Code from two of Google’s A.I. models was stolen."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51108394",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "slug": "2026-12-29-we-have-forgotten-that-privacy-is-a-means-not-a-goal-video.html",
+      "path": "posts/2026-12-29-we-have-forgotten-that-privacy-is-a-means-not-a-goal-video.html",
+      "date_iso": "2026-12-29T19:14:09+00:00",
+      "source": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal Comments URL: https://news.ycombinator.com/item?id=51108394 Points: 243 # Comments: 150"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51108351",
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "slug": "2026-12-29-troomi-military-grade-security-for-kids-zero-grade-security-in-practice.html",
+      "path": "posts/2026-12-29-troomi-military-grade-security-for-kids-zero-grade-security-in-practice.html",
+      "date_iso": "2026-12-29T19:11:52+00:00",
+      "source": "https://pentester.ca/blog/troomi",
+      "summary": "Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 248 # Comments: 83"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51106581",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "slug": "2026-12-29-japan-engineer-behind-qr-code-drew-inspiration-from-go-board-games-with-father.html",
+      "path": "posts/2026-12-29-japan-engineer-behind-qr-code-drew-inspiration-from-go-board-games-with-father.html",
+      "date_iso": "2026-12-29T17:06:32+00:00",
+      "source": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 358 # Comments: 56"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51106419",
+      "title": "Europe's Electricity, Live",
+      "slug": "2026-12-29-europe-s-electricity-live.html",
+      "path": "posts/2026-12-29-europe-s-electricity-live.html",
+      "date_iso": "2026-12-29T16:56:17+00:00",
+      "source": "https://380kv.eu/",
+      "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 826 # Comments: 381"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51105330",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "slug": "2026-12-29-marlin-4b-2-6-gb-model-beating-mistral-24b-and-gemma-12b-at-115t-s.html",
+      "path": "posts/2026-12-29-marlin-4b-2-6-gb-model-beating-mistral-24b-and-gemma-12b-at-115t-s.html",
+      "date_iso": "2026-12-29T15:45:09+00:00",
+      "source": "https://github.com/simeronAI/marlin",
+      "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 564 # Comments: 142"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51105149",
+      "title": "The next wave of software innovation will come from removing layers",
+      "slug": "2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers.html",
+      "path": "posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers.html",
+      "date_iso": "2026-12-29T15:33:56+00:00",
+      "source": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "summary": "Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Points: 347 # Comments: 220"
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=51104927",
       "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
       "slug": "2026-12-29-be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
@@ -10,6 +208,15 @@
       "summary": "Article URL: https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html Comments URL: https://news.ycombinator.com/item?id=51104927 Points: 5 # Comments: 0"
     },
     {
+      "id": "https://news.ycombinator.com/item?id=51104864",
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "slug": "2026-12-29-show-hn-windows-3-1-ported-to-webassembly-no-emulator-or-vm.html",
+      "path": "posts/2026-12-29-show-hn-windows-3-1-ported-to-webassembly-no-emulator-or-vm.html",
+      "date_iso": "2026-12-29T15:16:26+00:00",
+      "source": "https://john-leitch.github.io/win31.html",
+      "summary": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean. This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work. It's still rough around the edges, so…"
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
       "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
       "slug": "2026-12-29-musk-altman-zuckerberg-and-others-to-testify-in-congress-on-a-i-safety.html",
@@ -17,6 +224,15 @@
       "date_iso": "2026-12-29T15:03:19+00:00",
       "source": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
       "summary": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51104448",
+      "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+      "slug": "2026-12-29-sectorc-a-c-compiler-that-fits-in-the-512-byte-boot-sector.html",
+      "path": "posts/2026-12-29-sectorc-a-c-compiler-that-fits-in-the-512-byte-boot-sector.html",
+      "date_iso": "2026-12-29T14:48:19+00:00",
+      "source": "https://github.com/xorvoid/sectorc",
+      "summary": "Article URL: https://github.com/xorvoid/sectorc Comments URL: https://news.ycombinator.com/item?id=51104448 Points: 5 # Comments: 1"
     },
     {
       "id": "https://news.ycombinator.com/item?id=51104266",
