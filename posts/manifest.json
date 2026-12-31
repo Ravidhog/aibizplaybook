@@ -1,6 +1,33 @@
 {
   "posts": [
     {
+      "id": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
+      "title": "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
+      "slug": "2026-12-31-judge-rejects-move-by-google-meta-and-tiktok-to-block-california-restrictions.html",
+      "path": "posts/2026-12-31-judge-rejects-move-by-google-meta-and-tiktok-to-block-california-restrictions.html",
+      "date_iso": "2026-12-31T00:21:07+00:00",
+      "source": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
+      "summary": "A new California law prohibits social media companies from offering features like autoplay videos and personalized recommendations to users younger than 16."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+      "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+      "slug": "2026-12-30-snap-will-pay-350-million-and-change-snapchat-app-over-social-media-addiction-claims.html",
+      "path": "posts/2026-12-30-snap-will-pay-350-million-and-change-snapchat-app-over-social-media-addiction-claims.html",
+      "date_iso": "2026-12-30T19:02:34+00:00",
+      "source": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+      "summary": "Protest by the “Snapchat: Protect Kids, Not Predators” outside Snap headquarters in California in February."
+    },
+    {
+      "id": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+      "slug": "2026-12-30-how-elon-musk-copied-anthropic-s-a-i-and-got-caught.html",
+      "path": "posts/2026-12-30-how-elon-musk-copied-anthropic-s-a-i-and-got-caught.html",
+      "date_iso": "2026-12-30T18:35:09+00:00",
+      "source": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "summary": "Using one A.I. model’s answers to train another, known as “distillation,” has become a widespread tech industry practice. But most companies’ terms of service prohibit it."
+    },
+    {
       "id": "https://news.ycombinator.com/item?id=51119282",
       "title": "Debunking the cats vs. snakes response time myth",
       "slug": "2026-12-30-debunking-the-cats-vs-snakes-response-time-myth.html",
