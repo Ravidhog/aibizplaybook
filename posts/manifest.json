@@ -1,6 +1,222 @@
 {
   "posts": [
     {
+      "id": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+      "slug": "2027-01-01-meta-a-i-chief-apologizes-to-colleagues-for-comments-about-a-i-and-human-workers.html",
+      "path": "posts/2027-01-01-meta-a-i-chief-apologizes-to-colleagues-for-comments-about-a-i-and-human-workers.html",
+      "date_iso": "2027-01-01T15:16:44+00:00",
+      "source": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+      "summary": "Alexandr Wang, chief A.I. officer at Meta, at a conference at the company’s Menlo Park’s campus in September."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51147603",
+      "title": "We exposed customer account details on December 30",
+      "slug": "2027-01-01-we-exposed-customer-account-details-on-december-30.html",
+      "path": "posts/2027-01-01-we-exposed-customer-account-details-on-december-30.html",
+      "date_iso": "2027-01-01T15:11:12+00:00",
+      "source": "https://37signals.com/notice/2026-12-30/post-mortem",
+      "summary": "Article URL: https://37signals.com/notice/2026-12-30/post-mortem Comments URL: https://news.ycombinator.com/item?id=51147603 Points: 8 # Comments: 0"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51147592",
+      "title": "Public Domain Day 2027 in Literature",
+      "slug": "2027-01-01-public-domain-day-2027-in-literature.html",
+      "path": "posts/2027-01-01-public-domain-day-2027-in-literature.html",
+      "date_iso": "2027-01-01T15:09:29+00:00",
+      "source": "https://standardebooks.org/blog/public-domain-day-2027",
+      "summary": "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 4 # Comments: 1"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51147474",
+      "title": "No Trace Project",
+      "slug": "2027-01-01-no-trace-project.html",
+      "path": "posts/2027-01-01-no-trace-project.html",
+      "date_iso": "2027-01-01T14:58:04+00:00",
+      "source": "https://www.notrace.how/",
+      "summary": "Article URL: https://www.notrace.how/ Comments URL: https://news.ycombinator.com/item?id=51147474 Points: 8 # Comments: 1"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51146258",
+      "title": "My ears are getting worse and disk space is getting more expensive",
+      "slug": "2027-01-01-my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive.html",
+      "path": "posts/2027-01-01-my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive.html",
+      "date_iso": "2027-01-01T12:56:14+00:00",
+      "source": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+      "summary": "Article URL: https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/ Comments URL: https://news.ycombinator.com/item?id=51146258 Points: 20 # Comments: 5"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51146184",
+      "title": "localhost has automatic subdomains",
+      "slug": "2027-01-01-localhost-has-automatic-subdomains.html",
+      "path": "posts/2027-01-01-localhost-has-automatic-subdomains.html",
+      "date_iso": "2027-01-01T12:46:10+00:00",
+      "source": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 297 # Comments: 63"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51146010",
+      "title": "How not to release historic source code (2024)",
+      "slug": "2027-01-01-how-not-to-release-historic-source-code-2024.html",
+      "path": "posts/2027-01-01-how-not-to-release-historic-source-code-2024.html",
+      "date_iso": "2027-01-01T12:23:28+00:00",
+      "source": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "summary": "Article URL: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/ Comments URL: https://news.ycombinator.com/item?id=51146010 Points: 56 # Comments: 13"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51145835",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "slug": "2027-01-01-tell-hn-you-can-t-ever-change-your-anthropic-email.html",
+      "path": "posts/2027-01-01-tell-hn-you-can-t-ever-change-your-anthropic-email.html",
+      "date_iso": "2027-01-01T12:02:37+00:00",
+      "source": "https://news.ycombinator.com/item?id=51145835",
+      "summary": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and dow…"
+    },
+    {
+      "id": "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html",
+      "title": "2026 Was Unpredictable. 2027 Will Be Impossible.",
+      "slug": "2027-01-01-2026-was-unpredictable-2027-will-be-impossible.html",
+      "path": "posts/2027-01-01-2026-was-unpredictable-2027-will-be-impossible.html",
+      "date_iso": "2027-01-01T11:00:19+00:00",
+      "source": "https://www.nytimes.com/2027/01/01/podcasts/hardfork-2027-predictions.html",
+      "summary": "“Predictions are always wrong. Reality is always so much crazier and more surprising and creative than anything that we could imagine.”"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51145206",
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "slug": "2027-01-01-show-hn-plan-all-12-months-on-one-screen-like-a-wall-calendar-no-scrolling.html",
+      "path": "posts/2027-01-01-show-hn-plan-all-12-months-on-one-screen-like-a-wall-calendar-no-scrolling.html",
+      "date_iso": "2027-01-01T10:46:35+00:00",
+      "source": "https://github.com/ianchitdas/Cadence",
+      "summary": "Article URL: https://github.com/ianchitdas/Cadence Comments URL: https://news.ycombinator.com/item?id=51145206 Points: 48 # Comments: 14"
+    },
+    {
+      "id": "https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html",
+      "title": "How AI is Changing Movies and TV, According to Christopher Nolan, the ‘South Park’ Creators and Others",
+      "slug": "2027-01-01-how-ai-is-changing-movies-and-tv-according-to-christopher-nolan-the-south-park-creators-and-others.html",
+      "path": "posts/2027-01-01-how-ai-is-changing-movies-and-tv-according-to-christopher-nolan-the-south-park-creators-and-others.html",
+      "date_iso": "2027-01-01T10:00:41+00:00",
+      "source": "https://www.nytimes.com/2027/01/01/movies/ai-movies-tv-film-hollywood-directors-executives.html",
+      "summary": "We asked filmmakers, stars and executives, including Christopher Nolan, Matt Stone and Trey Parker, and Brit Marling, about the changes overtaking their industry."
+    },
+    {
+      "id": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+      "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+      "slug": "2027-01-01-how-a-i-coaxes-us-to-turn-our-brains-off.html",
+      "path": "posts/2027-01-01-how-a-i-coaxes-us-to-turn-our-brains-off.html",
+      "date_iso": "2027-01-01T10:00:25+00:00",
+      "source": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+      "summary": "The alarming consequences of offloading our cognitive tasks to machines."
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51144190",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "slug": "2027-01-01-a-toy-phone-sold-on-amazon-had-a-hidden-program-in-it-to-check-in-and-send-texts.html",
+      "path": "posts/2027-01-01-a-toy-phone-sold-on-amazon-had-a-hidden-program-in-it-to-check-in-and-send-texts.html",
+      "date_iso": "2027-01-01T08:13:18+00:00",
+      "source": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "summary": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 210 # Comments: 64"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51143884",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "slug": "2027-01-01-codex-desktop-sends-raw-git-diffs-to-analytics-with-analytics-disabled.html",
+      "path": "posts/2027-01-01-codex-desktop-sends-raw-git-diffs-to-analytics-with-analytics-disabled.html",
+      "date_iso": "2027-01-01T07:21:10+00:00",
+      "source": "https://github.com/openai/codex/issues/71902",
+      "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 796 # Comments: 190"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51143406",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "slug": "2027-01-01-dow-dumped-record-amount-of-likely-cancer-causing-toxin-into-mississippi-river.html",
+      "path": "posts/2027-01-01-dow-dumped-record-amount-of-likely-cancer-causing-toxin-into-mississippi-river.html",
+      "date_iso": "2027-01-01T05:54:22+00:00",
+      "source": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 379 # Comments: 115"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51142878",
+      "title": "The Joy of Kintsugi",
+      "slug": "2027-01-01-the-joy-of-kintsugi.html",
+      "path": "posts/2027-01-01-the-joy-of-kintsugi.html",
+      "date_iso": "2027-01-01T04:28:53+00:00",
+      "source": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "summary": "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/ Comments URL: https://news.ycombinator.com/item?id=51142878 Points: 104 # Comments: 30"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51141224",
+      "title": "Keeping SSH keys off my laptop",
+      "slug": "2027-01-01-keeping-ssh-keys-off-my-laptop.html",
+      "path": "posts/2027-01-01-keeping-ssh-keys-off-my-laptop.html",
+      "date_iso": "2027-01-01T01:13:03+00:00",
+      "source": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "summary": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 186 # Comments: 84"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51139671",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "slug": "2026-12-31-tell-hn-opus-5-5-is-aggressively-checking-licenses.html",
+      "path": "posts/2026-12-31-tell-hn-opus-5-5-is-aggressively-checking-licenses.html",
+      "date_iso": "2026-12-31T22:33:02+00:00",
+      "source": "https://news.ycombinator.com/item?id=51139671",
+      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51139625",
+      "title": "Open Problems in History",
+      "slug": "2026-12-31-open-problems-in-history.html",
+      "path": "posts/2026-12-31-open-problems-in-history.html",
+      "date_iso": "2026-12-31T22:28:34+00:00",
+      "source": "https://historyproblems.com/about",
+      "summary": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 203 # Comments: 53"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51139409",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "slug": "2026-12-31-ask-hn-good-alternatives-to-claude.html",
+      "path": "posts/2026-12-31-ask-hn-good-alternatives-to-claude.html",
+      "date_iso": "2026-12-31T22:05:00+00:00",
+      "source": "https://news.ycombinator.com/item?id=51139409",
+      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improv…"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51139122",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "slug": "2026-12-31-squid-reveal-a-different-evolutionary-route-to-complex-nervous-systems.html",
+      "path": "posts/2026-12-31-squid-reveal-a-different-evolutionary-route-to-complex-nervous-systems.html",
+      "date_iso": "2026-12-31T21:37:17+00:00",
+      "source": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "summary": "Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ Comments URL: https://news.ycombinator.com/item?id=51139122 Points: 147 # Comments: 24"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51138528",
+      "title": "Grok 5",
+      "slug": "2026-12-31-grok-5.html",
+      "path": "posts/2026-12-31-grok-5.html",
+      "date_iso": "2026-12-31T20:43:39+00:00",
+      "source": "https://spacexsi.com/news/grok-5",
+      "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 1126 # Comments: 778"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51137603",
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "slug": "2026-12-31-humans-will-walk-on-the-moon-again-before-hs2-is-finished.html",
+      "path": "posts/2026-12-31-humans-will-walk-on-the-moon-again-before-hs2-is-finished.html",
+      "date_iso": "2026-12-31T19:26:24+00:00",
+      "source": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "summary": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 141 # Comments: 204"
+    },
+    {
+      "id": "https://news.ycombinator.com/item?id=51137492",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "slug": "2026-12-31-the-last-shelf-a-project-to-decentralize-anna-s-archive.html",
+      "path": "posts/2026-12-31-the-last-shelf-a-project-to-decentralize-anna-s-archive.html",
+      "date_iso": "2026-12-31T19:19:02+00:00",
+      "source": "https://thelastshelf.org/",
+      "summary": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 833 # Comments: 183"
+    },
+    {
       "id": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
       "title": "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
       "slug": "2026-12-31-judge-rejects-move-by-google-meta-and-tiktok-to-block-california-restrictions.html",
